@@ -21,6 +21,8 @@
       hero_title_2: "Papers",
       hero_subtitle:
         "A comprehensive, live-verified research observatory of <strong>610 papers</strong> coupling executable code, DSLs, and physics/game engines with dynamic video, animation, generative renderers, Real2Sim, and executable-world self-play.",
+      hero_curated_by: "Curated by",
+      hero_uni: "Zhejiang University",
       cta_explore: "Explore 610 Papers",
       cta_taxonomy: "7×25 Taxonomy",
       cta_bibtex: "Copy BibTeX",
@@ -99,6 +101,8 @@
       hero_title_2: "论文全库",
       hero_subtitle:
         "系统梳理「可执行代码 / DSL / 物理与游戏引擎」与「动态视频 / 动画 / 4D 世界」双向耦合的 <strong>610 篇全量核验论文</strong>，涵盖正向 2D/3D、代码世界模型、程序化剪辑、逆向 Real2Sim 与可执行世界自博弈。",
+      hero_curated_by: "作者：",
+      hero_uni: "浙江大学 (Zhejiang University)",
       cta_explore: "检索全部 610 篇论文",
       cta_taxonomy: "浏览 7×25 分类体系",
       cta_bibtex: "复制 BibTeX",
@@ -277,12 +281,12 @@
   }
 
   function buildRepoBibtex(stats) {
-    return `@misc{awesome_code_video_papers_2026,
+    return `@misc{xing2026awesome_code_video_papers,
   title        = {Awesome Code-Video Papers: A Comprehensive Survey and Curated Repository of Code-Video Interaction (2016--2026)},
-  author       = {Awesome Code-Video Papers Contributors},
+  author       = {Xing, Zihan},
   year         = {2026},
   month        = {dec},
-  note         = {${stats.total_papers} verified papers across 7 interaction axes (2016-05-27 to 2026-12-24, cutoff 2026-12-28)},
+  note         = {AI4GC Lab, Zhejiang University. ${stats.total_papers} verified papers across 7 interaction axes (2016-05-27 to 2026-12-24, cutoff 2026-12-28)},
   howpublished = {\\url{${REPO_URL}}}
 }`;
   }

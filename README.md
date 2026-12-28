@@ -1,6 +1,22 @@
 **简体中文 | [English](./README_en.md)**
 
+<p align="center">
+  <a href="https://ai4gc.org/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./docs/assets/ai4gc-logo-dark.png">
+      <source media="(prefers-color-scheme: light)" srcset="./docs/assets/ai4gc-logo.png">
+      <img src="./docs/assets/ai4gc-logo.png" alt="AI4GC Lab" height="64">
+    </picture>
+  </a>
+</p>
+
 # Awesome Code-Video Papers：代码与视频交叉领域全量论文库（2016–2026）
+
+<p align="center">
+  <strong>作者：</strong><a href="https://github.com/xzhxjc"><strong>Zihan Xing</strong></a> ·
+  <a href="https://ai4gc.org/"><strong>AI4GC Lab</strong></a> ·
+  <a href="https://www.zju.edu.cn/english/"><strong>浙江大学（Zhejiang University）</strong></a>
+</p>
 
 > **系统梳理「可执行代码 / DSL / 物理与游戏引擎」与「动态视频 / 动画 / 影像世界」双向耦合的 610 篇全量核验论文（时间跨度 2016-05-27 至 2026-12-24，统计截止窗口 2026-12-28）。**
 > 覆盖 **正向代码生视频（2D / 3D / 仿真 / 游戏）**、**混合代理与代码世界模型（Code → Proxy → Video）**、**程序化剪辑与特效（Video + Code → Edited Video）**、**逆向视频转代码与 Real2Sim（Video → Code）**、**双向视频推理、程序记忆与可执行世界自博弈（Video ↔ Code）**，以及 **全方向评测基准与综述**。
@@ -209,12 +225,12 @@ flowchart TD
 如果本论文库对你的研究或工程有所帮助，欢迎引用：
 
 ```bibtex
-@misc{awesome_code_video_papers_2026,
+@misc{xing2026awesome_code_video_papers,
   title        = {Awesome Code-Video Papers: A Comprehensive Survey and Curated Repository of Code-Video Interaction (2016--2026)},
-  author       = {Awesome Code-Video Papers Contributors},
+  author       = {Xing, Zihan},
   year         = {2026},
   month        = {dec},
-  note         = {610 verified papers across 7 interaction axes (2016-05-27 to 2026-12-24, cutoff 2026-12-28)},
+  note         = {AI4GC Lab, Zhejiang University. 610 verified papers across 7 interaction axes (2016-05-27 to 2026-12-24, cutoff 2026-12-28)},
   howpublished = {\url{https://github.com/xzhxjc/Awesome-Code-Video-Papers}}
 }
 ```

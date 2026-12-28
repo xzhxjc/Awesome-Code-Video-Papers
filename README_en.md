@@ -1,6 +1,22 @@
 **[简体中文](./README.md) | English**
 
+<p align="center">
+  <a href="https://ai4gc.org/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./docs/assets/ai4gc-logo-dark.png">
+      <source media="(prefers-color-scheme: light)" srcset="./docs/assets/ai4gc-logo.png">
+      <img src="./docs/assets/ai4gc-logo.png" alt="AI4GC Lab" height="64">
+    </picture>
+  </a>
+</p>
+
 # Awesome Code-Video Papers: A Comprehensive Curated Corpus of Code-Video Interaction (2016-2026)
+
+<p align="center">
+  <strong>Author:</strong> <a href="https://github.com/xzhxjc"><strong>Zihan Xing</strong></a> ·
+  <a href="https://ai4gc.org/"><strong>AI4GC Lab</strong></a>,
+  <a href="https://www.zju.edu.cn/english/"><strong>Zhejiang University</strong></a>
+</p>
 
 > **A structured, live-verified repository of 610 papers coupling executable code, DSLs, and physics/game engines with dynamic video, animation, and 4D worlds (2016-05-27 to 2026-12-24; search cutoff 2026-12-28).**
 > Covers **Forward Code-to-Video (2D / 3D / Simulation / Games)**, **Hybrid Proxy & Code World Models (Code -> Proxy -> Video)**, **Programmatic Video Editing & VFX (Video + Code -> Edited Video)**, **Inverse Video-to-Code & Real2Sim (Video -> Code)**, **Bidirectional Reasoning, Program Memory & Executable-World Self-Play (Video <-> Code)**, and **Cross-Cutting Benchmarks & Surveys**.
@@ -209,12 +225,12 @@ Beyond the 7 primary interaction-axis folders, four orthogonal technical threads
 If this repository supports your research or engineering workflow, please cite:
 
 ```bibtex
-@misc{awesome_code_video_papers_2026,
+@misc{xing2026awesome_code_video_papers,
   title        = {Awesome Code-Video Papers: A Comprehensive Survey and Curated Repository of Code-Video Interaction (2016--2026)},
-  author       = {Awesome Code-Video Papers Contributors},
+  author       = {Xing, Zihan},
   year         = {2026},
   month        = {dec},
-  note         = {610 verified papers across 7 interaction axes (2016-05-27 to 2026-12-24, cutoff 2026-12-28)},
+  note         = {AI4GC Lab, Zhejiang University. 610 verified papers across 7 interaction axes (2016-05-27 to 2026-12-24, cutoff 2026-12-28)},
   howpublished = {\url{https://github.com/xzhxjc/Awesome-Code-Video-Papers}}
 }
 ```
