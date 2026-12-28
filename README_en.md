@@ -10,13 +10,14 @@
 ![arXiv Live Checked](https://img.shields.io/badge/arXiv%20Verified-560%20%2B%2050%20Non--arXiv-orange)
 ![Code Available](https://img.shields.io/badge/Code%20%2F%20Project%20Page-432%20(70.8%25)-purple)
 ![Taxonomy](https://img.shields.io/badge/Emergent%20Taxonomy-7%20Folders%20%C2%B7%2025%20Sub--Files-teal)
+[![Interactive Pages](https://img.shields.io/badge/Interactive%20Site-GitHub%20Pages-indigo)](https://xzhxjc.github.io/Awesome-Code-Video-Papers/)
 ![License](https://img.shields.io/badge/License-CC--BY--4.0%20%2F%20MIT-lightgrey)
 
 ---
 
 ## Quick Entry
 
-- **Interactive GitHub Pages Observatory (EN/ZH toggle, Light/Dark mode, 610-paper search & 4-part deep-dive reader)**: [docs/index.html](./docs/index.html) | Builder: [scripts/build_site_data.py](./scripts/build_site_data.py) | Auto-Deploy: [.github/workflows/pages.yml](./.github/workflows/pages.yml)
+- **Live Interactive Homepage (GitHub Pages: EN/ZH toggle, Light/Dark mode, 610-paper search & 4-part reader)**: [https://xzhxjc.github.io/Awesome-Code-Video-Papers/](https://xzhxjc.github.io/Awesome-Code-Video-Papers/) (Source: [docs/index.html](./docs/index.html) | Builder: [scripts/build_site_data.py](./scripts/build_site_data.py) | Auto-Deploy: [.github/workflows/pages.yml](./.github/workflows/pages.yml))
 - **Chinese Overview**: [README.md](./README.md)
 - **Taxonomy Methodology, 10-Year Evolution & 3 Cross-Cutting Tables**: [00_taxonomy_and_evolution.md](./00_taxonomy_and_evolution.md)
 - **Structured Master Database & Audit Logs**: [papers_master.json](./data/papers_master.json) | [papers_master.csv](./data/papers_master.csv) | [taxonomy_proposal.json](./data/taxonomy_proposal.json) | [excluded_borderline.json](./data/excluded_borderline.json) | [gap_additions_v2.json](./data/gap_additions_v2.json) | [audit_report.md](./data/audit_report.md)
@@ -214,7 +215,7 @@ If this repository supports your research or engineering workflow, please cite:
   year         = {2026},
   month        = {dec},
   note         = {610 verified papers across 7 interaction axes (2016-05-27 to 2026-12-24, cutoff 2026-12-28)},
-  howpublished = {\url{https://github.com/awesome-code-video-papers/Awesome_Code_Video_Papers}}
+  howpublished = {\url{https://github.com/xzhxjc/Awesome-Code-Video-Papers}}
 }
 ```
 
@@ -228,4 +229,4 @@ If this repository supports your research or engineering workflow, please cite:
   - Automation scripts and CI workflows (`scripts/*`, `.github/*`) are licensed under **[MIT](./LICENSE)**.
 - **Star History**: If you find this corpus useful, please star the repository to follow ongoing updates.
 
-[![Star History Chart](https://api.star-history.com/svg?repos=awesome-code-video-papers/Awesome_Code_Video_Papers&type=Date)](https://star-history.com/#awesome-code-video-papers/Awesome_Code_Video_Papers&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=xzhxjc/Awesome-Code-Video-Papers&type=Date)](https://star-history.com/#xzhxjc/Awesome-Code-Video-Papers&Date)

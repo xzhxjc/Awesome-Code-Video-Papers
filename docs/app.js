@@ -6,7 +6,7 @@
 (() => {
   "use strict";
 
-  const DEFAULT_REPO_URL = "https://github.com/awesome-code-video-papers/Awesome_Code_Video_Papers";
+  const DEFAULT_REPO_URL = "https://github.com/xzhxjc/Awesome-Code-Video-Papers";
   const PAGE_SIZE = 24;
 
   const I18N = {

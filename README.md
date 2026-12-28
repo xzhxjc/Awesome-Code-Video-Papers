@@ -10,13 +10,14 @@
 ![arXiv Live Checked](https://img.shields.io/badge/arXiv%20Verified-560%20%2B%2050%20Non--arXiv-orange)
 ![Code Available](https://img.shields.io/badge/Code%20%2F%20Project%20Page-432%20(70.8%25)-purple)
 ![Taxonomy](https://img.shields.io/badge/Emergent%20Taxonomy-7%20Folders%20%C2%B7%2025%20Sub--Files-teal)
+[![Interactive Pages](https://img.shields.io/badge/Interactive%20Site-GitHub%20Pages-indigo)](https://xzhxjc.github.io/Awesome-Code-Video-Papers/)
 ![License](https://img.shields.io/badge/License-CC--BY--4.0%20%2F%20MIT-lightgrey)
 
 ---
 
 ## 快速入口
 
-- **交互式 GitHub Pages 主页源码（支持中英双语、暗/亮主题、610 篇全文检索与四段式精读抽屉）**：[docs/index.html](./docs/index.html) ｜ 数据构建脚本：[scripts/build_site_data.py](./scripts/build_site_data.py) ｜ 自动部署流：[.github/workflows/pages.yml](./.github/workflows/pages.yml)
+- **在线交互主页（GitHub Pages · 中英双语 / 暗亮主题 / 610 篇全文检索与四段式精读）**：[https://xzhxjc.github.io/Awesome-Code-Video-Papers/](https://xzhxjc.github.io/Awesome-Code-Video-Papers/)（源码：[docs/index.html](./docs/index.html) ｜ 构建脚本：[scripts/build_site_data.py](./scripts/build_site_data.py) ｜ 自动部署：[.github/workflows/pages.yml](./.github/workflows/pages.yml)）
 - **英文总览镜像（English Mirror）**：[README_en.md](./README_en.md)
 - **全景分类逻辑、十年范式演进与三大跨轴全量索引表（English）**：[00_taxonomy_and_evolution.md](./00_taxonomy_and_evolution.md)
 - **结构化主数据库与审计日志**：[papers_master.json](./data/papers_master.json) ｜ [papers_master.csv](./data/papers_master.csv) ｜ [taxonomy_proposal.json](./data/taxonomy_proposal.json) ｜ [excluded_borderline.json](./data/excluded_borderline.json) ｜ [gap_additions_v2.json](./data/gap_additions_v2.json) ｜ [audit_report.md](./data/audit_report.md)
@@ -214,7 +215,7 @@ flowchart TD
   year         = {2026},
   month        = {dec},
   note         = {610 verified papers across 7 interaction axes (2016-05-27 to 2026-12-24, cutoff 2026-12-28)},
-  howpublished = {\url{https://github.com/awesome-code-video-papers/Awesome_Code_Video_Papers}}
+  howpublished = {\url{https://github.com/xzhxjc/Awesome-Code-Video-Papers}}
 }
 ```
 
@@ -228,4 +229,4 @@ flowchart TD
   - 自动化校验脚本与 CI 工作流代码（`scripts/*`, `.github/*`）采用 **[MIT](./LICENSE)** 协议发布。
 - **Star History**：如果本项目为你节省了检索与调研时间，欢迎点亮 Star 关注后续持续更新。
 
-[![Star History Chart](https://api.star-history.com/svg?repos=awesome-code-video-papers/Awesome_Code_Video_Papers&type=Date)](https://star-history.com/#awesome-code-video-papers/Awesome_Code_Video_Papers&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=xzhxjc/Awesome-Code-Video-Papers&type=Date)](https://star-history.com/#xzhxjc/Awesome-Code-Video-Papers&Date)
