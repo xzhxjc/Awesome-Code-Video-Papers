@@ -5,7 +5,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./docs/assets/ai4gc-logo-dark.png">
       <source media="(prefers-color-scheme: light)" srcset="./docs/assets/ai4gc-logo.png">
-      <img src="./docs/assets/ai4gc-logo.png" alt="AI4GC Lab" height="64">
+      <img src="./docs/assets/ai4gc-logo.png" alt="AI4GC Lab" height="48">
     </picture>
   </a>
 </p>

@@ -355,14 +355,16 @@ button, input, select { font-family: inherit; }
 }
 
 .lab-logo {
-  height: 30px;
+  height: 24px;
+  max-height: 24px;
   width: auto;
   display: block;
   transition: filter 0.25s ease, opacity 0.2s ease;
 }
 
 .lab-logo-sm {
-  height: 28px;
+  height: 22px;
+  max-height: 22px;
 }
 
 [data-theme="dark"] .lab-logo {
