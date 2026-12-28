@@ -1,0 +1,531 @@
+{
+  "generated_date": "2026-12-28",
+  "status": "FROZEN_V2_5_ROUTE_EXPANSION",
+  "taxonomy_evolution_gate": {
+    "decision": "PRESERVE_7_FOLDERS_25_SUBFILES",
+    "emerging_subfile_count_before": 8,
+    "emerging_subfile_count_after": 9,
+    "new_emerging_papers": [
+      "CV-569"
+    ],
+    "rationale": "Only 1 new paper (CV-569 Evidence Not in Pixels, code-rendered video provenance) entered 06/emerging_and_cross_domain.md (total 9 papers across 8 <3-paper sub-themes). Under CV-001..CV-449 primary_file immutability, zero >=3-paper new clusters exist, so the 7 folders x 25 subfiles structure is preserved."
+  },
+  "stats": {
+    "total_excluded_borderline": 244,
+    "total_verified_included": 610,
+    "arxiv_verified_count": 560,
+    "non_arxiv_verified_count": 50,
+    "peer_reviewed_venue_count": 193,
+    "code_or_project_url_count": 432,
+    "num_top_level_folders": 7,
+    "num_sub_files": 25,
+    "date_range": "2016-05-27 to 2026-12-24",
+    "year_distribution": {
+      "2016": 2,
+      "2017": 1,
+      "2019": 2,
+      "2020": 5,
+      "2021": 9,
+      "2022": 7,
+      "2023": 20,
+      "2024": 28,
+      "2025": 80,
+      "2026": 456
+    },
+    "interaction_direction_distribution": {
+      "Forward Code->Video (3D/Sim/Game)": 79,
+      "Forward Code->Video (2D)": 111,
+      "Inverse Video->Code": 72,
+      "Programmatic Video Editing & VFX": 43,
+      "Bidirectional / Video<->Code Reasoning": 51,
+      "Hybrid Code->Proxy->Video": 157,
+      "Cross-Cutting (Survey / Benchmark)": 97
+    }
+  },
+  "design_principles": [
+    "Bottom-up taxonomy across 610 live-verified papers (449 baseline + 161 5-route additions) organized along Interaction Direction Axes.",
+    "7 top-level folders x 25 subfiles preserved after the Taxonomy Evolution Decision Gate (CV-001..CV-449 immutability outranks splitting).",
+    "Single Primary Assignment: every paper has exactly ONE (primary_folder, primary_file) with zero duplicate main entries.",
+    "Stable IDs: CV-001..CV-449 preserved strictly unchanged; CV-450..CV-610 assigned chronologically by (date, canonical_id).",
+    "Rich Cross-Tags: cross_refs indexes cross-folder connections and 4 cross-cutting themes (RL post-training, Harness/RSI, Real-Time Streaming, Method-Embedded Benchmarks).",
+    "Parallel domain curation organized cleanly by the 7 top-level interaction axes."
+  ],
+  "folders": [
+    {
+      "folder": "01_forward_2d_programmatic_video",
+      "title": "01. Forward Code->Video: 2D Educational, Data, Vector & Interactive Web Animation",
+      "axis": "Forward Code->Video (Direct Deterministic 2D Rendering)",
+      "rationale": "Systems where executable 2D code/DSLs (Manim, declarative data-video grammars, SVG/Lottie/CSS, HTML/JS, Excalidraw) deterministically compile into animated videos, presentations, motion graphics, or live interactive web animations without pixel video diffusion.",
+      "paper_count": 111,
+      "sub_file_count": 4,
+      "sub_files": [
+        {
+          "file": "manim_and_stem_explainers.md",
+          "title": "Manim, STEM Explainers & Programmatic Video Harnesses",
+          "rationale": "Manim and Python/Remotion/HyperFrames STEM tutorial generators, render-verified RL post-training, episodic self-correction, symbolic geometric verification, frame-caching compilers, and perceptual coding-agent harnesses.",
+          "paper_count": 29,
+          "year_range": "2023-2026",
+          "representative_papers": [
+            "SenseNova 6.8 Code2Video (slug:sensenova-6-8-code2video-2026)",
+            "ManimCode (2611.08294)",
+            "CodeReel (2611.22967)",
+            "ReVAgent (2611.30163)",
+            "VibeVideoAgent (2611.34237)",
+            "EcoVid (2611.40472)"
+          ]
+        },
+        {
+          "file": "data_videos_and_presentations.md",
+          "title": "Declarative Data Videos & Scientific Presentation Synthesis",
+          "rationale": "Historical lineage of declarative chart-animation grammars (2016-2026 DataClips -> Canis/Gemini/Animated Vega-Lite -> DataMagic/DATAREEL) alongside programmatic document/paper/figure-to-presentation video agents.",
+          "paper_count": 37,
+          "year_range": "2016-2026",
+          "representative_papers": [
+            "Paper2Video (2510.05096)",
+            "PresentAgent-2 (2605.11363)",
+            "OmniPresent (2607.02590)",
+            "DVD (doi:10.1109/tvcg.2026.3717858)",
+            "DataMagic (2609.33403)",
+            "MINARD (FigTalk) (doi:10.18653/2026.emnlp-main.131)"
+          ]
+        },
+        {
+          "file": "vector_svg_lottie_and_motion_graphics.md",
+          "title": "Vector (SVG/Lottie), Kinetic Typography & Motion Graphics Code",
+          "rationale": "Parametric SVG/Lottie tokenization and sparse DOM state animation, sketch-to-vector motion optimization, visually grounded logo/kinetic-text code synthesis, motion verification DSLs, and unified multimodal visual-code models.",
+          "paper_count": 35,
+          "year_range": "2020-2026",
+          "representative_papers": [
+            "OmniScribble (2611.04284)",
+            "TextAE (doi:10.1145/3767308.3835784)",
+            "OmniScribble-Auto (2612.05301)",
+            "Program2Video (2612.13678)",
+            "Qwen-SVG (2612.15631)",
+            "Waifu2D (2612.20310)"
+          ]
+        },
+        {
+          "file": "interactive_web_and_live_decks.md",
+          "title": "Interactive Web Animations, Live Decks & Educational Manipulatives",
+          "rationale": "HTML/CSS/JS interactive animation authoring, browser-as-world-model self-improvement, live animated presentation decks, declarative vs free-form web animation specs, and interactive STEM manipulatives.",
+          "paper_count": 10,
+          "year_range": "2019-2026",
+          "representative_papers": [
+            "MoGraphGPT (doi:10.1109/tvcg.2026.3667904)",
+            "WebWorld (2608.30530)",
+            "InterWebCoder (2610.28610)",
+            "ExplainSpec (2610.32129)",
+            "ManipulativeAgent (doi:10.1145/3799682.3840243)",
+            "Code2LiveDeck (2612.11425)"
+          ]
+        }
+      ]
+    },
+    {
+      "folder": "02_forward_3d_simulation_and_games",
+      "title": "02. Forward Code->Video: 3D/4D Procedural Simulation, Virtual Film & Playable Games",
+      "axis": "Forward Code->Video (3D Graphics Engines, Physics Simulators & Game Engines)",
+      "rationale": "Systems that author executable 3D/4D scene programs, physics simulations, multi-shot virtual cinematography scripts, or complete playable game worlds directly inside Blender, Unreal, Unity, Godot, Genesis, MuJoCo, PyChrono, or Three.js.",
+      "paper_count": 79,
+      "sub_file_count": 3,
+      "sub_files": [
+        {
+          "file": "procedural_4d_scenes_and_physics_code.md",
+          "title": "Procedural 3D/4D Dynamic Scenes & Physics Simulation Code",
+          "rationale": "Text-to-executable 4D dynamic scenes, multiphysics simulation synthesis (Blender, Genesis, MuJoCo, PyChrono, CARLA/Scenic), simulator-in-the-loop verification, and evolving embodied simulation studios.",
+          "paper_count": 41,
+          "year_range": "2016-2026",
+          "representative_papers": [
+            "SetPiece (2612.30598)",
+            "VibeArena (2612.32424)",
+            "ScenePress (2612.33100)",
+            "Embodied Studio (2612.33569)",
+            "Litchi (2612.38163)",
+            "LitchiCore (2612.40699)"
+          ]
+        },
+        {
+          "file": "virtual_filmmaking_and_cinematography.md",
+          "title": "Virtual Filmmaking, Previs, Choreography & Cinematography DSLs",
+          "rationale": "Multi-agent virtual film crews, 3D storyboarding and previsualization, cutscene automation, event-graph living worlds (GEST), crowd/XR motion authoring, and cinematography camera-framing DSLs.",
+          "paper_count": 21,
+          "year_range": "2022-2026",
+          "representative_papers": [
+            "XARA (2610.21067)",
+            "SpriteStage (2610.24869)",
+            "FilmFlow (2610.30753)",
+            "CineU (2610.38468)",
+            "CrowdDirector (2611.08763)",
+            "CineAct (2611.30613)"
+          ]
+        },
+        {
+          "file": "playable_games_and_world_modding.md",
+          "title": "Playable Game World Synthesis & Executable World Modding",
+          "rationale": "Coding agents constructing playable multi-scene 2D/3D/Unreal/browser games from briefs, audio-visual playtesting loops, game-engine RL trajectory engines, and depth-controlled executable game modding.",
+          "paper_count": 17,
+          "year_range": "2024-2026",
+          "representative_papers": [
+            "World Editing (IGMWorld) (2610.02331)",
+            "GAMEGO (2610.06910)",
+            "Code2Games (2610.05033)",
+            "Play2Evolve (2611.33457)",
+            "DriveVerse (2612.17071)",
+            "PlayForge (2612.40781)"
+          ]
+        }
+      ]
+    },
+    {
+      "folder": "03_proxy_and_code_world_models",
+      "title": "03. Hybrid Code->Proxy->Video: Code World Models & Proxy-Guided Video Generation",
+      "axis": "Forward Hybrid Code->Proxy->Video (Executable State + Neural Rendering)",
+      "rationale": "The largest late-2026 paradigm wave: decoupling explicit world logic, physics, and 3D layout in executable code/simulators from photorealistic appearance synthesis via video diffusion models and real-time streaming neural renderers.",
+      "paper_count": 155,
+      "sub_file_count": 4,
+      "sub_files": [
+        {
+          "file": "code_world_models_and_stateful_engines.md",
+          "title": "Code World Models, Executable World Brains & Stateful Engines",
+          "rationale": "Core Code World Models (CWM, CWM 2.0, Programmable World Model, CoDeR, BoxWorld, WorldRuler, CS:WM, JiT-World, Film World Model, FastCWM, WorldScape 3.0, AuraWorld, etc.) separating executable rules/state from video generation.",
+          "paper_count": 26,
+          "year_range": "2025-2026",
+          "representative_papers": [
+            "EvolveWM (2612.20739)",
+            "HiDream Video (HiDream-A1) (2612.22396)",
+            "JiT-World (2612.22951)",
+            "Film World Model (2612.24488)",
+            "WorldMax (2612.25832)",
+            "AuraWorld (2612.26709)"
+          ]
+        },
+        {
+          "file": "generative_renderers_and_appearance_memory.md",
+          "title": "Proxy-Conditioned Generative Renderers & Persistent Appearance Memory",
+          "rationale": "Real-time causal streaming neural renderers translating code/engine proxies into photorealistic video (Matrix-Game 4.0, Zing-1.0, SolarRenderer, EdenLive, CSVR, MaLiang, Vidu S3) plus surface/3DGS/coordinate revisit memory (M2R, Paintress, Ref-Renderer, MemCWM, MemoRenderer, Onto, Object Anchor).",
+          "paper_count": 52,
+          "year_range": "2025-2026",
+          "representative_papers": [
+            "NeuRender (2612.31579)",
+            "RenderWeave (2612.35623)",
+            "Code as Memory (2612.36366)",
+            "StreamRender-H3 (2612.39090)",
+            "WorldGPT (2612.41293)",
+            "PixRenderer (2612.41443)"
+          ]
+        },
+        {
+          "file": "physics_and_previs_proxy_video.md",
+          "title": "Physics-Simulator & 3D-Previs Proxy-Guided Video Generation",
+          "rationale": "Using executable physics solvers, Blender/Three.js draft videos, articulated motion programs, or early LLM layout plans as structural/physical proxies or privileged training context for video diffusion (GPT4Motion, PhysGen, VideoCoCo, Video-Coder, Coda-DaVinci, PhysOPSD, DominoPlanner, PhysVideo, CineCoder, CodeV, VideoRSI).",
+          "paper_count": 49,
+          "year_range": "2023-2026",
+          "representative_papers": [
+            "PhysVideo (2612.03471)",
+            "InterPlay (2612.05419)",
+            "Code-As-Policy (CAP) (2612.06940)",
+            "CodeV (2612.07890)",
+            "Articulated Motion Programming (2612.25288)",
+            "World Before Pixels (2612.37228)"
+          ]
+        },
+        {
+          "file": "embodied_driving_and_domain_cwms.md",
+          "title": "Domain-Specialized Code World Models (Robotics, Driving, GUI & Real-World)",
+          "rationale": "Code World Models and proxy-video pipelines specialized for robot manipulation and navigation (AW-0, BWM-Forge, DemoFoundry, SimPWM, NavCWM, EleNav, ST-CWM, VPTwin), autonomous driving (DriveBlox, CodeWAM, Seoul Drive Model), surgical/wildfire/architectural worlds (SWoMo, Design2Real), and renderable-HTML mobile GUI world models (gWorld, Code2World, AppDeltaWorld).",
+          "paper_count": 28,
+          "year_range": "2024-2026",
+          "representative_papers": [
+            "EleNav (2612.07016)",
+            "ST-CWM (2612.10326)",
+            "Seoul Drive Model (2612.11222)",
+            "Design2Real (2612.24569)",
+            "CoSiT (2612.34071)",
+            "MoRA-World (2612.40964)"
+          ]
+        }
+      ]
+    },
+    {
+      "folder": "04_programmatic_video_editing_and_vfx",
+      "title": "04. Programmatic Video Editing, Post-Production Agents & Procedural VFX",
+      "axis": "Programmatic Video Editing & Procedural VFX (Video + Code -> Edited Video)",
+      "rationale": "Agentic and programmatic pipelines that edit, cut, synchronize, composite, or augment existing footage through executable timelines, FFmpeg/CLI code, NLE projects, point-track programs, After Effects JSON, 3DGS physics scripts, particle systems, and GLSL shaders.",
+      "paper_count": 42,
+      "sub_file_count": 2,
+      "sub_files": [
+        {
+          "file": "agentic_nle_and_timeline_editing.md",
+          "title": "Agentic Non-Linear Video Editing, Executable Timelines & Motion Code",
+          "rationale": "Multi-agent and RL-trained video editors producing executable timelines, multi-track montages, music-synced mashups, FFmpeg/CLI scripts, edit-local 3D proxy edits, point-track transformation code, and reusable ad/short-video templates.",
+          "paper_count": 25,
+          "year_range": "2023-2026",
+          "representative_papers": [
+            "Agentic Video Motion Editing (2612.17336)",
+            "AdMuse Video (2612.28881)",
+            "VE-Coder (2612.36125)",
+            "ACT (Make Room for the Text) (2612.36434)",
+            "UniVA-Skill (2612.37753)",
+            "Video Editing is a Coding Problem (2612.39604)"
+          ]
+        },
+        {
+          "file": "procedural_vfx_and_shaders.md",
+          "title": "Procedural VFX, Particle Systems, 3DGS Physics Effects & Shaders",
+          "rationale": "Generating editable VFX projects (After Effects JSON, Unreal Niagara, closed-vocabulary multi-engine effect trees), pose-driven procedural graphics scripts, real-time 3DGS physics/flow VFX code, and interactive GLSL shader evolution.",
+          "paper_count": 17,
+          "year_range": "2019-2026",
+          "representative_papers": [
+            "ShadAR (2602.17481)",
+            "ParticleGen (2608.00629)",
+            "PromptPoseFX (2611.20485)",
+            "3AGameFactory-VFX (2612.03822)",
+            "VFXGen (2612.22765)",
+            "PercepTune (2612.40376)"
+          ]
+        }
+      ]
+    },
+    {
+      "folder": "05_inverse_video_to_code_and_real2sim",
+      "title": "05. Inverse Video->Code: De-Rendering, Program Recovery & Agentic Real2Sim",
+      "axis": "Inverse Video->Code (Pixels/Video -> Executable Programs & Simulations)",
+      "rationale": "Recovering editable, verifiable executable programs from dynamic visual observations: UI/Scratch/CAD/3D de-rendering, monocular video-to-physics Real2Sim digital twins, and inducing executable game world models from visual gameplay.",
+      "paper_count": 70,
+      "sub_file_count": 3,
+      "sub_files": [
+        {
+          "file": "video_to_code_and_program_recovery.md",
+          "title": "Video-to-Code De-Rendering, UI/Scratch Recovery & Visual Coding RL",
+          "rationale": "Reconstructing interactive HTML/CSS/JS, virtual science labs, verified Scratch programs, moving-camera CadQuery CAD, and general multi-medium 2D/3D/animation programs directly from video observations (Video2Code, CodingDINO, VidCADeau, ViScratch, Checked Program Recovery, Lab2Sim-Edu, Screen2Bench, VIGA, Decompile to Learn).",
+          "paper_count": 9,
+          "year_range": "2025-2026",
+          "representative_papers": [
+            "Checked Program Recovery (2607.00635)",
+            "Lab2Sim (EduVideo2Code) (2611.02928)",
+            "Screen2Bench (2611.39246)",
+            "CodingDINO (2611.40817)",
+            "VidCADeau (2612.10776)",
+            "Decompile to Learn (2612.11310)"
+          ]
+        },
+        {
+          "file": "video_to_4d_physics_and_real2sim.md",
+          "title": "Monocular & Embodied Video-to-Simulation (Agentic Real2Sim)",
+          "rationale": "Coding agents turning real-world, film, driving, orchard, or robot demonstration videos into executable Blender/MuJoCo/Isaac/Warp 4D simulations, physics equations in code, and sim-to-real digital twins (MAVE, SceneAnything, Harness4D, PhysCoder, Equations Not Networks, WorldMirror, Real2Gym, RoboUniverse-10K, Narcissus, Ego2Robot, ReEnact).",
+          "paper_count": 46,
+          "year_range": "2020-2026",
+          "representative_papers": [
+            "Equations, Not Networks (2612.16265)",
+            "PhysCoder (2612.16566)",
+            "Film2World (2612.16144)",
+            "Narcissus (2612.26114)",
+            "Ego2Robot (2612.28251)",
+            "ExecWorld (2612.31059)"
+          ]
+        },
+        {
+          "file": "visual_game_rule_induction_and_play.md",
+          "title": "Visual Game Rule Induction & Test-Time Executable Game Twins",
+          "rationale": "Inferring executable Python/Pygame/VGDL game world models and transition mechanics from raw visual gameplay traces and interactive frames across Atari, browser games, and ARC-AGI-3 (PoE-World, Mind-Studio, VisualPatchWorld, PlaySmith, Tycho, Twin, Kepler, OPINE-World).",
+          "paper_count": 15,
+          "year_range": "2017-2026",
+          "representative_papers": [
+            "VisualPatchWorld (2607.25236)",
+            "Tycho (2607.28287)",
+            "Twin (2608.14490)",
+            "Kepler (2610.00834)",
+            "PlaySmith (2611.35702)",
+            "GameRecon (2612.08539)"
+          ]
+        }
+      ]
+    },
+    {
+      "folder": "06_code_driven_video_reasoning_and_self_play",
+      "title": "06. Bidirectional & Analytical: Code-Driven Video Reasoning, Self-Play & Emerging Frontiers",
+      "axis": "Bidirectional / Analytical Video<->Code Reasoning, Memory, Self-Play & Frontier Paradigms",
+      "rationale": "Using executable code, symbolic/temporal logic, persistent programmatic memory, self-evolving harnesses, and closed-loop executable-world self-play to reason over videos — plus emerging <3-paper cross-domain paradigms that bridge code and video in novel ways.",
+      "paper_count": 58,
+      "sub_file_count": 4,
+      "sub_files": [
+        {
+          "file": "visual_programming_and_symbolic_video_qa.md",
+          "title": "Visual Programming, Temporal Logic & Spatial Code for Video Reasoning",
+          "rationale": "Procedural Python programs for VideoQA (ViperGPT, ProViQ, VideoPro), event-graph & temporal-logic neuro-symbolic verifiers (ENTER, RT-NeuS, TimeLogicQA, FVScore, EviChain), and explicit 3D spatial-code grounding (Spatial Code, Geometric Code, WRAP, Spatial Harness, Agentic Geometric Perception).",
+          "paper_count": 21,
+          "year_range": "2023-2026",
+          "representative_papers": [
+            "Spatial Harness (2611.11344)",
+            "FVScore (2611.22673)",
+            "WRAP (World As a Program) (2611.40532)",
+            "Agentic Geometric Perception (2612.06322)",
+            "EviChain (2612.06956)",
+            "CourtCode (2612.37331)"
+          ]
+        },
+        {
+          "file": "coding_agents_memory_and_harness_evolution.md",
+          "title": "Terminal Coding Agents, Programmatic Video Memory & Harness Evolution",
+          "rationale": "Sandboxed/terminal coding agents solving long/cross-video understanding via REPL code execution (OmniCoding, VideoGeneralist, VideoPkg, HPP), executable streaming/multimodal video memory and corpus compilers (PMM, MemEvo, VCC), and recursive harness self-improvement (MetaVideoAgent, Video-RSI, VideoEvolve, VideoEvoHarness, VideoHarness-SRSI, MoHA).",
+          "paper_count": 16,
+          "year_range": "2026",
+          "representative_papers": [
+            "Programmatic Multimodal Memory (2611.41408)",
+            "VideoPkg (2612.06392)",
+            "Video Corpus Compiler (VCC) (2612.06693)",
+            "VideoGeneralist (2612.23244)",
+            "VideoAHE (2612.30523)",
+            "OneCritic (2612.40984)"
+          ]
+        },
+        {
+          "file": "executable_world_self_play.md",
+          "title": "Bidirectional Read-Write Worlds & Executable-World Self-Play",
+          "rationale": "Closed-loop bidirectional systems compiling videos into executable worlds for probing, counterfactual self-play, belief-state planning, and recursive world-model improvement (Asking the World, VideoCoS, Tempo-Zero, PhysEvolve, Ego2World, EgoVine, Code2RSI, AVA-Encoder).",
+          "paper_count": 12,
+          "year_range": "2026",
+          "representative_papers": [
+            "Tempo-Zero (2610.32433)",
+            "PhysEvolve (2610.34921)",
+            "VideoCoS (2611.35375)",
+            "Predictive Code Worlds (2611.36808)",
+            "Code2RSI (2611.40749)",
+            "World2Code (2612.41084)"
+          ]
+        },
+        {
+          "file": "emerging_and_cross_domain.md",
+          "title": "Emerging & Cross-Domain Code<->Video Paradigms",
+          "rationale": "High-potential nascent (<3 paper) frontier directions preserved without shoehorning: executable YUV video program latents (Code-as-VAE), universal multimodal code syntax (OmniSyntax), coding-vs-diffusion visual reasoning (Solve Vision with Code), visual provenance & watermarking across code-rendered video, declarative video-query rendering compilers (Vidformer), executable artistic style modules (CodeArtist), video-guided hardware/sim co-design (RoboBuilder), and parametric sign-language avatar DSLs (MMS Player).",
+          "paper_count": 9,
+          "year_range": "2025-2026",
+          "representative_papers": [
+            "RoboBuilder (2611.23855)",
+            "Solve Vision with Code (2611.34813)",
+            "Evidence Not in Pixels (2612.32296)",
+            "CodeArtist (2611.38908)",
+            "OmniSyntax (2612.15424)",
+            "Code-as-VAE (2612.22347)"
+          ]
+        }
+      ]
+    },
+    {
+      "folder": "07_benchmarks_and_surveys",
+      "title": "07. Cross-Cutting Evaluation Benchmarks & Surveys",
+      "axis": "Cross-Cutting Support: Evaluation Benchmarks, Diagnostic Protocols & Surveys",
+      "rationale": "Dedicated evaluation suites, verifiable benchmarks, and comprehensive literature surveys spanning all Code<->Video interaction directions (cross-linked back to their respective method folders, while method-first papers that also release benchmarks remain in Folders 01-06 with cross-refs here).",
+      "paper_count": 95,
+      "sub_file_count": 5,
+      "sub_files": [
+        {
+          "file": "forward_2d_and_web_benchmarks.md",
+          "title": "Benchmarks: Forward 2D Code-to-Video, Motion Graphics & Interactive Web",
+          "rationale": "Benchmarks evaluating Manim/STEM educational code-to-video, data-video stories, SVG motion graphics, general-purpose T2V/I2V/V2V code video, cross-route video evaluators, and dynamic interactive web artifacts.",
+          "paper_count": 20,
+          "year_range": "2025-2026",
+          "representative_papers": [
+            "MotionGraphicsBench (2611.10592)",
+            "DynoGen (doi:10.1145/3767308.3834912)",
+            "VisualArtifactSpec 1.0 (2611.21382)",
+            "CodingVBench (2611.36927)",
+            "FrontierAnimation (2612.33372)",
+            "VS-Code Bench (2612.34255)"
+          ]
+        },
+        {
+          "file": "3d_world_and_game_benchmarks.md",
+          "title": "Benchmarks: Executable 3D/4D Worlds, Physics Solvers & Game Development",
+          "rationale": "Benchmarks assessing coding agents building physics-accurate 3D/4D worlds, graphics physics solvers, Three.js voxel worlds, interactive XR apps, and full 2D/3D playable games (from briefs or via interactive play).",
+          "paper_count": 23,
+          "year_range": "2026",
+          "representative_papers": [
+            "GameAtlas (2611.36351)",
+            "GameRecreationBench (2611.41733)",
+            "3DSceneBench (2612.25847)",
+            "GameEvoBench (2612.28293)",
+            "GRACE-Bench (2612.34164)",
+            "3DGameAgentBench (2612.41291)"
+          ]
+        },
+        {
+          "file": "proxy_and_video_editing_benchmarks.md",
+          "title": "Benchmarks: Proxy-Guided Rendering & Programmatic Video Editing",
+          "rationale": "Diagnostic benchmarks separating proxy construction from generative video rendering (PROWBench, WorldDraft, ProxyGenBench, ClayBench, PrevisWorld) alongside real-footage post-production, audio-video code editing, and reconstruct-then-edit benchmarks (AgenticVBench, Timeline-Bench, AVCodeEdit, VEDIT-Bench, ReelCodeBench, FrontierVideo, FrontierCutBench).",
+          "paper_count": 14,
+          "year_range": "2026",
+          "representative_papers": [
+            "FrontierVideo (2611.39988)",
+            "ClayBench (2611.40848)",
+            "AVCodeEdit (2611.41298)",
+            "PrevisWorld (2612.02018)",
+            "AgenticVBench Pro (2612.14340)",
+            "FrontierCutBench (2612.29424)"
+          ]
+        },
+        {
+          "file": "inverse_video2code_and_real2sim_benchmarks.md",
+          "title": "Benchmarks: Inverse Video-to-Code & Agentic 4D Real2Sim",
+          "rationale": "Benchmarks testing recovery of executable HTML/JS web animations, screen-recorded editing intents, code-as-video-caption, physical ODE/simulator code, animated Blender 4D scenes, and simulation-ready robotics/driving twins directly from videos.",
+          "paper_count": 20,
+          "year_range": "2025-2026",
+          "representative_papers": [
+            "SceneWright (2611.40692)",
+            "RIFT (2611.41314)",
+            "RoboSimReady (2612.00957)",
+            "CAESR-Bench (2612.19738)",
+            "4DCodeArena (2612.22564)",
+            "DriveMirror (2612.29442)"
+          ]
+        },
+        {
+          "file": "surveys_and_position_papers.md",
+          "title": "Surveys, Taxonomies & Position Papers",
+          "rationale": "Comprehensive surveys and conceptual roadmaps synthesizing Code-to-Video, Code World Models, Video Models as Generative Renderers, 3D Coding, Vector Graphics Program Synthesis, Agentic Computer Graphics, Multimodal Code Intelligence, Agentic World Modeling, and Animated Data Video Tools.",
+          "paper_count": 18,
+          "year_range": "2025-2026",
+          "representative_papers": [
+            "Generative Renderers Survey (2612.02428)",
+            "Coding2Anything (2612.11844)",
+            "3D Coding Survey (2612.17181)",
+            "Vector Graphics Generation Survey (2612.27804)",
+            "Code2Anything (Co-Evolution) (2612.32888)",
+            "Visual Coding (2612.39129)"
+          ]
+        }
+      ]
+    }
+  ],
+  "cross_cutting_summaries": {
+    "cross_posttraining_rl": {
+      "title": "Post-Training RL & Execution-Verified Distillation (GRPO / RLOO / OPSD / Rejection-Sampling)",
+      "paper_count": 41,
+      "description": "Papers training compact or frontier Code<->Video models via render-aware RL, execution-verified GRPO, preference backpropagation, or on-policy self-distillation."
+    },
+    "cross_harness_and_rsi": {
+      "title": "Agent Harnesses, Recursive Self-Improvement (RSI), Skill Libraries & Caching Systems",
+      "paper_count": 61,
+      "description": "Papers focusing on reusable agent harnesses, automated harness evolution, skill distillation, episodic failure memory, and exact frame/KV caching."
+    },
+    "cross_realtime_streaming": {
+      "title": "Real-Time & Streaming Interactive Code-to-Video Renderers",
+      "paper_count": 49,
+      "description": "Causal distilled few-step neural renderers and streaming Code World Models achieving real-time/interactive FPS from executable proxies."
+    },
+    "cross_benchmarks_in_method_papers": {
+      "title": "Benchmarks & Datasets Introduced Inside Method-First Papers",
+      "paper_count": 97,
+      "description": "Method papers in Folders 01-06 that also contribute notable evaluation benchmarks (linked from Folder 07 index tables via relative paths)."
+    },
+    "folder_cross_links": {
+      "01_forward_2d_programmatic_video": 43,
+      "02_forward_3d_simulation_and_games": 64,
+      "03_proxy_and_code_world_models": 45,
+      "04_programmatic_video_editing_and_vfx": 22,
+      "05_inverse_video_to_code_and_real2sim": 68,
+      "06_code_driven_video_reasoning_and_self_play": 11,
+      "07_benchmarks_and_surveys": 83
+    }
+  }
+}

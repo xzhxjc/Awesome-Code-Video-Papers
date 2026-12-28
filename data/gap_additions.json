@@ -1,0 +1,1055 @@
+{
+  "generated_date": "2026-12-18",
+  "auditor": "independent_gap_audit",
+  "total_verified_additions": 31,
+  "arxiv_verified_count": 30,
+  "doi_verified_count": 1,
+  "by_target_file": {
+    "01_forward_2d_programmatic_video/data_videos_and_presentations.md": 5,
+    "01_forward_2d_programmatic_video/interactive_web_and_live_decks.md": 1,
+    "01_forward_2d_programmatic_video/vector_svg_lottie_and_motion_graphics.md": 2,
+    "03_proxy_and_code_world_models/code_world_models_and_stateful_engines.md": 1,
+    "03_proxy_and_code_world_models/generative_renderers_and_appearance_memory.md": 1,
+    "03_proxy_and_code_world_models/physics_and_previs_proxy_video.md": 1,
+    "04_programmatic_video_editing_and_vfx/agentic_nle_and_timeline_editing.md": 2,
+    "04_programmatic_video_editing_and_vfx/procedural_vfx_and_shaders.md": 2,
+    "05_inverse_video_to_code_and_real2sim/video_to_4d_physics_and_real2sim.md": 7,
+    "05_inverse_video_to_code_and_real2sim/visual_game_rule_induction_and_play.md": 1,
+    "06_code_driven_video_reasoning_and_self_play/coding_agents_memory_and_harness_evolution.md": 1,
+    "06_code_driven_video_reasoning_and_self_play/executable_world_self_play.md": 1,
+    "06_code_driven_video_reasoning_and_self_play/visual_programming_and_symbolic_video_qa.md": 6
+  },
+  "note": "Genuinely missing Code<->Video papers discovered via independent adversarial blind-spot search across 6 edge niches (30 live-verified via export.arxiv.org + 1 live-verified via CrossRef DOI; 0 overlap with papers_master.json or excluded_borderline.json), integrated as CV-419 to CV-449.",
+  "additions": [
+    {
+      "canonical_id": "arxiv:2005.11212",
+      "arxiv_id": "2005.11212",
+      "url": "https://arxiv.org/abs/2005.11212",
+      "code_or_project_url": null,
+      "title": "Symbolic Pregression: Discovering Physical Laws from Distorted Video",
+      "short_name": "Symbolic Pregression",
+      "date": "2020-05-19",
+      "authors": [
+        "Silviu-Marian Udrescu",
+        "Max Tegmark"
+      ],
+      "venue": "Physical Review E 2021",
+      "interaction_direction": "Inverse Video->Code",
+      "code_medium": "Symbolic Differential Equations of Motion from Raw Video",
+      "primary_folder": "05_inverse_video_to_code_and_real2sim",
+      "primary_file": "video_to_4d_physics_and_real2sim.md",
+      "cross_refs": [],
+      "abstract": "We present a method for unsupervised learning of equations of motion for objects in raw and optionally distorted unlabeled video. We first train an autoencoder that maps each video frame into a low-dimensional latent space where the laws of motion are as simple as possible, by minimizing a combination of non-linearity, acceleration and prediction error. Differential equations describing the motion are then discovered using Pareto-optimal symbolic regression. We find that our pre-regression (\"pregression\") step is able to rediscover Cartesian coordinates of unlabeled moving objects even when the video is distorted by a generalized lens. Using intuition from multidimensional knot-theory, we find that the pregression step is facilitated by first adding extra latent space dimensions to avoid topological problems during training and then removing these extra dimensions via principal component analysis.",
+      "verified": true,
+      "verification_source": "export.arxiv.org live API (2026-12-18)",
+      "sources": [
+        "independent_gap_audit"
+      ],
+      "niche": "Niche 4: Video-to-Physics Symbolic Equation Discovery Precursor",
+      "inclusion_rationale": "Foundational MIT work discovering exact symbolic differential equations of motion directly from raw and lens-distorted unlabeled video via autoencoder pregression and Pareto-optimal symbolic regression."
+    },
+    {
+      "canonical_id": "arxiv:2110.15358",
+      "arxiv_id": "2110.15358",
+      "url": "https://arxiv.org/abs/2110.15358",
+      "code_or_project_url": "http://vrdp.csail.mit.edu/",
+      "title": "Dynamic Visual Reasoning by Learning Differentiable Physics Models from Video and Language",
+      "short_name": "VRDP",
+      "date": "2021-10-28",
+      "authors": [
+        "Mingyu Ding",
+        "Zhenfang Chen",
+        "Tao Du",
+        "Ping Luo",
+        "Joshua B. Tenenbaum",
+        "Chuang Gan"
+      ],
+      "venue": "NeurIPS 2021",
+      "interaction_direction": "Inverse Video->Code",
+      "code_medium": "Differentiable Rigid-Body Physics Simulator from Video",
+      "primary_folder": "05_inverse_video_to_code_and_real2sim",
+      "primary_file": "video_to_4d_physics_and_real2sim.md",
+      "cross_refs": [
+        "06_code_driven_video_reasoning_and_self_play"
+      ],
+      "abstract": "In this work, we propose a unified framework, called Visual Reasoning with Differ-entiable Physics (VRDP), that can jointly learn visual concepts and infer physics models of objects and their interactions from videos and language. This is achieved by seamlessly integrating three components: a visual perception module, a concept learner, and a differentiable physics engine. The visual perception module parses each video frame into object-centric trajectories and represents them as latent scene representations. The concept learner grounds visual concepts (e.g., color, shape, and material) from these object-centric representations based on the language, thus providing prior knowledge for the physics engine. The differentiable physics model, implemented as an impulse-based differentiable rigid-body simulator, performs differentiable physical simulation based on the grounded concepts to infer physical properties, such as mass, restitution, and velocity, by fitting the simulated trajectories into the video observations. Consequently, these learned concepts and physical models can explain what we have seen and imagine what is about to happen in future and counterfactual scenarios. Integrating differentiable physics into the dynamic reasoning framework offers several appealing benefits. More accurate dynamics prediction in learned physics models enables state-of-the-art performance on both synthetic and real-world benchmarks while still maintaining high transparency and interpretability; most notably, VRDP improves the accuracy of predictive and counterfactual questions by 4.5% and 11.5% compared to its best counterpart. VRDP is also highly data-efficient: physical parameters can be optimized from very few videos, and even a single video can be sufficient. Finally, with all physical parameters inferred, VRDP can quickly learn new concepts from a few examples.",
+      "verified": true,
+      "verification_source": "export.arxiv.org live API (2026-12-18)",
+      "sources": [
+        "independent_gap_audit"
+      ],
+      "niche": "Niche 4: Inverse Physics Simulation from Video Precursor (NeurIPS 2021)",
+      "inclusion_rationale": "Foundational MIT CSAIL framework parsing videos and language into grounded object concepts and an executable differentiable impulse-based physics engine for predictive and counterfactual visual reasoning."
+    },
+    {
+      "canonical_id": "doi:10.1145/3544548.3581472",
+      "arxiv_id": null,
+      "url": "https://doi.org/10.1145/3544548.3581472",
+      "code_or_project_url": null,
+      "title": "DataParticles: Block-based and Language-oriented Authoring of Animated Unit Visualizations",
+      "short_name": "DataParticles",
+      "date": "2023-04-19",
+      "authors": [
+        "Yining Cao",
+        "Jane L E",
+        "Chen Zhu-Tian",
+        "Haijun Xia"
+      ],
+      "venue": "CHI 2023",
+      "interaction_direction": "Forward Code->Video (2D)",
+      "code_medium": "Language-Oriented Animated Unit-Vis Specification",
+      "primary_folder": "01_forward_2d_programmatic_video",
+      "primary_file": "data_videos_and_presentations.md",
+      "cross_refs": [],
+      "abstract": "Unit visualizations have been widely used in data storytelling within interactive articles and videos. However, authoring data stories that contain animated unit visualizations is challenging due to the tedious, time-consuming process of switching back and forth between writing a narrative and configuring the accompanying visualizations and animations. To streamline this process, we present DataParticles, a block-based story editor that leverages the latent connections between text, data, and visualizations to help creators flexibly prototype, explore, and iterate on a story narrative and its corresponding visualizations. To inform the design of DataParticles, we interviewed 6 domain experts and studied a dataset of 44 existing animated unit visualizations to identify the narrative patterns and congruence principles they employed. A user study with 9 experts showed that DataParticles can significantly simplify the process of authoring data stories with animated unit visualizations by encouraging exploration and supporting fast prototyping.",
+      "verified": true,
+      "verification_source": "api.crossref.org live DOI API (2026-12-18)",
+      "sources": [
+        "independent_gap_audit"
+      ],
+      "niche": "Niche 2: Data Storytelling & Animated Charts (CHI)",
+      "inclusion_rationale": "CHI 2023 language-oriented block-based specification for authoring animated unit visualizations in data stories; direct sibling to DataClips, CAST, Data Animator, and Narrative Motion Blocks."
+    },
+    {
+      "canonical_id": "arxiv:2308.03921",
+      "arxiv_id": "2308.03921",
+      "url": "https://arxiv.org/abs/2308.03921",
+      "code_or_project_url": null,
+      "title": "Spellburst: A Node-based Interface for Exploratory Creative Coding with Natural Language Prompts",
+      "short_name": "Spellburst",
+      "date": "2023-08-07",
+      "authors": [
+        "Tyler Angert",
+        "Miroslav Ivan Suzara",
+        "Jenny Han",
+        "Christopher Lawrence Pondoc",
+        "Hariharan Subramonyam"
+      ],
+      "venue": "UIST 2023",
+      "interaction_direction": "Forward Code->Video (2D)",
+      "code_medium": "p5.js Creative Coding / Generative Animation Code",
+      "primary_folder": "01_forward_2d_programmatic_video",
+      "primary_file": "interactive_web_and_live_decks.md",
+      "cross_refs": [
+        "04_programmatic_video_editing_and_vfx"
+      ],
+      "abstract": "Creative coding tasks are often exploratory in nature. When producing digital artwork, artists usually begin with a high-level semantic construct such as a \"stained glass filter\" and programmatically implement it by varying code parameters such as shape, color, lines, and opacity to produce visually appealing results. Based on interviews with artists, it can be effortful to translate semantic constructs to program syntax, and current programming tools don't lend well to rapid creative exploration. To address these challenges, we introduce Spellburst, a large language model (LLM) powered creative-coding environment. Spellburst provides (1) a node-based interface that allows artists to create generative art and explore variations through branching and merging operations, (2) expressive prompt-based interactions to engage in semantic programming, and (3) dynamic prompt-driven interfaces and direct code editing to seamlessly switch between semantic and syntactic exploration. Our evaluation with artists demonstrates Spellburst's potential to enhance creative coding practices and inform the design of computational creativity tools that bridge semantic and syntactic spaces.",
+      "verified": true,
+      "verification_source": "export.arxiv.org live API (2026-12-18)",
+      "sources": [
+        "independent_gap_audit"
+      ],
+      "niche": "Niche 6: p5.js / Creative Coding Precursors (UIST 2023)",
+      "inclusion_rationale": "Landmark UIST 2023 LLM-powered creative-coding environment generating, branching, and live-editing p5.js generative animation sketches with semantic prompts and dynamic parameter controls."
+    },
+    {
+      "canonical_id": "arxiv:2402.10294",
+      "arxiv_id": "2402.10294",
+      "url": "https://arxiv.org/abs/2402.10294",
+      "code_or_project_url": null,
+      "title": "LAVE: LLM-Powered Agent Assistance and Language Augmentation for Video Editing",
+      "short_name": "LAVE",
+      "date": "2024-02-15",
+      "authors": [
+        "Bryan Wang",
+        "Yuliang Li",
+        "Zhaoyang Lv",
+        "Haijun Xia",
+        "Yan Xu",
+        "Raj Sodhi"
+      ],
+      "venue": "ACM IUI 2024",
+      "interaction_direction": "Programmatic Video Editing & VFX",
+      "code_medium": "LLM Agent -> Python Timeline Editing Functions",
+      "primary_folder": "04_programmatic_video_editing_and_vfx",
+      "primary_file": "agentic_nle_and_timeline_editing.md",
+      "cross_refs": [],
+      "abstract": "Video creation has become increasingly popular, yet the expertise and effort required for editing often pose barriers to beginners. In this paper, we explore the integration of large language models (LLMs) into the video editing workflow to reduce these barriers. Our design vision is embodied in LAVE, a novel system that provides LLM-powered agent assistance and language-augmented editing features. LAVE automatically generates language descriptions for the user's footage, serving as the foundation for enabling the LLM to process videos and assist in editing tasks. When the user provides editing objectives, the agent plans and executes relevant actions to fulfill them. Moreover, LAVE allows users to edit videos through either the agent or direct UI manipulation, providing flexibility and enabling manual refinement of agent actions. Our user study, which included eight participants ranging from novices to proficient editors, demonstrated LAVE's effectiveness. The results also shed light on user perceptions of the proposed LLM-assisted editing paradigm and its impact on users' creativity and sense of co-creation. Based on these findings, we propose design implications to inform the future development of agent-assisted content editing.",
+      "verified": true,
+      "verification_source": "export.arxiv.org live API (2026-12-18)",
+      "sources": [
+        "independent_gap_audit"
+      ],
+      "niche": "Niche 1: Programmatic / Agentic NLE Video Editing Precursor",
+      "inclusion_rationale": "Foundational ACM IUI 2024 Adobe/UofT video editing agent that translates natural-language objectives over language-augmented footage into executable Python timeline operations; direct precursor to EditDuet."
+    },
+    {
+      "canonical_id": "arxiv:2403.11021",
+      "arxiv_id": "2403.11021",
+      "url": "https://arxiv.org/abs/2403.11021",
+      "code_or_project_url": null,
+      "title": "Towards Neuro-Symbolic Video Understanding",
+      "short_name": "NSVS (Neuro-Symbolic Video Understanding)",
+      "date": "2024-03-16",
+      "authors": [
+        "Minkyu Choi",
+        "Harsh Goel",
+        "Mohammad Omama",
+        "Yunhao Yang",
+        "Sahil Shah",
+        "Sandeep Chinchali"
+      ],
+      "venue": "ECCV 2024",
+      "interaction_direction": "Bidirectional / Video<->Code Reasoning",
+      "code_medium": "State Machines & Temporal Logic (TL) Formulae for Video",
+      "primary_folder": "06_code_driven_video_reasoning_and_self_play",
+      "primary_file": "visual_programming_and_symbolic_video_qa.md",
+      "cross_refs": [],
+      "abstract": "The unprecedented surge in video data production in recent years necessitates efficient tools to extract meaningful frames from videos for downstream tasks. Long-term temporal reasoning is a key desideratum for frame retrieval systems. While state-of-the-art foundation models, like VideoLLaMA and ViCLIP, are proficient in short-term semantic understanding, they surprisingly fail at long-term reasoning across frames. A key reason for this failure is that they intertwine per-frame perception and temporal reasoning into a single deep network. Hence, decoupling but co-designing semantic understanding and temporal reasoning is essential for efficient scene identification. We propose a system that leverages vision-language models for semantic understanding of individual frames but effectively reasons about the long-term evolution of events using state machines and temporal logic (TL) formulae that inherently capture memory. Our TL-based reasoning improves the F1 score of complex event identification by 9-15% compared to benchmarks that use GPT4 for reasoning on state-of-the-art self-driving datasets such as Waymo and NuScenes.",
+      "verified": true,
+      "verification_source": "export.arxiv.org live API (2026-12-18)",
+      "sources": [
+        "independent_gap_audit"
+      ],
+      "niche": "Niche 3: Neuro-Symbolic Temporal Logic Video Reasoning (ECCV 2024)",
+      "inclusion_rationale": "Foundational ECCV 2024 paper decoupling VLM per-frame perception from formal state-machine and temporal-logic reasoning over long videos (+9-15% F1 over GPT-4); direct precursor to NeuS-QA and RT-NeuS."
+    },
+    {
+      "canonical_id": "arxiv:2403.14743",
+      "arxiv_id": "2403.14743",
+      "url": "https://arxiv.org/abs/2403.14743",
+      "code_or_project_url": null,
+      "title": "VURF: A General-purpose Reasoning and Self-refinement Framework for Video Understanding",
+      "short_name": "VURF",
+      "date": "2024-03-21",
+      "authors": [
+        "Ahmad Mahmood",
+        "Ashmal Vayani",
+        "Muzammal Naseer",
+        "Salman Khan",
+        "Fahad Shahbaz Khan"
+      ],
+      "venue": "arXiv",
+      "interaction_direction": "Bidirectional / Video<->Code Reasoning",
+      "code_medium": "Executable Visual Programs with Self-Refinement for Video",
+      "primary_folder": "06_code_driven_video_reasoning_and_self_play",
+      "primary_file": "visual_programming_and_symbolic_video_qa.md",
+      "cross_refs": [],
+      "abstract": "Recent studies have demonstrated the effectiveness of Large Language Models (LLMs) as reasoning modules that can deconstruct complex tasks into more manageable sub-tasks, particularly when applied to visual reasoning tasks for images. In contrast, this paper introduces a Video Understanding and Reasoning Framework (VURF) based on the reasoning power of LLMs. Ours is a novel approach to extend the utility of LLMs in the context of video tasks, leveraging their capacity to generalize from minimal input and output demonstrations within a contextual framework. We harness their contextual learning capabilities by presenting LLMs with pairs of instructions and their corresponding high-level programs to generate executable visual programs for video understanding. To enhance the program's accuracy and robustness, we implement two important strategies. \\emph{Firstly,} we employ a feedback-generation approach, powered by GPT-3.5, to rectify errors in programs utilizing unsupported functions. \\emph{Secondly}, taking motivation from recent works on self-refinement of LLM outputs, we introduce an iterative procedure for improving the quality of the in-context examples by aligning the initial outputs to the outputs that would have been generated had the LLM not been bound by the structure of the in-context examples. Our results on several video-specific tasks, including visual QA, video anticipation, pose estimation, and multi-video QA, illustrate these enhancements' efficacy in improving the performance of visual programming approaches for video tasks.",
+      "verified": true,
+      "verification_source": "export.arxiv.org live API (2026-12-18)",
+      "sources": [
+        "independent_gap_audit"
+      ],
+      "niche": "Niche 3: Executable Visual Programming for Video Understanding (2024)",
+      "inclusion_rationale": "Generates executable visual programs for VideoQA, video anticipation, pose estimation, and multi-video QA with LLM error-rectification feedback and iterative in-context program self-refinement."
+    },
+    {
+      "canonical_id": "arxiv:2404.06511",
+      "arxiv_id": "2404.06511",
+      "url": "https://arxiv.org/abs/2404.06511",
+      "code_or_project_url": null,
+      "title": "MoReVQA: Exploring Modular Reasoning Models for Video Question Answering",
+      "short_name": "MoReVQA",
+      "date": "2024-04-09",
+      "authors": [
+        "Juhong Min",
+        "Shyamal Buch",
+        "Arsha Nagrani",
+        "Minsu Cho",
+        "Cordelia Schmid"
+      ],
+      "venue": "CVPR 2024",
+      "interaction_direction": "Bidirectional / Video<->Code Reasoning",
+      "code_medium": "Multi-Stage Modular Executable Sub-Programs & External Memory",
+      "primary_folder": "06_code_driven_video_reasoning_and_self_play",
+      "primary_file": "visual_programming_and_symbolic_video_qa.md",
+      "cross_refs": [],
+      "abstract": "This paper addresses the task of video question answering (videoQA) via a decomposed multi-stage, modular reasoning framework. Previous modular methods have shown promise with a single planning stage ungrounded in visual content. However, through a simple and effective baseline, we find that such systems can lead to brittle behavior in practice for challenging videoQA settings. Thus, unlike traditional single-stage planning methods, we propose a multi-stage system consisting of an event parser, a grounding stage, and a final reasoning stage in conjunction with an external memory. All stages are training-free, and performed using few-shot prompting of large models, creating interpretable intermediate outputs at each stage. By decomposing the underlying planning and task complexity, our method, MoReVQA, improves over prior work on standard videoQA benchmarks (NExT-QA, iVQA, EgoSchema, ActivityNet-QA) with state-of-the-art results, and extensions to related tasks (grounded videoQA, paragraph captioning).",
+      "verified": true,
+      "verification_source": "export.arxiv.org live API (2026-12-18)",
+      "sources": [
+        "independent_gap_audit"
+      ],
+      "niche": "Niche 3: Modular Visual Programming for VideoQA (CVPR 2024)",
+      "inclusion_rationale": "Landmark CVPR 2024 modular reasoning framework overcoming single-stage ViperGPT brittleness via decomposed Event Parser, Grounding, and Reasoning executable sub-programs backed by external memory."
+    },
+    {
+      "canonical_id": "arxiv:2410.03268",
+      "arxiv_id": "2410.03268",
+      "url": "https://arxiv.org/abs/2410.03268",
+      "code_or_project_url": null,
+      "title": "Narrative Player: Reviving Data Narratives with Visuals",
+      "short_name": "Narrative Player",
+      "date": "2024-10-04",
+      "authors": [
+        "Zekai Shao",
+        "Leixian Shen",
+        "Haotian Li",
+        "Yi Shan",
+        "Huamin Qu",
+        "Yun Wang",
+        "Siming Chen"
+      ],
+      "venue": "IEEE TVCG 2024",
+      "interaction_direction": "Forward Code->Video (2D)",
+      "code_medium": "Declarative Data Video Sequence & Animation Spec",
+      "primary_folder": "01_forward_2d_programmatic_video",
+      "primary_file": "data_videos_and_presentations.md",
+      "cross_refs": [],
+      "abstract": "Data-rich documents are commonly found across various fields such as business, finance, and science. However, a general limitation of these documents for reading is their reliance on text to convey data and facts. Visual representation of text aids in providing a satisfactory reading experience in comprehension and engagement. However, existing work emphasizes presenting the insights of local text context, rather than fully conveying data stories within the whole paragraphs and engaging readers. To provide readers with satisfactory data stories, this paper presents Narrative Player, a novel method that automatically revives data narratives with consistent and contextualized visuals. Specifically, it accepts a paragraph and corresponding data table as input and leverages LLMs to characterize the clauses and extract contextualized data facts. Subsequently, the facts are transformed into a coherent visualization sequence with a carefully designed optimization-based approach. Animations are also assigned between adjacent visualizations to enable seamless transitions. Finally, the visualization sequence, transition animations, and audio narration generated by text-to-speech technologies are rendered into a data video. The evaluation results showed that the automatic-generated data videos were well-received by participants and experts for enhancing reading.",
+      "verified": true,
+      "verification_source": "export.arxiv.org live API (2026-12-18)",
+      "sources": [
+        "independent_gap_audit"
+      ],
+      "niche": "Niche 2: Data Storytelling & Animated Charts (IEEE TVCG)",
+      "inclusion_rationale": "IEEE TVCG sequel to WonderFlow/AutoClips that extracts contextualized data facts via LLMs, optimizes visualization sequences with animated transitions and TTS narration, and renders complete data videos."
+    },
+    {
+      "canonical_id": "arxiv:2411.16027",
+      "arxiv_id": "2411.16027",
+      "url": "https://arxiv.org/abs/2411.16027",
+      "code_or_project_url": null,
+      "title": "From Dashcam Videos to Driving Simulations: Stress Testing Automated Vehicles against Rare Events",
+      "short_name": "Dashcam-to-Scenic (CARLA Real2Sim)",
+      "date": "2024-11-25",
+      "authors": [
+        "Yan Miao",
+        "Georgios Fainekos",
+        "Bardh Hoxha",
+        "Hideki Okamoto",
+        "Danil Prokhorov",
+        "Sayan Mitra"
+      ],
+      "venue": "arXiv",
+      "interaction_direction": "Inverse Video->Code",
+      "code_medium": "SCENIC DSL / CARLA Driving Simulation Scripts",
+      "primary_folder": "05_inverse_video_to_code_and_real2sim",
+      "primary_file": "video_to_4d_physics_and_real2sim.md",
+      "cross_refs": [
+        "02_forward_3d_simulation_and_games"
+      ],
+      "abstract": "Testing Automated Driving Systems (ADS) in simulation with realistic driving scenarios is important for verifying their performance. However, converting real-world driving videos into simulation scenarios is a significant challenge due to the complexity of interpreting high-dimensional video data and the time-consuming nature of precise manual scenario reconstruction. In this work, we propose a novel framework that automates the conversion of real-world car crash videos into detailed simulation scenarios for ADS testing. Our approach leverages prompt-engineered Video Language Models(VLM) to transform dashcam footage into SCENIC scripts, which define the environment and driving behaviors in the CARLA simulator, enabling the generation of realistic simulation scenarios. Importantly, rather than solely aiming for one-to-one scenario reconstruction, our framework focuses on capturing the essential driving behaviors from the original video while offering flexibility in parameters such as weather or road conditions to facilitate search-based testing. Additionally, we introduce a similarity metric that helps iteratively refine the generated scenario through feedback by comparing key features of driving behaviors between the real and simulated videos. Our preliminary results demonstrate substantial time efficiency, finishing the real-to-sim conversion in minutes with full automation and no human intervention, while maintaining high fidelity to the original driving events.",
+      "verified": true,
+      "verification_source": "export.arxiv.org live API (2026-12-18)",
+      "sources": [
+        "independent_gap_audit"
+      ],
+      "niche": "Niche 4: Video-to-Simulation DSL Code (Dashcam -> SCENIC/CARLA)",
+      "inclusion_rationale": "Uses prompt-engineered VLMs to convert raw real-world dashcam crash videos into executable SCENIC scripts for the CARLA simulator with iterative sim-vs-real video similarity feedback; direct 2024 precursor to Loop2Scenic and DriveMirror."
+    },
+    {
+      "canonical_id": "arxiv:2503.14957",
+      "arxiv_id": "2503.14957",
+      "url": "https://arxiv.org/abs/2503.14957",
+      "code_or_project_url": "https://github.com/LUNAProject22/KML",
+      "title": "Neuro Symbolic Knowledge Reasoning for Procedural Video Question Answering",
+      "short_name": "KML (Neuro-Symbolic Procedural VideoQA)",
+      "date": "2025-03-19",
+      "authors": [
+        "Basura Fernando",
+        "Thanh-Son Nguyen",
+        "Hong Yang",
+        "Tzeh Yuan Neoh",
+        "Hao Zhang",
+        "Ee Yeo Keat"
+      ],
+      "venue": "arXiv",
+      "interaction_direction": "Bidirectional / Video<->Code Reasoning",
+      "code_medium": "LLM-Generated Executable Neuro-Symbolic Reasoning Programs",
+      "primary_folder": "06_code_driven_video_reasoning_and_self_play",
+      "primary_file": "visual_programming_and_symbolic_video_qa.md",
+      "cross_refs": [
+        "07_benchmarks_and_surveys",
+        "cross_benchmarks_in_method_papers"
+      ],
+      "abstract": "In this work we present Knowledge Module Learning (KML) to understand and reason over procedural tasks that requires models to learn structured and compositional procedural knowledge. KML is a neurosymbolic framework that learns relation categories within a knowledge graph as neural knowledge modules and composes them into executable reasoning programs generated by large language models (LLMs). Each module encodes a specific procedural relation capturing how each entity type such as tools are related to steps, purpose of each tool, and steps of each task. Given a question conditioned on a task shown in a video, then KML performs multistep reasoning with transparent, traceable intermediate states. Our theoretical analysis demonstrated two desired properties of KML. KML satisfy strong optimal conditions for modelling KG relations as neural mappings, providing strong foundations for generalizable procedural reasoning. It also shows a bound on the expected error when it performs multistep reasoning. To evaluate this model, we construct a large procedural knowledge graph (PKG) consisting of diverse instructional domains by integrating the COIN instructional video dataset, and COIN ontology, commonsense relations from ConceptNet, and structured extractions from LLMs, followed by expert verification. We then generate question and answer pairs by applying graph traversal templates over the PKG, constructing the PKR-QA benchmark for procedural knowledge reasoning. Experiments show that KML improves structured reasoning performance while providing interpretable step-by-step traces, outperforming LLM-only and black-box neural baselines. Code is publicly available at https://github.com/LUNAProject22/KML.",
+      "verified": true,
+      "verification_source": "export.arxiv.org live API (2026-12-18)",
+      "sources": [
+        "independent_gap_audit"
+      ],
+      "niche": "Niche 3: Executable Neuro-Symbolic Programs for Procedural VideoQA",
+      "inclusion_rationale": "Composes learned knowledge-graph neural relation modules into LLM-generated executable reasoning programs with traceable intermediate states for procedural VideoQA, alongside the PKR-QA benchmark."
+    },
+    {
+      "canonical_id": "arxiv:2507.03916",
+      "arxiv_id": "2507.03916",
+      "url": "https://arxiv.org/abs/2507.03916",
+      "code_or_project_url": "https://github.com/PAMPAS-Lab/ANA-PPT-Anamation/blob/main/Appendix.pdf",
+      "title": "Animation Needs Attention: A Holistic Approach to Slides Animation Comprehension with Visual-Language Models",
+      "short_name": "ANA (Animation Needs Attention)",
+      "date": "2025-07-05",
+      "authors": [
+        "Yifan Jiang",
+        "Yibo Xue",
+        "Yukun Kang",
+        "Pin Zheng",
+        "Jian Peng",
+        "Feiran Wu",
+        "Changliang Xu"
+      ],
+      "venue": "arXiv",
+      "interaction_direction": "Forward Code->Video (2D)",
+      "code_medium": "PowerPoint Animation JSON / Slide Animation Spec",
+      "primary_folder": "01_forward_2d_programmatic_video",
+      "primary_file": "data_videos_and_presentations.md",
+      "cross_refs": [
+        "05_inverse_video_to_code_and_real2sim",
+        "07_benchmarks_and_surveys",
+        "cross_benchmarks_in_method_papers"
+      ],
+      "abstract": "Slide animations, such as fade-in, fly-in, and wipe, are critical for audience engagement, efficient information delivery, and vivid visual expression. However, most AI-driven slide-generation tools still lack native animation support, and existing vision-language models (VLMs) struggle with animation tasks due to the absence of public datasets and limited temporal-reasoning capabilities. To address this gap, we release the first public dataset for slide-animation modeling: 12,000 triplets of natural-language descriptions, animation JSON files, and rendered videos, collectively covering every built-in PowerPoint effect. Using this resource, we fine-tune Qwen-2.5-VL-7B with Low-Rank Adaptation (LoRA) and achieve consistent improvements over GPT-4.1 and Gemini-2.5-Pro in BLEU-4, ROUGE-L, SPICE, and our Coverage-Order-Detail Assessment (CODA) metric, which evaluates action coverage, temporal order, and detail fidelity. On a manually created test set of slides, the LoRA model increases BLEU-4 by around 60%, ROUGE-L by 30%, and shows significant improvements in CODA-detail. This demonstrates that low-rank adaptation enables reliable temporal reasoning and generalization beyond synthetic data. Overall, our dataset, LoRA-enhanced model, and CODA metric provide a rigorous benchmark and foundation for future research on VLM-based dynamic slide generation.",
+      "verified": true,
+      "verification_source": "export.arxiv.org live API (2026-12-18)",
+      "sources": [
+        "independent_gap_audit"
+      ],
+      "niche": "Niche 2: Slide-to-Video & Animation JSON Code",
+      "inclusion_rationale": "Releases 12,000 NL-description / PowerPoint animation JSON / rendered video triplets, fine-tunes Qwen-2.5-VL-7B LoRA for video<->animation-JSON modeling, and introduces the CODA temporal animation metric."
+    },
+    {
+      "canonical_id": "arxiv:2507.06830",
+      "arxiv_id": "2507.06830",
+      "url": "https://arxiv.org/abs/2507.06830",
+      "code_or_project_url": null,
+      "title": "Physics-Grounded Motion Forecasting via Equation Discovery for Trajectory-Guided Image-to-Video Generation",
+      "short_name": "ReSR-I2V (Equation Discovery I2V)",
+      "date": "2025-07-09",
+      "authors": [
+        "Tao Feng",
+        "Xianbing Zhao",
+        "Zhenhua Chen",
+        "Tien Tsin Wong",
+        "Hamid Rezatofighi",
+        "Gholamreza Haffari",
+        "Lizhen Qu"
+      ],
+      "venue": "arXiv",
+      "interaction_direction": "Hybrid Code->Proxy->Video",
+      "code_medium": "Symbolic Equations of Motion -> Trajectory-Guided I2V Proxy",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "physics_and_previs_proxy_video.md",
+      "cross_refs": [
+        "05_inverse_video_to_code_and_real2sim"
+      ],
+      "abstract": "Recent advances in diffusion-based and autoregressive video generation models have achieved remarkable visual realism. However, these models typically lack accurate physical alignment, failing to replicate real-world dynamics in object motion. This limitation arises primarily from their reliance on learned statistical correlations rather than capturing mechanisms adhering to physical laws. To address this issue, we introduce a novel framework that integrates symbolic regression (SR) and trajectory-guided image-to-video (I2V) models for physics-grounded video forecasting. Our approach extracts motion trajectories from input videos, uses a retrieval-based pre-training mechanism to enhance symbolic regression, and discovers equations of motion to forecast physically accurate future trajectories. These trajectories then guide video generation without requiring fine-tuning of existing models. Evaluated on scenarios in Classical Mechanics, including spring-mass, pendulums, and projectile motions, our method successfully recovers ground-truth analytical equations and improves the physical alignment of generated videos over baseline methods.",
+      "verified": true,
+      "verification_source": "export.arxiv.org live API (2026-12-18)",
+      "sources": [
+        "independent_gap_audit"
+      ],
+      "niche": "Niche 4: Video-to-Physics Equations + Equation-Guided I2V",
+      "inclusion_rationale": "Extracts motion trajectories from input videos, applies retrieval-enhanced symbolic regression to recover analytical equations of motion, and uses equation-forecasted trajectories to guide I2V diffusion models."
+    },
+    {
+      "canonical_id": "arxiv:2508.17597",
+      "arxiv_id": "2508.17597",
+      "url": "https://arxiv.org/abs/2508.17597",
+      "code_or_project_url": null,
+      "title": "SonoCraftAR: Towards Supporting Personalized Authoring of Sound-Reactive AR Interfaces by Deaf and Hard of Hearing Users",
+      "short_name": "SonoCraftAR",
+      "date": "2025-08-25",
+      "authors": [
+        "Jaewook Lee",
+        "Davin Win Kyi",
+        "Leejun Kim",
+        "Jenny Peng",
+        "Gagyeom Lim",
+        "Jeremy Zhengqi Huang",
+        "Dhruv Jain",
+        "Jon E. Froehlich"
+      ],
+      "venue": "IEEE ISMAR-Adjunct 2025",
+      "interaction_direction": "Programmatic Video Editing & VFX",
+      "code_medium": "Procedural Audio-Reactive Vector Graphics Animation Code",
+      "primary_folder": "04_programmatic_video_editing_and_vfx",
+      "primary_file": "procedural_vfx_and_shaders.md",
+      "cross_refs": [
+        "01_forward_2d_programmatic_video",
+        "cross_realtime_streaming"
+      ],
+      "abstract": "Augmented reality (AR) has shown promise for supporting Deaf and hard-of-hearing (DHH) individuals by captioning speech and visualizing environmental sounds, yet existing systems do not allow users to create personalized sound visualizations. We present SonoCraftAR, a proof-of-concept prototype that empowers DHH users to author custom sound-reactive AR interfaces using typed natural language input. SonoCraftAR integrates real-time audio signal processing with a multi-agent LLM pipeline that procedurally generates animated 2D interfaces via a vector graphics library. The system extracts the dominant frequency of incoming audio and maps it to visual properties such as size and color, making the visualizations respond dynamically to sound. This early exploration demonstrates the feasibility of open-ended sound-reactive AR interface authoring and discusses future opportunities for personalized, AI-assisted tools to improve sound accessibility.",
+      "verified": true,
+      "verification_source": "export.arxiv.org live API (2026-12-18)",
+      "sources": [
+        "independent_gap_audit"
+      ],
+      "niche": "Niche 6: Audio-Visual / Sound-Reactive Procedural Animation Code",
+      "inclusion_rationale": "Multi-agent LLM pipeline that procedurally generates animated 2D vector graphics code dynamically coupled to real-time audio signal frequencies for sound-reactive AR visual overlays."
+    },
+    {
+      "canonical_id": "arxiv:2509.07484",
+      "arxiv_id": "2509.07484",
+      "url": "https://arxiv.org/abs/2509.07484",
+      "code_or_project_url": "https://gaowenshuo.github.io/LINR-bridge/",
+      "title": "LINR Bridge: Vector Graphic Animation via Neural Implicits and Video Diffusion Priors",
+      "short_name": "LINR Bridge",
+      "date": "2025-09-09",
+      "authors": [
+        "Wenshuo Gao",
+        "Xicheng Lan",
+        "Luyao Zhang",
+        "Shuai Yang"
+      ],
+      "venue": "ICIPW 2025",
+      "interaction_direction": "Forward Code->Video (2D)",
+      "code_medium": "SVG / Layered Implicit Neural Vector Animation",
+      "primary_folder": "01_forward_2d_programmatic_video",
+      "primary_file": "vector_svg_lottie_and_motion_graphics.md",
+      "cross_refs": [],
+      "abstract": "Vector graphics, known for their scalability and user-friendliness, provide a unique approach to visual content compared to traditional pixel-based images. Animation of these graphics, driven by the motion of their elements, offers enhanced comprehensibility and controllability but often requires substantial manual effort. To automate this process, we propose a novel method that integrates implicit neural representations with text-to-video diffusion models for vector graphic animation. Our approach employs layered implicit neural representations to reconstruct vector graphics, preserving their inherent properties such as infinite resolution and precise color and shape constraints, which effectively bridges the large domain gap between vector graphics and diffusion models. The neural representations are then optimized using video score distillation sampling, which leverages motion priors from pretrained text-to-video diffusion models. Finally, the vector graphics are warped to match the representations resulting in smooth animation. Experimental results validate the effectiveness of our method in generating vivid and natural vector graphic animations, demonstrating significant improvement over existing techniques that suffer from limitations in flexibility and animation quality.",
+      "verified": true,
+      "verification_source": "export.arxiv.org live API (2026-12-18)",
+      "sources": [
+        "independent_gap_audit"
+      ],
+      "niche": "Niche 2: Vector / SVG Animation",
+      "inclusion_rationale": "Animates vector graphics by coupling layered implicit neural representations with video diffusion SDS priors to deform SVG geometry smoothly while preserving resolution independence; direct sibling to LiveSketch and AniClipart."
+    },
+    {
+      "canonical_id": "arxiv:2509.07680",
+      "arxiv_id": "2509.07680",
+      "url": "https://arxiv.org/abs/2509.07680",
+      "code_or_project_url": null,
+      "title": "CAViAR: Critic-Augmented Video Agentic Reasoning",
+      "short_name": "CAViAR",
+      "date": "2025-09-09",
+      "authors": [
+        "Sachit Menon",
+        "Ahmet Iscen",
+        "Arsha Nagrani",
+        "Tobias Weyand",
+        "Carl Vondrick",
+        "Cordelia Schmid"
+      ],
+      "venue": "arXiv",
+      "interaction_direction": "Bidirectional / Video<->Code Reasoning",
+      "code_medium": "Iterative Python Video-Reasoning Programs + Trajectory Critic",
+      "primary_folder": "06_code_driven_video_reasoning_and_self_play",
+      "primary_file": "visual_programming_and_symbolic_video_qa.md",
+      "cross_refs": [],
+      "abstract": "Video understanding has seen significant progress in recent years, with models' performance on perception from short clips continuing to rise. Yet, multiple recent benchmarks, such as LVBench, Neptune, and ActivityNet-RTL, show performance wanes for tasks requiring complex reasoning on videos as queries grow more complex and videos grow longer. In this work, we ask: can existing perception capabilities be leveraged to successfully perform more complex video reasoning? In particular, we develop a large language model agent given access to video modules as subagents or tools. Rather than following a fixed procedure to solve queries as in previous work such as Visual Programming, ViperGPT, and MoReVQA, the agent uses the results of each call to a module to determine subsequent steps. Inspired by work in the textual reasoning domain, we introduce a critic to distinguish between instances of successful and unsuccessful sequences from the agent. We show that the combination of our agent and critic achieve strong performance on the previously-mentioned datasets.",
+      "verified": true,
+      "verification_source": "export.arxiv.org live API (2026-12-18)",
+      "sources": [
+        "independent_gap_audit"
+      ],
+      "niche": "Niche 3: Critic-Augmented Agentic Code Reasoning for Long Videos",
+      "inclusion_rationale": "Advances beyond fixed-program ViperGPT/MoReVQA by letting an LLM agent iteratively write and execute Python video-reasoning programs over perception modules with a critic verifying execution trajectories on LVBench and Neptune."
+    },
+    {
+      "canonical_id": "arxiv:2509.18041",
+      "arxiv_id": "2509.18041",
+      "url": "https://arxiv.org/abs/2509.18041",
+      "code_or_project_url": "https://utaustin-swarmlab.github.io/NeuS-QA/",
+      "title": "NeuS-QA: Grounding Long-Form Video Understanding in Temporal Logic and Neuro-Symbolic Reasoning",
+      "short_name": "NeuS-QA",
+      "date": "2025-09-22",
+      "authors": [
+        "Sahil Shah",
+        "S P Sharan",
+        "Harsh Goel",
+        "Minkyu Choi",
+        "Mustafa Munir",
+        "Manvik Pasula",
+        "Radu Marculescu",
+        "Sandeep Chinchali"
+      ],
+      "venue": "arXiv",
+      "interaction_direction": "Bidirectional / Video<->Code Reasoning",
+      "code_medium": "Temporal Logic Specifications + Video Automaton Model Checking",
+      "primary_folder": "06_code_driven_video_reasoning_and_self_play",
+      "primary_file": "visual_programming_and_symbolic_video_qa.md",
+      "cross_refs": [],
+      "abstract": "While vision-language models (VLMs) excel at tasks involving single images or short videos, they still struggle with Long Video Question Answering (LVQA) due to its demand for complex multi-step temporal reasoning. Vanilla approaches, which simply sample frames uniformly and feed them to a VLM along with the question, incur significant token overhead. This forces aggressive downsampling of long videos, causing models to miss fine-grained visual structure, subtle event transitions, and key temporal cues. Recent works attempt to overcome these limitations through heuristic approaches; however, they lack explicit mechanisms for encoding temporal relationships and fail to provide any formal guarantees that the sampled context actually encodes the compositional or causal logic required by the question. To address these foundational gaps, we introduce NeuS-QA, a training-free, plug-and-play neuro-symbolic pipeline for LVQA. NeuS-QA first translates a natural language question into a logic specification that models the temporal relationship between frame-level events. Next, we construct a video automaton to model the video's frame-by-frame event progression, and finally employ model checking to compare the automaton against the specification to identify all video segments that satisfy the question's logical requirements. Only these logic-verified segments are submitted to the VLM, thus improving interpretability, reducing hallucinations, and enabling compositional reasoning without modifying or fine-tuning the model. Experiments on the LongVideoBench and CinePile LVQA benchmarks show that NeuS-QA significantly improves performance by over 10%, particularly on questions involving event ordering, causality, and multi-step reasoning. We open-source our code at https://utaustin-swarmlab.github.io/NeuS-QA/.",
+      "verified": true,
+      "verification_source": "export.arxiv.org live API (2026-12-18)",
+      "sources": [
+        "independent_gap_audit"
+      ],
+      "niche": "Niche 3: Formal Temporal Logic & Model Checking for Long VideoQA",
+      "inclusion_rationale": "Translates long-video QA queries into formal temporal logic specifications, builds a frame-level video automaton, and runs model checking to select logic-verified segments (+10%+ on LongVideoBench & CinePile); direct predecessor to RT-NeuS."
+    },
+    {
+      "canonical_id": "arxiv:2509.25857",
+      "arxiv_id": "2509.25857",
+      "url": "https://arxiv.org/abs/2509.25857",
+      "code_or_project_url": null,
+      "title": "Vector sketch animation generation with differentiable motion trajectories",
+      "short_name": "DMT Vector Sketch Animation",
+      "date": "2025-09-30",
+      "authors": [
+        "Xinding Zhu",
+        "Xinye Yang",
+        "Shuyang Zheng",
+        "Zhexin Zhang",
+        "Fei Gao",
+        "Jing Huang",
+        "Jiazhou Chen"
+      ],
+      "venue": "arXiv",
+      "interaction_direction": "Forward Code->Video (2D)",
+      "code_medium": "Parametric Polynomial Stroke Trajectories (SVG Vector Sketch)",
+      "primary_folder": "01_forward_2d_programmatic_video",
+      "primary_file": "vector_svg_lottie_and_motion_graphics.md",
+      "cross_refs": [
+        "05_inverse_video_to_code_and_real2sim"
+      ],
+      "abstract": "Sketching is a direct and inexpensive means of visual expression. Though image-based sketching has been well studied, video-based sketch animation generation is still very challenging due to the temporal coherence requirement. In this paper, we propose a novel end-to-end automatic generation approach for vector sketch animation. To solve the flickering issue, we introduce a Differentiable Motion Trajectory (DMT) representation that describes the frame-wise movement of stroke control points using differentiable polynomial-based trajectories. DMT enables global semantic gradient propagation across multiple frames, significantly improving the semantic consistency and temporal coherence, and producing high-framerate output. DMT employs a Bernstein basis to balance the sensitivity of polynomial parameters, thus achieving more stable optimization. Instead of implicit fields, we introduce sparse track points for explicit spatial modeling, which improves efficiency and supports long-duration video processing. Evaluations on DAVIS and LVOS datasets demonstrate the superiority of our approach over SOTA methods. Cross-domain validation on 3D models and text-to-video data confirms the robustness and compatibility of our approach.",
+      "verified": true,
+      "verification_source": "export.arxiv.org live API (2026-12-18)",
+      "sources": [
+        "independent_gap_audit"
+      ],
+      "niche": "Niche 2: Vector / SVG Sketch Animation",
+      "inclusion_rationale": "Represents vector sketch animation via differentiable Bernstein-basis polynomial motion trajectories over sparse stroke control points, turning reference videos and T2V priors into temporally coherent vector animations."
+    },
+    {
+      "canonical_id": "arxiv:2510.03341",
+      "arxiv_id": "2510.03341",
+      "url": "https://arxiv.org/abs/2510.03341",
+      "code_or_project_url": null,
+      "title": "OpusAnimation: Code-Based Dynamic Chart Generation",
+      "short_name": "OpusAnimation",
+      "date": "2025-10-02",
+      "authors": [
+        "Bozheng Li",
+        "Miao Yang",
+        "Zhenhan Chen",
+        "Jiawang Cao",
+        "Mushui Liu",
+        "Yi Lu",
+        "Yongliang Wu",
+        "Bin Zhang",
+        "Yangguang Ji",
+        "Licheng Tang",
+        "Jay Wu",
+        "Wenbo Zhu"
+      ],
+      "venue": "arXiv",
+      "interaction_direction": "Forward Code->Video (2D)",
+      "code_medium": "Executable Dynamic Chart Animation Code",
+      "primary_folder": "01_forward_2d_programmatic_video",
+      "primary_file": "data_videos_and_presentations.md",
+      "cross_refs": [
+        "05_inverse_video_to_code_and_real2sim",
+        "07_benchmarks_and_surveys",
+        "cross_posttraining_rl",
+        "cross_benchmarks_in_method_papers"
+      ],
+      "abstract": "Dynamic Chart Generation (DCG) involves producing code-rendered animated visualizations as charts. While recent advances in multi-modal large language models (MLLMs) have significantly improved their capability on static chart generation and comprehension, MLLMs' potential for handling dynamic chart generation and understanding remains underexplored. To bridge this research gap, we introduce DCG-Bench (Dynamic Chart Generation Benchmark), the first benchmark evaluating MLLM's capability on dynamic chart generation tasks from three dimensions: Simple Text-to-Chart, Detailed Text-to-Chart, and Video-to-Chart tasks. We construct DCG-8K, a high-quality DCG dataset with annotations covering instruction-code-video triplets and QA pairs for both code and video evaluation. Based on DCG-8K, we explored a two-stage training recipe, proposing Joint-Code-Visual Reward for group relative policy optimization to construct expert MLLM Qwen2.5-VL-DCG-3B for the DCG task. Our benchmarking result reveals shortcomings of existing MLLMs in the visual-to-chart task, and our model beats the best open-sourced MLLM with an average 8.31% performance gain across three tasks, and shows on par performance against proprietary models with only 3B parameters, proving the effectiveness of our training recipe. Our code and dataset will be publicly available.",
+      "verified": true,
+      "verification_source": "export.arxiv.org live API (2026-12-18)",
+      "sources": [
+        "independent_gap_audit"
+      ],
+      "niche": "Niche 2: Animated Charts & Code-Based Dynamic Chart Generation",
+      "inclusion_rationale": "Introduces Dynamic Chart Generation (DCG) with DCG-8K instruction-code-video triplets, DCG-Bench (Text-to-Chart and Video-to-Chart), and Joint-Code-Visual Reward GRPO training Qwen2.5-VL-DCG-3B."
+    },
+    {
+      "canonical_id": "arxiv:2602.17481",
+      "arxiv_id": "2602.17481",
+      "url": "https://arxiv.org/abs/2602.17481",
+      "code_or_project_url": null,
+      "title": "ShadAR: LLM-driven shader generation to transform visual perception in Augmented Reality",
+      "short_name": "ShadAR",
+      "date": "2026-02-19",
+      "authors": [
+        "Yanni Mei",
+        "Samuel Wendt",
+        "Florian Mueller",
+        "Jan Gugenheimer"
+      ],
+      "venue": "arXiv",
+      "interaction_direction": "Programmatic Video Editing & VFX",
+      "code_medium": "Real-Time LLM-Generated Shader Code (AR Viewport)",
+      "primary_folder": "04_programmatic_video_editing_and_vfx",
+      "primary_file": "procedural_vfx_and_shaders.md",
+      "cross_refs": [
+        "cross_realtime_streaming"
+      ],
+      "abstract": "Augmented Reality (AR) can simulate various visual perceptions, such as how individuals with colorblindness see the world. However, these simulations require developers to predefine each visual effect, limiting flexibility. We present ShadAR, an AR application enabling real-time transformation of visual perception through shader generation using large language models (LLMs). ShadAR allows users to express their visual intent via natural language, which is interpreted by an LLM to generate corresponding shader code. This shader is then compiled real-time to modify the AR headset viewport. We present our LLM-driven shader generation pipeline and demonstrate its ability to transform visual perception for inclusiveness and creativity.",
+      "verified": true,
+      "verification_source": "export.arxiv.org live API (2026-12-18)",
+      "sources": [
+        "independent_gap_audit"
+      ],
+      "niche": "Niche 6: Real-Time LLM Shader Code Generation for Video/AR",
+      "inclusion_rationale": "Translates natural-language visual intent via LLMs into executable shader code compiled in real time to transform live AR headset video viewports; direct companion to AI Co-Artist."
+    },
+    {
+      "canonical_id": "arxiv:2602.19516",
+      "arxiv_id": "2602.19516",
+      "url": "https://arxiv.org/abs/2602.19516",
+      "code_or_project_url": null,
+      "title": "Pixel2Phys: Distilling Governing Laws from Visual Dynamics",
+      "short_name": "Pixel2Phys",
+      "date": "2026-02-23",
+      "authors": [
+        "Ruikun Li",
+        "Jun Yao",
+        "Yingfan Hua",
+        "Shixiang Tang",
+        "Biqing Qi",
+        "Bin Liu",
+        "Wanli Ouyang",
+        "Yan Lu"
+      ],
+      "venue": "CVPR 2026",
+      "interaction_direction": "Inverse Video->Code",
+      "code_medium": "MLLM-Agent Discovered Symbolic Governing Equations from Video",
+      "primary_folder": "05_inverse_video_to_code_and_real2sim",
+      "primary_file": "video_to_4d_physics_and_real2sim.md",
+      "cross_refs": [],
+      "abstract": "Discovering physical laws directly from high-dimensional visual data is a long-standing human pursuit but remains a formidable challenge for machines, representing a fundamental goal of scientific intelligence. This task is inherently difficult because physical knowledge is low-dimensional and structured, whereas raw video observations are high-dimensional and redundant, with most pixels carrying little or no physical meaning. Extracting concise, physically relevant variables from such noisy data remains a key obstacle. To address this, we propose Pixel2Phys, a collaborative multi-agent framework adaptable to any Multimodal Large Language Model (MLLM). It emulates human scientific reasoning by employing a structured workflow to extract formalized physical knowledge through iterative hypothesis generation, validation, and refinement. By repeatedly formulating, and refining candidate equations on high-dimensional data, it identifies the most concise representations that best capture the underlying physical evolution. This automated exploration mimics the iterative workflow of human scientists, enabling AI to reveal interpretable governing equations directly from raw observations. Across diverse simulated and real-world physics videos, Pixel2Phys discovers accurate, interpretable governing equations and maintaining stable long-term extrapolation where baselines rapidly diverge.",
+      "verified": true,
+      "verification_source": "export.arxiv.org live API (2026-12-18)",
+      "sources": [
+        "independent_gap_audit"
+      ],
+      "niche": "Niche 4: Video-to-Physics Governing Equations (CVPR 2026)",
+      "inclusion_rationale": "CVPR 2026 main-track multi-agent MLLM framework that iteratively formulates, validates, and refines concise symbolic governing equations directly from simulated and real-world physics videos."
+    },
+    {
+      "canonical_id": "arxiv:2607.02590",
+      "arxiv_id": "2607.02590",
+      "url": "https://arxiv.org/abs/2607.02590",
+      "code_or_project_url": null,
+      "title": "OmniPresent: Generating Coherent Presentation Suites from Scientific Papers",
+      "short_name": "OmniPresent",
+      "date": "2026-07-01",
+      "authors": [
+        "Qianli Ma",
+        "Jipeng Xiao",
+        "Siyu Wang",
+        "Zhiheng Tian",
+        "Wangyu Feng",
+        "Shibo Wang",
+        "Chang Guo",
+        "Shuochen Chang",
+        "Qingyang Liu",
+        "Zhipeng Zhang"
+      ],
+      "venue": "arXiv",
+      "interaction_direction": "Forward Code->Video (2D)",
+      "code_medium": "Renderable HTML Presentation & Video Suite Code",
+      "primary_folder": "01_forward_2d_programmatic_video",
+      "primary_file": "data_videos_and_presentations.md",
+      "cross_refs": [
+        "07_benchmarks_and_surveys",
+        "cross_benchmarks_in_method_papers"
+      ],
+      "abstract": "Transforming static research papers into dynamic media such as posters, slides, and videos is essential for effective dissemination but remains a labor-intensive challenge. Existing automated approaches often treat these formats in isolation and consequently fail to maintain semantic consistency across the entire presentation suite. We address this fragmentation by formalizing the task of unified presentation suite generation and proposing $\\textbf{OmniPresent}$ to orchestrate the creation of coherent deliverables. Our framework adopts a renderable HTML representation to enable centralized content planning and a self-correcting verify-and-repair loop that actively resolves conflicts across modalities. We further facilitate scalable research in this domain by releasing $\\textbf{OmniPreBench}$, a comprehensive dataset comprising over one thousand papers with paired artifacts, and establishing a rigorous VLM-based evaluation protocol. Empirical results confirm that our method generates high-quality and faithful presentation suites that significantly surpass strong baselines in both accuracy and visual appeal.",
+      "verified": true,
+      "verification_source": "export.arxiv.org live API (2026-12-18)",
+      "sources": [
+        "independent_gap_audit"
+      ],
+      "niche": "Niche 2: Scientific Paper-to-Presentation Video via HTML",
+      "inclusion_rationale": "Transforms scientific papers into coherent posters, slides, and videos via a unified renderable HTML representation with a self-correcting verify-and-repair loop and OmniPreBench (1,000+ papers)."
+    },
+    {
+      "canonical_id": "arxiv:2608.04575",
+      "arxiv_id": "2608.04575",
+      "url": "https://arxiv.org/abs/2608.04575",
+      "code_or_project_url": "https://physmind.github.io/",
+      "title": "PhysMind: From Video to Executable Worlds for Training-Free Physical Reasoning",
+      "short_name": "PhysMind",
+      "date": "2026-08-05",
+      "authors": [
+        "Chen Yang",
+        "Shenxiang Zeng",
+        "Haoyang Zhao",
+        "Zhouyuan Xu",
+        "Youquan He",
+        "Haoyu Li",
+        "Mingyi Deng",
+        "Jiansheng Fan",
+        "Chen Wang"
+      ],
+      "venue": "arXiv",
+      "interaction_direction": "Bidirectional / Video<->Code Reasoning",
+      "code_medium": "Reusable Executable Physical World from Video for Counterfactual QA",
+      "primary_folder": "06_code_driven_video_reasoning_and_self_play",
+      "primary_file": "executable_world_self_play.md",
+      "cross_refs": [
+        "05_inverse_video_to_code_and_real2sim"
+      ],
+      "abstract": "Reliable physical reasoning from video requires understanding how objects move, interact, and respond to interventions. Existing vision-language models (VLMs) often struggle to interpret these dynamics and reason reliably about future and counterfactual outcomes. We introduce PhysMind, a training-free agentic framework that constructs one reusable, question-agnostic executable world per video. PhysMind recovers a temporally consistent dynamic scene through object segmentation, mesh reconstruction, and 6D pose tracking, then fits analytic continuous-time dynamics and latent physical parameters without unrolling a time-stepped simulator. Given a question, it inspects, continues, or edits the world and answers from the resulting trajectories and interactions. Relative to direct chain-of-thought (CoT) reasoning with the same VLM, PhysMind improves accuracy by 38.23 points on CLEVRER and 8.08 points on Physion++. On counterfactual questions, it exceeds the strongest evaluated VLM baseline, GPT-5.5, by 19.25 points.",
+      "verified": true,
+      "verification_source": "export.arxiv.org live API (2026-12-18)",
+      "sources": [
+        "independent_gap_audit"
+      ],
+      "niche": "Niche 3/4: Video-to-Executable-World Counterfactual Reasoning",
+      "inclusion_rationale": "Builds a reusable, question-agnostic executable physical world per video (segmentation, meshes, 6D poses, continuous-time analytic dynamics) and edits/rolls it out to beat GPT-5.5 by +19.25 points on counterfactual QA."
+    },
+    {
+      "canonical_id": "arxiv:2612.17416",
+      "arxiv_id": "2612.17416",
+      "url": "https://arxiv.org/abs/2612.17416",
+      "code_or_project_url": null,
+      "title": "A Reusable Production System for Casual Puzzle Game Ad Creatives: Design, Implementation, and Production Practice",
+      "short_name": "Melo Game Creative Studio (melo-gcs)",
+      "date": "2026-09-20",
+      "authors": [
+        "Dongyuan Li",
+        "Yuwei Liu"
+      ],
+      "venue": "Technical Report",
+      "interaction_direction": "Programmatic Video Editing & VFX",
+      "code_medium": "CLI Editable Video Projects / Headless Chromium + After Effects & Blender",
+      "primary_folder": "04_programmatic_video_editing_and_vfx",
+      "primary_file": "agentic_nle_and_timeline_editing.md",
+      "cross_refs": [
+        "05_inverse_video_to_code_and_real2sim"
+      ],
+      "abstract": "Casual puzzle-game advertisements require recurring changes to tile faces, materials, stacks, effects, and interaction pacing. In the team's generative editing workflow, preserving local edits across frames and maintaining plausible gameplay required repeated selection and rework. Meanwhile, professional source projects retained underused objects, animations, materials, and compositing relationships. This technical report presents Melo Game Creative Studio (melo-gcs) and a reusable production system integrating external agents, an element library, and professional authoring tools. Existing source projects can be edited directly or provide reusable elements for multimodal retrieval and assembly. When no source project is available, an agent can build an editable project from a reference video through the melo-gcs CLI. Projects separate gameplay recordings, presentation timing, and element references to support subsequent appearance, layout, action, and pacing edits. Chromium GPU rendering supports browser-based and headless video production; native After Effects or Blender refinement is used when browser output does not meet design requirements. Three cases illustrate source-project layout editing, save-and-reload checks at sampled frames, and variants made from original assets. Author-confirmed production records describe 18 groups of four variants: 72 videos were exported during a reported two-hour production stage, and 50 (69.4 percent) passed internal review and were deployed. Recorded model token charges were below US$1 per produced video, excluding other production costs. The report brings together implementation, cases, and production observations to document a practical route to advertisement variants through reuse of existing designs, domain-specific authoring, and browser rendering.",
+      "verified": true,
+      "verification_source": "export.arxiv.org live API (2026-12-18)",
+      "sources": [
+        "independent_gap_audit"
+      ],
+      "niche": "Niche 1: CLI / After Effects / Blender / Headless Browser Video Production",
+      "inclusion_rationale": "Production programmatic video ad system where agents build editable projects from reference videos via melo-gcs CLI and render variants via headless Chromium GPU with After Effects/Blender fallback."
+    },
+    {
+      "canonical_id": "arxiv:2609.34221",
+      "arxiv_id": "2609.34221",
+      "url": "https://arxiv.org/abs/2609.34221",
+      "code_or_project_url": "https://laiyindagm.github.io/WorldWeave/",
+      "title": "WorldWeave: Growing Persistent Geometric Worlds for Video Generation",
+      "short_name": "WorldWeave",
+      "date": "2026-09-28",
+      "authors": [
+        "Yifan Huang",
+        "Lifan Jiang",
+        "Qingyue Hao",
+        "Cheng Chen",
+        "Boxi Wu",
+        "Xiaoxue Ren",
+        "Xiaofei He",
+        "Dehai Zhao"
+      ],
+      "venue": "arXiv",
+      "interaction_direction": "Hybrid Code->Proxy->Video",
+      "code_medium": "Deterministic 3D Geometry Compilation -> Depth Proxy Video",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "generative_renderers_and_appearance_memory.md",
+      "cross_refs": [
+        "02_forward_3d_simulation_and_games"
+      ],
+      "abstract": "Despite rapid progress, world models still lack explicit, persistent structural memory, making it difficult to preserve consistent world structure during continual scene expansion and cross-view revisits. To address this limitation, we present WorldWeave, a world generation framework that decouples world-state maintenance from visual rendering. Specifically, WorldWeave combines continual elevation-map generation with agent-guided scene organization and stitching to build an expandable explicit 3D world that incrementally extends structural memory while preserving existing structure. First, its terrain module uses diffusion-based image outpainting to generate continuous metric elevation maps under neighborhood conditioning and boundary constraints. Next, an agent integrates user intent, terrain evidence, and cross-region connectivity constraints to construct scenes through hierarchical semantic planning, deterministic geometry compilation, and local revision. Finally, during visual generation, planned camera trajectories query world geometry through a read-only interface, producing depth sequences that guide video synthesis without writing the generated results back into the world state. As a result, structural memory remains independent of short-window video generation, enabling continual expansion without predefined map boundaries and providing a consistent geometric basis for observations across trajectories and repeated visits.",
+      "verified": true,
+      "verification_source": "export.arxiv.org live API (2026-12-18)",
+      "sources": [
+        "independent_gap_audit"
+      ],
+      "niche": "Niche 5/3: Persistent Geometric World Compilation for Video Generation",
+      "inclusion_rationale": "Decouples persistent structural world-state maintenance from neural rendering using agentic hierarchical semantic planning, deterministic geometry compilation, and read-only depth-sequence queries guiding video generation."
+    },
+    {
+      "canonical_id": "arxiv:2610.01614",
+      "arxiv_id": "2610.01614",
+      "url": "https://arxiv.org/abs/2610.01614",
+      "code_or_project_url": "https://madaoer.github.io/projects/oneira",
+      "title": "Oneira: From Open-Ended Generation to Open-World Interaction in Video World Models",
+      "short_name": "Oneira",
+      "date": "2026-10-01",
+      "authors": [
+        "Xindi Yang",
+        "Baolu Li",
+        "Liam Lee",
+        "Zhenfei Yin",
+        "Songxin Zhang",
+        "Zhuoyang Song",
+        "Xu Jia",
+        "Jianfei Cai",
+        "Tien-Tsin Wong",
+        "Bingyi Jing",
+        "Mengyue Yang"
+      ],
+      "venue": "arXiv",
+      "interaction_direction": "Hybrid Code->Proxy->Video",
+      "code_medium": "Coding-Agent Managed World State -> Conditioning Proxy Video",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "code_world_models_and_stateful_engines.md",
+      "cross_refs": [],
+      "abstract": "Generative video world models can now synthesize open-ended environments that agents can navigate and interact with in simple ways. Yet open-ended generation does not imply full interaction: as a generated world expands, newly created content through navigation should expand what the agent can act upon, and as the agent changes the world, those changes should become persistent parts of the environment rather than transient visual effects. We characterize these two requirements as Open-World Interactivity, where newly generated or encountered entities are incorporated into the actionable world, and Persistent State, where interaction outcomes are committed to the world state and continue to influence subsequent observations and interactions. We present Oneira, an interactive video world model that closes the loop between generation and interaction through an explicit, extensible world state managed by a coding agent. Given the current observation and an action or high-level goal, the agent reads the world state, grounds the relevant entities, plans the interaction, and writes its outcome back into a world state table. When exploration reveals new objects, the agent incorporates them from generated observations, allowing the interaction space to expand with the generated world. Meanwhile, previously induced state changes are carried across video segments, making the consequences of interaction persistent parts of subsequent world evolution. The updated world state is rendered along the camera action trajectory into a coarse conditioning video, from which a video generator fills in the appearance, motion, and interaction details not represented in the state. Experiments show that Oneira enables direct and consistent interaction with newly generated objects, while preserving the effects of prior interactions over long horizons. Project page: https://madaoer.github.io/projects/oneira",
+      "verified": true,
+      "verification_source": "export.arxiv.org live API (2026-12-18)",
+      "sources": [
+        "independent_gap_audit"
+      ],
+      "niche": "Niche 1/3: Coding-Agent Stateful Interactive Video World Model",
+      "inclusion_rationale": "Textbook Code World Model closing the generation-interaction loop through an explicit, extensible world state table managed by a coding agent and rendered into coarse conditioning videos for a video generator."
+    },
+    {
+      "canonical_id": "arxiv:2610.10479",
+      "arxiv_id": "2610.10479",
+      "url": "https://arxiv.org/abs/2610.10479",
+      "code_or_project_url": null,
+      "title": "Agentic RSR: Real-to-Sim-to-Real through Scene Reconstruction and Execution-Grounded Robot Policies",
+      "short_name": "Agentic RSR",
+      "date": "2026-10-07",
+      "authors": [
+        "Yihan Li",
+        "Yating Feng",
+        "Shengjiu Sun",
+        "Jianing Chen",
+        "Hao Ren",
+        "Bowen Yang",
+        "Weisheng Xu",
+        "Qiwei Wu",
+        "Hui Cheng",
+        "Renjing Xu"
+      ],
+      "venue": "arXiv",
+      "interaction_direction": "Inverse Video->Code",
+      "code_medium": "MuJoCo Scene Reconstruction + Coding-Agent Executable Policies",
+      "primary_folder": "05_inverse_video_to_code_and_real2sim",
+      "primary_file": "video_to_4d_physics_and_real2sim.md",
+      "cross_refs": [
+        "cross_harness_and_rsi"
+      ],
+      "abstract": "A simulation of a real robot workspace must preserve task-relevant interactions, while policies developed in it must operate on observations available to the real robot. Yet scene reconstruction and policy development are often treated separately. We present Agentic Real-to-Sim-to-Real (Agentic RSR), a framework that links scene reconstruction, policy development, and real-robot execution through the same manipulation task. Given a workspace video, a task description, and a known robot model, an agent recovers metric scale, iteratively refines the scene using visual feedback, and checks task-relevant interactions in MuJoCo. A coding agent then develops an executable policy, progressing from privileged object poses to visual observations and randomized simulation. The policy can interleave multiple observations and actions within one invocation, while the agent uses execution feedback to continue, retry, or revise its approach. A shared task-level interface carries the policy and accumulated experience to the real robot, where fresh observations and safety checks guide execution. Using Claude Opus 5.5 through DeepSeek Harness (DSH), all 18 scenes across two robots pass the joint visual check; mean four-view Depth MAE against reference depth estimates is 0.0808 m, mean Lab $ΔE_{76}$ is 8.01, and mean grayscale SSIM is 0.7338. In real-robot experiments, the aggregate task success rate reaches 80% of the simulation task success rate, indicating substantial retention of simulated performance on hardware. Code and reconstructed scene data will be made publicly available.",
+      "verified": true,
+      "verification_source": "export.arxiv.org live API (2026-12-18)",
+      "sources": [
+        "independent_gap_audit"
+      ],
+      "niche": "Niche 4: Agentic Video-to-MuJoCo Real2Sim & Executable Policies",
+      "inclusion_rationale": "Reconstructs metric-scale MuJoCo scenes from real workspace videos via visual feedback and uses a coding agent (DSH harness) to synthesize execution-grounded robot policies retaining 80% success on real hardware."
+    },
+    {
+      "canonical_id": "arxiv:2610.18835",
+      "arxiv_id": "2610.18835",
+      "url": "https://arxiv.org/abs/2610.18835",
+      "code_or_project_url": "https://robosimstudio.github.io",
+      "title": "RoboSimStudio: An Interactive Toolkit for Human and Agent Rapid Real2Sim of Robot Manipulation Tasks",
+      "short_name": "RoboSimStudio (RSS)",
+      "date": "2026-10-13",
+      "authors": [
+        "Kaiyuan Chen",
+        "Shuangyu Xie",
+        "Uksang Yoo",
+        "Xinyue Zhu",
+        "Cael Magner",
+        "Alvin Zhu",
+        "Daehwa Kim",
+        "Eric Heiden",
+        "Erwin Coumans",
+        "Miles Macklin",
+        "Spencer Huang",
+        "Ken Goldberg"
+      ],
+      "venue": "arXiv",
+      "interaction_direction": "Inverse Video->Code",
+      "code_medium": "Newton Physics Simulator / Editable Agentic Real2Sim Scripts",
+      "primary_folder": "05_inverse_video_to_code_and_real2sim",
+      "primary_file": "video_to_4d_physics_and_real2sim.md",
+      "cross_refs": [
+        "02_forward_3d_simulation_and_games"
+      ],
+      "abstract": "It has been difficult to accurately model the physics of the interaction between a robot and the objects it manipulates, including contact mechanics, coupled contact dynamics, deformations, stiffness and friction. We present RoboSimStudio (RSS), an interactive toolkit that makes choices of solver, contact model, and physical parameters explicit and editable, allowing both humans and coding agents to quickly create and iteratively refine simulations based on observed physical behavior. We implement RSS with the open Newton physics simulation system and describe experiments with human-guided real2sim using (1) visual evaluation, (2) force-feedback and (3) agentic Real2Sim2Real. Code, video and additional information can be found on the project website: https://robosimstudio.github.io",
+      "verified": true,
+      "verification_source": "export.arxiv.org live API (2026-12-18)",
+      "sources": [
+        "independent_gap_audit"
+      ],
+      "niche": "Niche 4: Agentic Video-to-Physics Real2Sim Toolkit",
+      "inclusion_rationale": "Exposes editable Newton physics solver, contact model, and physical parameters so humans and coding agents rapidly build and refine manipulation simulations from observed visual/physical behavior."
+    },
+    {
+      "canonical_id": "arxiv:2610.21498",
+      "arxiv_id": "2610.21498",
+      "url": "https://arxiv.org/abs/2610.21498",
+      "code_or_project_url": null,
+      "title": "GRASE: Geometry-native Real-to-sim Agentic Scene Modeling from Video",
+      "short_name": "GRASE",
+      "date": "2026-10-15",
+      "authors": [
+        "Zhaorui Lin",
+        "Haohan Liu",
+        "Zhen Chen",
+        "Xiangru Huang"
+      ],
+      "venue": "arXiv",
+      "interaction_direction": "Inverse Video->Code",
+      "code_medium": "Closed-Loop Agentic 3D Scene Programs from Video",
+      "primary_folder": "05_inverse_video_to_code_and_real2sim",
+      "primary_file": "video_to_4d_physics_and_real2sim.md",
+      "cross_refs": [],
+      "abstract": "Real-to-sim conversion aims to turn a captured video of a real environment into an editable 3D scene while preserving the geometry and layout of what was observed. Existing methods often follow a one-pass, loosely coupled paradigm: each stage receives only limited feedback from previous stages, allowing errors to propagate without reliable correction and leaving the final scene inconsistent. We present GRASE, an agentic framework that closes this loop by treating the captured multi-view video observations as a standing reference throughout scene modeling. Instead of committing to intermediate estimates, GRASE revises its current hypothesis whenever rendered evidence disagrees with the capture, overcoming the fixed intermediate assumptions of conventional pipelines. Specifically, GRASE first fits the architectural shell and its openings from depth and multi-view cues. An agent then places generated assets in a shared coordinate frame while checking their spatial relationships. Finally, each asset's geometry and placement are refined iteratively to improve agreement across the observed views. By coupling these steps through feedback, GRASE localizes structural discrepancies and revises only the responsible components, while preserving cross-view consistency. The resulting 3D scenes are faithful to the input, consistent across views, and suitable for simulations. In our experiments, GRASE substantially outperforms other state-of-the-art methods, including a direct real-to-sim conversion using GPT6-Astra.",
+      "verified": true,
+      "verification_source": "export.arxiv.org live API (2026-12-18)",
+      "sources": [
+        "independent_gap_audit"
+      ],
+      "niche": "Niche 4: Closed-Loop Agentic Real2Sim from Video",
+      "inclusion_rationale": "Closed-loop agentic Real2Sim framework converting multi-view captured videos into editable simulation-ready 3D scenes by localizing render-vs-capture discrepancies and iteratively revising responsible scene components."
+    },
+    {
+      "canonical_id": "arxiv:2611.28167",
+      "arxiv_id": "2611.28167",
+      "url": "https://arxiv.org/abs/2611.28167",
+      "code_or_project_url": null,
+      "title": "VideoJSON: A Minimal Harness Beats Purpose-Built Memory for Ultra-Long Video Understanding",
+      "short_name": "VideoJSON",
+      "date": "2026-11-20",
+      "authors": [
+        "Wenqi Marshall Guo",
+        "Kuan-Hao Huang",
+        "Junda Chen",
+        "Hao Zhang"
+      ],
+      "venue": "arXiv",
+      "interaction_direction": "Bidirectional / Video<->Code Reasoning",
+      "code_medium": "Structured JSON Video Memory + Sandboxed Python/Bash Search Programs",
+      "primary_folder": "06_code_driven_video_reasoning_and_self_play",
+      "primary_file": "coding_agents_memory_and_harness_evolution.md",
+      "cross_refs": [
+        "cross_harness_and_rsi"
+      ],
+      "abstract": "Answering questions over days or weeks of video requires searching for scattered clues across long timelines. Existing video agents rely on complex memory graphs and fixed retrieval pipelines, which restrict how the agent can search. We propose VideoJSON, a minimal harness for ultra-long video understanding that keeps the memory simple and lets a coding agent write its own search programs. During indexing, a vision-language model turns each minute of video into a single JSON record containing a dense caption and structured fields such as events, entities, places, and speech transcripts. At query time, the agent writes Python or Bash programs in a sandboxed container to filter, link, and read these records over multiple steps, without task-specific training or raw video access. On four ultra-long video benchmarks, VideoJSON with DeepSeek V4.1 Flash outperforms MAGIC-Video by 7.0, 20.0, and 24.75 points on EgoLifeQA, Ego-R1-Bench, and MM-Lifelong Week, and beats the best prior EgoMemReason score by 12.6 points. Across four policy models of increasing capability, VideoJSON's average score rises by up to 11.58 points over the weakest model, compared with at most 5.50 points for MAGIC-Video. Ablations show that both agentic code search and the structured JSON records drive these gains, while adding hourly summaries, extra tools, or video access changes the average score by less than 1.5 points. In addition, fine-tuning Qwen-3.5-Flash on 64 VideoJSON trajectories from an unrelated 100-hour livestream improves its MM-Lifelong scores by up to 8.25 points. Code will be open-sourced after publication.",
+      "verified": true,
+      "verification_source": "export.arxiv.org live API (2026-12-18)",
+      "sources": [
+        "independent_gap_audit"
+      ],
+      "niche": "Niche 3: Code-Based Ultra-Long Video QA & Minimal Programmatic Memory Harness",
+      "inclusion_rationale": "Indexes days/weeks of video into per-minute structured JSON records and lets a sandboxed coding agent write Python/Bash search programs over them, outperforming MAGIC-Video by +7 to +24.75 points across ultra-long VideoQA benchmarks."
+    },
+    {
+      "canonical_id": "arxiv:2612.08539",
+      "arxiv_id": "2612.08539",
+      "url": "https://arxiv.org/abs/2612.08539",
+      "code_or_project_url": "https://github.com/learnmorezhan/GameRecon",
+      "title": "GameRecon: Benchmarking and Advancing Interactive World Reconstruction through Recursive Self-Improvement",
+      "short_name": "GameRecon",
+      "date": "2026-12-05",
+      "authors": [
+        "Hongmin Zhan",
+        "Fanrui Zhang",
+        "Guoxin Wang",
+        "Yunwei Jiang",
+        "Sizhuo Zhou",
+        "Tianqi You",
+        "Jiawei Liu",
+        "Zheng-Jun Zha",
+        "Kaipeng Zhang"
+      ],
+      "venue": "arXiv",
+      "interaction_direction": "Inverse Video->Code",
+      "code_medium": "Browser / Three.js / Godot Game Code via RSI Reconstruction",
+      "primary_folder": "05_inverse_video_to_code_and_real2sim",
+      "primary_file": "visual_game_rule_induction_and_play.md",
+      "cross_refs": [
+        "02_forward_3d_simulation_and_games",
+        "07_benchmarks_and_surveys",
+        "cross_harness_and_rsi",
+        "cross_benchmarks_in_method_papers"
+      ],
+      "abstract": "Games provide controllable microcosms of the real world, where reconstruction requires recovering visual appearance and the complex dynamics governing action-driven evolution. We introduce GameRecon-Bench, a benchmark comprising 32 games implemented using browser-based technologies, Three.js, and Godot, where multimodal agents use a unified action-observation interface to explore reference games without source-code access and reconstruct offline-runnable replicas within a fixed time budget. To assess reconstruction fidelity, we develop a function-aware evaluation framework based on game-specific semantic trees that organize runtime, visual, and source-code evidence into hierarchical functional criteria. The framework systematically evaluates reconstruction quality along two complementary dimensions, Intrinsic Logic and External Rendering, while providing fine-grained, function-level feedback. Evaluations across ten model-harness configurations reveal that reconstructing game progression and outcomes remains more challenging than session control and recovery, with mean scores of 47.50 and 60.03, respectively. To address these limitations, we propose ReconEvolve-rsi, a recursive self-improvement framework that operates without updating model weights. Through dual-loop optimization, it jointly evolves exploration and construction strategies and the mechanism that generates them. On eight held-out games, ReconEvolve-rsi improves Intrinsic Logic and External Rendering scores by 17.62 and 31.45 points, respectively, over the initial agent, outperforming a time-matched control. Together, GameRecon-Bench and ReconEvolve-rsi provide a systematic framework for evaluating and improving interactive world reconstruction, demonstrating that function-level feedback can drive improvements that generalize to unseen games.",
+      "verified": true,
+      "verification_source": "export.arxiv.org live API (2026-12-18)",
+      "sources": [
+        "independent_gap_audit"
+      ],
+      "niche": "Niche 4/6: Inverse Visual Game Reconstruction + Recursive Self-Improvement",
+      "inclusion_rationale": "Introduces GameRecon-Bench (32 browser/Three.js/Godot games reconstructed from black-box interactive visual observations without source code) and ReconEvolve-rsi dual-loop recursive self-improvement (+17.62 logic, +31.45 rendering)."
+    }
+  ]
+}

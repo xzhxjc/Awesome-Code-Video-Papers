@@ -1,0 +1,2939 @@
+{
+  "generated_date": "2026-12-28",
+  "cutoff_date": "2026-12-28",
+  "latest_arxiv_date_observed": "2026-12-24T18:59:57Z",
+  "total_verified_additions": 161,
+  "id_range": "CV-450..CV-610",
+  "by_route": {
+    "route_c": 9,
+    "route_b": 111,
+    "route_d": 8,
+    "route_a": 33
+  },
+  "by_target_file": {
+    "01_forward_2d_programmatic_video/data_videos_and_presentations.md": 10,
+    "01_forward_2d_programmatic_video/interactive_web_and_live_decks.md": 2,
+    "01_forward_2d_programmatic_video/manim_and_stem_explainers.md": 1,
+    "01_forward_2d_programmatic_video/vector_svg_lottie_and_motion_graphics.md": 4,
+    "02_forward_3d_simulation_and_games/playable_games_and_world_modding.md": 8,
+    "02_forward_3d_simulation_and_games/procedural_4d_scenes_and_physics_code.md": 23,
+    "03_proxy_and_code_world_models/code_world_models_and_stateful_engines.md": 3,
+    "03_proxy_and_code_world_models/embodied_driving_and_domain_cwms.md": 11,
+    "03_proxy_and_code_world_models/generative_renderers_and_appearance_memory.md": 22,
+    "03_proxy_and_code_world_models/physics_and_previs_proxy_video.md": 16,
+    "04_programmatic_video_editing_and_vfx/agentic_nle_and_timeline_editing.md": 6,
+    "04_programmatic_video_editing_and_vfx/procedural_vfx_and_shaders.md": 6,
+    "05_inverse_video_to_code_and_real2sim/video_to_4d_physics_and_real2sim.md": 20,
+    "05_inverse_video_to_code_and_real2sim/visual_game_rule_induction_and_play.md": 3,
+    "06_code_driven_video_reasoning_and_self_play/coding_agents_memory_and_harness_evolution.md": 2,
+    "06_code_driven_video_reasoning_and_self_play/emerging_and_cross_domain.md": 1,
+    "06_code_driven_video_reasoning_and_self_play/executable_world_self_play.md": 3,
+    "06_code_driven_video_reasoning_and_self_play/visual_programming_and_symbolic_video_qa.md": 1,
+    "07_benchmarks_and_surveys/3d_world_and_game_benchmarks.md": 6,
+    "07_benchmarks_and_surveys/forward_2d_and_web_benchmarks.md": 5,
+    "07_benchmarks_and_surveys/inverse_video2code_and_real2sim_benchmarks.md": 1,
+    "07_benchmarks_and_surveys/proxy_and_video_editing_benchmarks.md": 1,
+    "07_benchmarks_and_surveys/surveys_and_position_papers.md": 6
+  },
+  "backfilled_code_urls": [
+    {
+      "paper_id": "CV-004",
+      "new_code_or_project_url": "https://github.com/uwdata/gemini",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-005",
+      "new_code_or_project_url": "https://chartanimation.github.io/cast/",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-010",
+      "new_code_or_project_url": "https://github.com/inanevin/Cine-AI",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-013",
+      "new_code_or_project_url": "https://datavideos.github.io/WonderFlow/",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-014",
+      "new_code_or_project_url": "https://datavideos.github.io/Data_Player/",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-015",
+      "new_code_or_project_url": "https://github.com/sxzhang25/MotionVectorization-ProgramTransformation",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-019",
+      "new_code_or_project_url": "https://github.com/Whalefishin/LLM_animation",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-020",
+      "new_code_or_project_url": "https://github.com/jiaxilv/GPT4Motion",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-023",
+      "new_code_or_project_url": "https://github.com/apple/ml-keyframer",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-027",
+      "new_code_or_project_url": "https://vivian-liu.com/#/logomotion",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-031",
+      "new_code_or_project_url": "https://datavideos.github.io/Data-Playwright/",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-039",
+      "new_code_or_project_url": "https://github.com/TIGER-AI-Lab/TheoremExplainAgent",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-043",
+      "new_code_or_project_url": "https://ceyzaguirre4.github.io/codeplexity",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-044",
+      "new_code_or_project_url": "https://github.com/metro-smiles/ProgGen",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-047",
+      "new_code_or_project_url": "https://github.com/morse-benchmark/morse-500-code",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-053",
+      "new_code_or_project_url": "https://github.com/HyperCluster-Tech/manimator",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-056",
+      "new_code_or_project_url": "https://github.com/SamsungSAILMontreal/AVR-Eval-Agent",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-061",
+      "new_code_or_project_url": "https://github.com/Memories-ai-labs/vea-open-source",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-069",
+      "new_code_or_project_url": "https://github.com/hmwang2002/InternSVG",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-073",
+      "new_code_or_project_url": "https://huggingface.co/spaces/PrompTartLAB/Decomate",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-074",
+      "new_code_or_project_url": "https://kakaka0521.github.io/physchoreo_web",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-077",
+      "new_code_or_project_url": "https://github.com/ostadabbas/MoReGen-Multi-Agent-Motion-Reasoning-Engine",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-083",
+      "new_code_or_project_url": "https://github.com/HerzogFL/World-Craft",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-085",
+      "new_code_or_project_url": "https://github.com/zoha-az/ELLMPEG",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-086",
+      "new_code_or_project_url": "https://github.com/f20220374/PhysicsSolutionAgent",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-087",
+      "new_code_or_project_url": "https://github.com/ixlab/vidformer",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-089",
+      "new_code_or_project_url": "https://github.com/jiwatode-mohit/SCM_4_GVGAI",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-090",
+      "new_code_or_project_url": "https://github.com/trillion-labs/gWorld",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-094",
+      "new_code_or_project_url": "https://github.com/waynchi/gamedevbench",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-107",
+      "new_code_or_project_url": "https://pharlency.github.io/Mind-of-Director/",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-114",
+      "new_code_or_project_url": "https://github.com/ZihaoLinQZ/GLANCE-Video-Editing-Agent",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-117",
+      "new_code_or_project_url": "https://github.com/ncudlenco/multiagent_story_system",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-120",
+      "new_code_or_project_url": "https://github.com/yurinoviello/AI_Metaphors",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-122",
+      "new_code_or_project_url": "https://github.com/NJU-LINK/WebCompass",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-123",
+      "new_code_or_project_url": "https://github.com/SuienS/manim-trainer",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-137",
+      "new_code_or_project_url": "https://github.com/positionprivacy/PRISM",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-148",
+      "new_code_or_project_url": "https://github.com/HKBU-KnowComp/MindStudio",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-162",
+      "new_code_or_project_url": "https://github.com/astroseger/arc-3-agents-baseline1",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-164",
+      "new_code_or_project_url": "https://jhedlp.github.io/projects/sga/",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-176",
+      "new_code_or_project_url": "https://github.com/HBDYW/AVA-Encoder",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-180",
+      "new_code_or_project_url": "https://github.com/Lancelot-wy/RefineCut",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-183",
+      "new_code_or_project_url": "https://huggingface.co/collections/Multilingual-Multimodal-NLP/webworld",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-188",
+      "new_code_or_project_url": "https://github.com/LynnReal-AI/LynnReal-Omni",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-191",
+      "new_code_or_project_url": "https://omni2web-bench.github.io/",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-192",
+      "new_code_or_project_url": "https://github.com/Chloe-mxxxxc/Pedagogy-Guided-Generative-Video-Tutors-for-STEM-Learning",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-199",
+      "new_code_or_project_url": "https://github.com/wwwTaylor/StoryEngine",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-200",
+      "new_code_or_project_url": "https://github.com/Charly-chan/SWE-Game",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-218",
+      "new_code_or_project_url": "https://github.com/Haoyue-Yang/GameGo",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-224",
+      "new_code_or_project_url": "https://hongh0.github.io/Fluid-Gen-Zero/",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-228",
+      "new_code_or_project_url": "https://helen1p.github.io/ExeWorldBench/",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-234",
+      "new_code_or_project_url": "https://zihaolinqz.github.io/VHarness-SRSI/",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-236",
+      "new_code_or_project_url": "https://github.com/QwenLM/BlenderWorld",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-240",
+      "new_code_or_project_url": "https://github.com/Zhangyr2022/StateWorldModel",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-241",
+      "new_code_or_project_url": "https://neoworldproject.github.io/Studio",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-248",
+      "new_code_or_project_url": "https://github.com/Visionary-Laboratory/Filmflow",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-250",
+      "new_code_or_project_url": "https://worldmirror-page.github.io/",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-253",
+      "new_code_or_project_url": "https://github.com/yelonhu/PhysEvolve",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-254",
+      "new_code_or_project_url": "https://vibevideobench.github.io/",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-256",
+      "new_code_or_project_url": "https://codecap-bench.github.io/",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-264",
+      "new_code_or_project_url": "https://github.com/black1948/lab2sim",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-280",
+      "new_code_or_project_url": "https://github.com/Lcixs/BWM-Forge",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-282",
+      "new_code_or_project_url": "https://github.com/hebing-sjtu/GameWM",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-304",
+      "new_code_or_project_url": "https://github.com/Zhisheng-researcher/CodeWAM",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-309",
+      "new_code_or_project_url": "https://github.com/Kling-Keye/VibeVideoAgent",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-312",
+      "new_code_or_project_url": "https://github.com/OpenRaiser/NeurCo",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-313",
+      "new_code_or_project_url": "https://solve-vision-with-code.com/",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-319",
+      "new_code_or_project_url": "https://github.com/AlayaLab/MeshAxiom",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-321",
+      "new_code_or_project_url": "https://github.com/OpenRaiser/CodingVBench",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-328",
+      "new_code_or_project_url": "https://github.com/sirujiang/CodeArtist",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-329",
+      "new_code_or_project_url": "https://github.com/som-shahlab/screen2bench",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-332",
+      "new_code_or_project_url": "https://github.com/Hammour-steak/SCENARIO",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-333",
+      "new_code_or_project_url": "https://github.com/FrontierVideo/FrontierVideo",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-336",
+      "new_code_or_project_url": "https://dreammr.github.io/WoRld-As-a-Program/",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-345",
+      "new_code_or_project_url": "https://GameRecreationBench.github.io",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-346",
+      "new_code_or_project_url": "https://github.com/SeonggwanKo/ProxyCam",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-360",
+      "new_code_or_project_url": "https://sc2musa.github.io/CS2_World_Model/",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-361",
+      "new_code_or_project_url": "https://actrinh.github.io/OmniScribble",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-364",
+      "new_code_or_project_url": "https://github.com/mttry/PRProducer",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-373",
+      "new_code_or_project_url": "https://github.com/robingg1/CodeV",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-374",
+      "new_code_or_project_url": "https://github.com/zcychar/Harness4D",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-375",
+      "new_code_or_project_url": "https://github.com/OpenDCAI/Coding2Anything",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-376",
+      "new_code_or_project_url": "https://github.com/AricLau07/ST-CWM-A-Spatiotemporal-Code-World-Mode",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-379",
+      "new_code_or_project_url": "https://github.com/LynnReal-AI/LynnReal",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-381",
+      "new_code_or_project_url": "https://github.com/naver-ai/seoul-drive-model",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-385",
+      "new_code_or_project_url": "https://github.com/TencentARC/WorldRender",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-402",
+      "new_code_or_project_url": "https://huggingface.co/datasets/jz24/4DCodeArena",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-403",
+      "new_code_or_project_url": "https://ykdai.github.io/projects/VFXGen",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-413",
+      "new_code_or_project_url": "https://github.com/NoizAI/AuraWorld",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-415",
+      "new_code_or_project_url": "https://github.com/spencerjlsun/ego2robot-sim",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-423",
+      "new_code_or_project_url": "https://www.dgp.toronto.edu/~bryanw/lave/",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-424",
+      "new_code_or_project_url": "https://github.com/UTAustin-SwarmLab/Neuro-Symbolic-Video-Search-Temporal-Logic",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-425",
+      "new_code_or_project_url": "https://github.com/ahmad-573/vurf",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-426",
+      "new_code_or_project_url": "http://juhongm999.github.io/morevqa",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-427",
+      "new_code_or_project_url": "https://datavideos.github.io/Narrative_Player/",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-440",
+      "new_code_or_project_url": "https://mqleet.github.io/OmniPresent_Page/",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-448",
+      "new_code_or_project_url": "https://github.com/weathon/videojson_release",
+      "verification_source": "Route E arXiv HTML / GitHub / Project Page HTTP 200"
+    },
+    {
+      "paper_id": "CV-261",
+      "new_code_or_project_url": "https://github.com/AgenticGraphics/Awesome-Agentic-Graphics",
+      "verification_source": "Route B official GitHub repository (HTTP 200)"
+    }
+  ],
+  "updated_venues": [
+    {
+      "paper_id": "CV-010",
+      "old_venue": "arXiv",
+      "new_venue": "ACM CHI PLAY 2022 (PACMHCI)",
+      "verification_source": "arXiv comment (PACMHCI Vol. 6 CHIPLAY Art. 223) + DOI 10.1145/3549486 verified via doi.org/api/handles"
+    },
+    {
+      "paper_id": "CV-018",
+      "old_venue": "arXiv",
+      "new_venue": "Discrete and Continuous Models and Applied Computational Science 2023",
+      "verification_source": "arXiv DOI 10.22363/2658-4670-2023-31-2-139-149 verified via doi.org/api/handles"
+    },
+    {
+      "paper_id": "CV-025",
+      "old_venue": "arXiv",
+      "new_venue": "PCSC 2024",
+      "verification_source": "arXiv comment: Accepted for paper presentation at the 24th Philippine Computing Science Congress (PCSC 2024)"
+    },
+    {
+      "paper_id": "CV-425",
+      "old_venue": "arXiv",
+      "new_venue": "NeurIPS 2024 Workshop (Video-Language Models)",
+      "verification_source": "OpenReview NeurIPS.cc/2024/Workshop/Video-Langauge_Models accepted poster (forum S92QnVEzQP)"
+    },
+    {
+      "paper_id": "CV-032",
+      "old_venue": "arXiv",
+      "new_venue": "3DV 2025",
+      "verification_source": "OpenReview 3DV/2025/Conference accepted poster (forum MBF4wjyIzi)"
+    },
+    {
+      "paper_id": "CV-428",
+      "old_venue": "arXiv",
+      "new_venue": "AAAI 2025 Workshop (ML4AD)",
+      "verification_source": "Verified on official ML4AD 2025 workshop proceedings (ml4ad.github.io/files/papers2025/)"
+    },
+    {
+      "paper_id": "CV-035",
+      "old_venue": "arXiv",
+      "new_venue": "SIGGRAPH Asia 2024 Technical Communications",
+      "verification_source": "ACM DOI 10.1145/3681758.3698014 verified via doi.org/api/handles"
+    },
+    {
+      "paper_id": "CV-042",
+      "old_venue": "arXiv",
+      "new_venue": "NeurIPS 2025 (Spotlight)",
+      "verification_source": "OpenReview NeurIPS.cc/2025/Conference spotlight (forum obwRcksFZw) + neurips.cc/virtual/2025/papers.html"
+    },
+    {
+      "paper_id": "CV-043",
+      "old_venue": "arXiv",
+      "new_venue": "ICML 2025",
+      "verification_source": "OpenReview ICML.cc/2025/Conference (forum 6GFPnVHEKB) + icml.cc/virtual/2025/papers.html (PMLR v267)"
+    },
+    {
+      "paper_id": "CV-044",
+      "old_venue": "arXiv",
+      "new_venue": "ICLR 2025 Workshop (World Models)",
+      "verification_source": "OpenReview ICLR.cc/2025/Workshop/World_Models (forum pSjE6gXyRL)"
+    },
+    {
+      "paper_id": "CV-046",
+      "old_venue": "arXiv",
+      "new_venue": "3DV 2026",
+      "verification_source": "OpenReview 3DV/2026/Conference accepted poster (forum C6NzA3BbtR)"
+    },
+    {
+      "paper_id": "CV-051",
+      "old_venue": "arXiv",
+      "new_venue": "EMNLP 2025 (System Demonstrations)",
+      "verification_source": "ACL Anthology https://aclanthology.org/2025.emnlp-demos.58/ (HTTP 200) + DBLP"
+    },
+    {
+      "paper_id": "CV-054",
+      "old_venue": "arXiv",
+      "new_venue": "ACM IVA 2025 Workshop (SLTAT)",
+      "verification_source": "ACM DOI 10.1145/3742886.3756710 verified via doi.org/api/handles"
+    },
+    {
+      "paper_id": "CV-062",
+      "old_venue": "arXiv",
+      "new_venue": "ACL 2026",
+      "verification_source": "ACL Anthology https://aclanthology.org/2026.acl-long.341/ (HTTP 200)"
+    },
+    {
+      "paper_id": "CV-065",
+      "old_venue": "arXiv",
+      "new_venue": "ICLR 2026",
+      "verification_source": "OpenReview ICLR.cc/2026/Conference (forum 1zOp2WPMdZ) + iclr.cc/virtual/2026/papers.html"
+    },
+    {
+      "paper_id": "CV-436",
+      "old_venue": "arXiv",
+      "new_venue": "Eurographics 2026 (CGF)",
+      "verification_source": "Wiley/EG DOI 10.1111/cgf.70335 verified via doi.org/api/handles"
+    },
+    {
+      "paper_id": "CV-437",
+      "old_venue": "arXiv",
+      "new_venue": "COLM 2026",
+      "verification_source": "OpenReview colmweb.org/COLM/2026/Conference (forum pmjnOwPiyf)"
+    },
+    {
+      "paper_id": "CV-067",
+      "old_venue": "arXiv",
+      "new_venue": "NeurIPS 2025 Workshop (SEA)",
+      "verification_source": "OpenReview NeurIPS.cc/2025/Workshop/SEA (forum LvRHonr4gv)"
+    },
+    {
+      "paper_id": "CV-068",
+      "old_venue": "arXiv",
+      "new_venue": "ICML 2026",
+      "verification_source": "OpenReview ICML.cc/2026/Conference (forum QooehkRtN5) + icml.cc/virtual/2026/papers.html"
+    },
+    {
+      "paper_id": "CV-069",
+      "old_venue": "arXiv",
+      "new_venue": "ICLR 2026",
+      "verification_source": "OpenReview ICLR.cc/2026/Conference (forum YxqnNNs3sf) + iclr.cc/virtual/2026/papers.html"
+    },
+    {
+      "paper_id": "CV-074",
+      "old_venue": "arXiv",
+      "new_venue": "ECCV 2026",
+      "verification_source": "Confirmed on eccv.ecva.net/virtual/2026/papers.html + OpenReview ECCV 2026 (forum M6gLXtZwwi)"
+    },
+    {
+      "paper_id": "CV-075",
+      "old_venue": "arXiv",
+      "new_venue": "EvoMUSART 2026",
+      "verification_source": "Springer DOI 10.1007/978-3-032-24350-8_13 verified via doi.org/api/handles + OpenReview"
+    },
+    {
+      "paper_id": "CV-077",
+      "old_venue": "arXiv",
+      "new_venue": "CVPR 2026",
+      "verification_source": "Confirmed on cvpr.thecvf.com/virtual/2026/papers.html + OpenReview thecvf.com/CVPR/2026/Conference"
+    },
+    {
+      "paper_id": "CV-079",
+      "old_venue": "arXiv",
+      "new_venue": "CVPR 2026",
+      "verification_source": "Confirmed on cvpr.thecvf.com/virtual/2026/papers.html + OpenReview thecvf.com/CVPR/2026/Conference"
+    },
+    {
+      "paper_id": "CV-084",
+      "old_venue": "arXiv",
+      "new_venue": "ECCV 2026",
+      "verification_source": "Confirmed on eccv.ecva.net/virtual/2026/papers.html"
+    },
+    {
+      "paper_id": "CV-089",
+      "old_venue": "arXiv",
+      "new_venue": "ICPR 2026",
+      "verification_source": "Confirmed in official repository jiwatode-mohit/SCM_4_GVGAI README (ICPR 2026)"
+    },
+    {
+      "paper_id": "CV-094",
+      "old_venue": "arXiv",
+      "new_venue": "ICML 2026",
+      "verification_source": "OpenReview ICML.cc/2026/Conference (forum Iexhb5lL3t) + icml.cc/virtual/2026/papers.html"
+    },
+    {
+      "paper_id": "CV-095",
+      "old_venue": "arXiv",
+      "new_venue": "ICML 2026",
+      "verification_source": "OpenReview ICML.cc/2026/Conference (forum MKsxhiUk9M) + icml.cc/virtual/2026/papers.html"
+    },
+    {
+      "paper_id": "CV-438",
+      "old_venue": "arXiv",
+      "new_venue": "IEEE ISMAR-Adjunct 2025",
+      "verification_source": "arXiv journal-ref + IEEE DOI 10.1109/ISMAR-Adjunct68609.2025.00267 verified via doi.org/api/handles"
+    },
+    {
+      "paper_id": "CV-109",
+      "old_venue": "arXiv",
+      "new_venue": "CVPR 2026 Workshop (CV4Edu)",
+      "verification_source": "OpenReview thecvf.com/CVPR/2026/Workshop/CV4Edu (forum z4tyh1XL6q)"
+    },
+    {
+      "paper_id": "CV-112",
+      "old_venue": "arXiv",
+      "new_venue": "ECCV 2026",
+      "verification_source": "Confirmed on eccv.ecva.net/virtual/2026/papers.html + OpenReview ECCV (23) 2026"
+    },
+    {
+      "paper_id": "CV-120",
+      "old_venue": "arXiv",
+      "new_venue": "AIED 2026",
+      "verification_source": "Springer DOI 10.1007/978-3-032-29744-0_23 verified via doi.org/api/handles + OpenReview"
+    },
+    {
+      "paper_id": "CV-129",
+      "old_venue": "arXiv",
+      "new_venue": "AGI 2026",
+      "verification_source": "arXiv comment (Accepted for publication at AGI-2026) + Springer DOI 10.1007/978-3-032-33195-3_15 verified via doi.org/api/handles"
+    },
+    {
+      "paper_id": "CV-130",
+      "old_venue": "arXiv",
+      "new_venue": "NeurIPS 2026",
+      "verification_source": "OpenReview NeurIPS.cc/2026/Conference (forum ADNeVcivNm) + neurips.cc/virtual/2026/papers.html"
+    },
+    {
+      "paper_id": "CV-135",
+      "old_venue": "arXiv",
+      "new_venue": "MICCAI 2026",
+      "verification_source": "Springer DOI 10.1007/978-3-032-38236-8_50 verified via doi.org/api/handles + OpenReview"
+    },
+    {
+      "paper_id": "CV-141",
+      "old_venue": "arXiv",
+      "new_venue": "NeurIPS 2026",
+      "verification_source": "OpenReview NeurIPS.cc/2026/Conference (forum zYMvOwt5bN) + neurips.cc/virtual/2026/papers.html"
+    },
+    {
+      "paper_id": "CV-143",
+      "old_venue": "arXiv",
+      "new_venue": "AACL-IJCNLP 2026 (System Demonstrations)",
+      "verification_source": "OpenReview aclweb.org/AACL-IJCNLP/2026/System_Demonstrations (forum 4StU87NBhg)"
+    },
+    {
+      "paper_id": "CV-150",
+      "old_venue": "arXiv",
+      "new_venue": "ECCV 2026",
+      "verification_source": "Confirmed on eccv.ecva.net/virtual/2026/papers.html + OpenReview ECCV (28) 2026"
+    },
+    {
+      "paper_id": "CV-151",
+      "old_venue": "arXiv",
+      "new_venue": "EMNLP 2026",
+      "verification_source": "ACL Anthology https://aclanthology.org/2026.emnlp-main.2377/ (HTTP 200)"
+    },
+    {
+      "paper_id": "CV-152",
+      "old_venue": "arXiv",
+      "new_venue": "NeurIPS 2026 (Datasets and Benchmarks)",
+      "verification_source": "OpenReview NeurIPS.cc/2026/Evaluations_and_Datasets_Track (forum veADXfstkO) + neurips.cc/virtual/2026/papers.html"
+    },
+    {
+      "paper_id": "CV-164",
+      "old_venue": "arXiv",
+      "new_venue": "EMNLP 2026 Findings",
+      "verification_source": "ACL Anthology https://aclanthology.org/2026.findings-emnlp.454/ (HTTP 200)"
+    },
+    {
+      "paper_id": "CV-183",
+      "old_venue": "arXiv",
+      "new_venue": "EMNLP 2026",
+      "verification_source": "ACL Anthology https://aclanthology.org/2026.emnlp-main.612/ (HTTP 200)"
+    },
+    {
+      "paper_id": "CV-224",
+      "old_venue": "arXiv",
+      "new_venue": "ICML 2026 Workshop (AI4Physics)",
+      "verification_source": "OpenReview ICML.cc/2026/Workshop/AI4Physics (forum lmj83YIyiz)"
+    },
+    {
+      "paper_id": "CV-446",
+      "old_venue": "arXiv",
+      "new_venue": "CoRL 2026 Workshop PhysWM Oral",
+      "verification_source": "OpenReview API (forum W0UyFSPVMU: CoRL 2026 Workshop PhysWM Oral)"
+    }
+  ],
+  "fixed_links": [
+    {
+      "paper_id": "CV-002",
+      "field": "code_or_project_url",
+      "old_url": "https://github.com/canisjs/canis",
+      "new_url": "https://canisjs.github.io/",
+      "reason": "Old GitHub repo returned HTTP 404; replaced with verified live official Canis project page (HTTP 200)."
+    },
+    {
+      "paper_id": "CV-420",
+      "field": "code_or_project_url",
+      "old_url": "http://vrdp.csail.mit.edu/",
+      "new_url": "https://github.com/dingmyu/VRDP",
+      "reason": "Old MIT CSAIL project URL returned HTTP 502 Bad Gateway; replaced with verified live official GitHub repository (HTTP 200)."
+    },
+    {
+      "paper_id": "CV-045",
+      "field": "code_or_project_url",
+      "old_url": "https://adigunturu.github.io/MapStory-UIST25/",
+      "new_url": "https://adigunturu.github.io/MapStory/",
+      "reason": "Old project path /MapStory-UIST25/ returned HTTP 404; replaced with current live project page /MapStory/ linked from author homepage (HTTP 200)."
+    },
+    {
+      "paper_id": "CV-430",
+      "field": "code_or_project_url",
+      "old_url": "https://github.com/PAMPAS-Lab/ANA-PPT-Anamation/blob/main/Appendix.pdf",
+      "new_url": "https://github.com/PAMPAS-Lab/ANA-Slides-Animation",
+      "reason": "Old URL with typo ANA-PPT-Anamation returned HTTP 404; replaced with verified live official repository PAMPAS-Lab/ANA-Slides-Animation linking arXiv:2507.03916 (HTTP 200)."
+    },
+    {
+      "paper_id": "CV-154",
+      "field": "code_or_project_url",
+      "old_url": "https://glassroom.sjtu.edu.cn/WNM/",
+      "new_url": null,
+      "reason": "Project URL persistently returned HTTP 502 Bad Gateway across retries and no public mirror/GitHub repository exists; nulled per Route E contract."
+    },
+    {
+      "paper_id": "CV-404",
+      "field": "code_or_project_url",
+      "old_url": "https://github.com/volcverse/JiT-World",
+      "new_url": "https://github.com/TencentARC/JiT-World",
+      "reason": "Old repository under volcverse returned HTTP 404; replaced with verified live official repository under TencentARC (HTTP 200)."
+    }
+  ],
+  "taxonomy_evolution_gate": {
+    "decision": "PRESERVE_7_FOLDERS_25_SUBFILES",
+    "emerging_subfile_count_before": 8,
+    "emerging_subfile_count_after": 9,
+    "new_emerging_papers": [
+      "CV-569"
+    ],
+    "rationale": "Only 1 new paper (CV-569 Evidence Not in Pixels, code-rendered video provenance) entered 06/emerging_and_cross_domain.md (total 9 papers across 8 <3-paper sub-themes). Under CV-001..CV-449 primary_file immutability, zero >=3-paper new clusters exist, so the 7 folders x 25 subfiles structure is preserved."
+  },
+  "additions": [
+    {
+      "paper_id": "CV-450",
+      "canonical_id": "doi:10.1111/cgf.12815",
+      "short_name": "Motion Grammars",
+      "title": "Motion Grammars for Character Animation",
+      "date": "2016-05-27",
+      "venue": "Computer Graphics Forum 2016",
+      "primary_folder": "02_forward_3d_simulation_and_games",
+      "primary_file": "procedural_4d_scenes_and_physics_code.md",
+      "route": "route_c",
+      "verification_source": "Crossref API (doi:10.1111/cgf.12815)",
+      "inclusion_rationale": "Formulates structured 3D multi-character animation synthesis as formal grammar rewriting rules parsed and sampled via two-level MCMC to animate tactical 3D scenes."
+    },
+    {
+      "paper_id": "CV-451",
+      "canonical_id": "doi:10.24963/ijcai.2017/518",
+      "short_name": "Game Engine Learning from Video",
+      "title": "Game Engine Learning from Video",
+      "date": "2017-08-19",
+      "venue": "IJCAI 2017",
+      "primary_folder": "05_inverse_video_to_code_and_real2sim",
+      "primary_file": "visual_game_rule_induction_and_play.md",
+      "route": "route_b",
+      "verification_source": "Crossref / Official Publisher Verification (2026-12-28)",
+      "inclusion_rationale": "Foundational work learning executable forward game engine physics and transition rules directly from raw gameplay pixel videos (Super Mario Bros.)."
+    },
+    {
+      "paper_id": "CV-452",
+      "canonical_id": "doi:10.5281/zenodo.3946269",
+      "short_name": "Hydra",
+      "title": "Hydra: live coding networked visuals",
+      "date": "2019-01-16",
+      "venue": "ICLC 2019",
+      "primary_folder": "04_programmatic_video_editing_and_vfx",
+      "primary_file": "procedural_vfx_and_shaders.md",
+      "route": "route_d",
+      "verification_source": "Zenodo API (zenodo.3946269) + GitHub",
+      "inclusion_rationale": "Foundational ICLC 2019 live-coding visual programming language (Hydra) compiling chainable JavaScript transforms into real-time WebGL video synthesis and peer-to-peer WebRTC streams."
+    },
+    {
+      "paper_id": "CV-453",
+      "canonical_id": "doi:10.5281/zenodo.3946156",
+      "short_name": "CJing Practice (Visor)",
+      "title": "CJing Practice: Combining Live Coding and VJing",
+      "date": "2019-06-19",
+      "venue": "ICLC 2019",
+      "primary_folder": "01_forward_2d_programmatic_video",
+      "primary_file": "interactive_web_and_live_decks.md",
+      "route": "route_d",
+      "verification_source": "Zenodo API (zenodo.3946156)",
+      "inclusion_rationale": "ICLC 2019 peer-reviewed paper introducing Visor and CJing (code jockey) practice, where performers improvise and composite live procedural graphics code for real-time visuals."
+    },
+    {
+      "paper_id": "CV-454",
+      "canonical_id": "doi:10.5281/zenodo.3939244",
+      "short_name": "marching.js Procedural Textures",
+      "title": "Live Coding Procedural Textures of Implicit Surfaces",
+      "date": "2020-02-05",
+      "venue": "ICLC 2020",
+      "primary_folder": "04_programmatic_video_editing_and_vfx",
+      "primary_file": "procedural_vfx_and_shaders.md",
+      "route": "route_d",
+      "verification_source": "Zenodo API (zenodo.3939244) + GitHub",
+      "inclusion_rationale": "ICLC 2020 paper extending the marching.js live-coding raymarching environment with JavaScript/GLSL/Canvas/Hydra procedural surface texturing for real-time 3D implicit animations."
+    },
+    {
+      "paper_id": "CV-455",
+      "canonical_id": "doi:10.1145/3411764.3445063",
+      "short_name": "Datamations",
+      "title": "Datamations: Animated Explanations of Data Analysis Pipelines",
+      "date": "2021-05-06",
+      "venue": "CHI 2021",
+      "primary_folder": "01_forward_2d_programmatic_video",
+      "primary_file": "data_videos_and_presentations.md",
+      "route": "route_c",
+      "verification_source": "Crossref API (doi:10.1145/3411764.3445063) + GitHub",
+      "inclusion_rationale": "Directly compiles executable R/Python data-analysis code pipelines into declarative Vega-Lite animated chart sequences explaining data transformations."
+    },
+    {
+      "paper_id": "CV-456",
+      "canonical_id": "doi:10.1111/cgf.14325",
+      "short_name": "InfoMotion",
+      "title": "Animated Presentation of Static Infographics with InfoMotion",
+      "date": "2021-06-01",
+      "venue": "Computer Graphics Forum (EuroVis 2021)",
+      "primary_folder": "01_forward_2d_programmatic_video",
+      "primary_file": "data_videos_and_presentations.md",
+      "route": "route_b",
+      "verification_source": "Crossref / Official Publisher Verification (2026-12-28)",
+      "inclusion_rationale": "Extracts structural layouts and Gestalt hierarchies from vector/static infographics to synthesize sequenced animated presentations."
+    },
+    {
+      "paper_id": "CV-457",
+      "canonical_id": "arxiv:2106.14313",
+      "short_name": "AniVis",
+      "title": "AniVis: Generating Animated Transitions Between Statistical Charts with a Tree Model",
+      "date": "2021-06-27",
+      "venue": "arXiv",
+      "primary_folder": "01_forward_2d_programmatic_video",
+      "primary_file": "data_videos_and_presentations.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Synthesizes multi-stage animated transitions between statistical charts automatically using a tree-based structural specification."
+    },
+    {
+      "paper_id": "CV-458",
+      "canonical_id": "doi:10.1145/3491102.3517741",
+      "short_name": "Katika",
+      "title": "Katika: An End-to-End System for Authoring Amateur Explainer Motion Graphics Videos",
+      "date": "2022-04-29",
+      "venue": "CHI 2022",
+      "primary_folder": "01_forward_2d_programmatic_video",
+      "primary_file": "vector_svg_lottie_and_motion_graphics.md",
+      "route": "route_b",
+      "verification_source": "Crossref / Official Publisher Verification (2026-12-28)",
+      "inclusion_rationale": "Couples shot-level script decomposition with reusable parameterized motion graphics assets and automated transitions to produce explainer videos."
+    },
+    {
+      "paper_id": "CV-459",
+      "canonical_id": "arxiv:2205.09858",
+      "short_name": "Fidyll",
+      "title": "Fidyll: A Compiler for Cross-Format Data Stories & Explorable Explanations",
+      "date": "2022-05-19",
+      "venue": "arXiv",
+      "primary_folder": "01_forward_2d_programmatic_video",
+      "primary_file": "data_videos_and_presentations.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Compiles a unified declarative markup language (Fidyll) into interactive articles, slideshows, and narrated data videos."
+    },
+    {
+      "paper_id": "CV-460",
+      "canonical_id": "doi:10.5281/zenodo.6767377",
+      "short_name": "Estuary 0.3",
+      "title": "Estuary 0.3: Collaborative audio-visual live coding with a multilingual browser-based platform",
+      "date": "2022-06-28",
+      "venue": "Web Audio Conference 2022",
+      "primary_folder": "01_forward_2d_programmatic_video",
+      "primary_file": "interactive_web_and_live_decks.md",
+      "route": "route_d",
+      "verification_source": "Zenodo API (zenodo.6767377) + GitHub",
+      "inclusion_rationale": "Web Audio Conference 2022 paper documenting Estuary's collaborative browser-based audiovisual live-coding platform executing visual DSLs (Punctual, CineCer0) synchronized with musical ensembles."
+    },
+    {
+      "paper_id": "CV-461",
+      "canonical_id": "arxiv:2210.08175",
+      "short_name": "DataTV",
+      "title": "DataTV: Streaming Data Videos for Storytelling",
+      "date": "2022-10-15",
+      "venue": "arXiv",
+      "primary_folder": "01_forward_2d_programmatic_video",
+      "primary_file": "data_videos_and_presentations.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Enables live, programmatic compositing of data visualizations and motion graphics into streaming data storytelling videos."
+    },
+    {
+      "paper_id": "CV-462",
+      "canonical_id": "doi:10.1145/3550453.3570120",
+      "short_name": "Shader Park",
+      "title": "Shader Park: Live-Coding Interactive & Procedural Shaders with JavaScript",
+      "date": "2022-12-06",
+      "venue": "SIGGRAPH Asia 2022 Real-Time Live!",
+      "primary_folder": "04_programmatic_video_editing_and_vfx",
+      "primary_file": "procedural_vfx_and_shaders.md",
+      "route": "route_c",
+      "verification_source": "Crossref API (doi:10.1145/3550453.3570120) + GitHub",
+      "inclusion_rationale": "Imperative JavaScript shader DSL that compiles procedural SDF/CSG geometry and time-varying animation directly into real-time GLSL raymarching visuals."
+    },
+    {
+      "paper_id": "CV-463",
+      "canonical_id": "arxiv:2303.06460",
+      "short_name": "GeoCamera",
+      "title": "GeoCamera: Telling Stories in Geographic Visualizations with Camera Movements",
+      "date": "2023-03-11",
+      "venue": "CHI 2023",
+      "primary_folder": "01_forward_2d_programmatic_video",
+      "primary_file": "data_videos_and_presentations.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Formalizes camera movement DSLs and adaptive cinematic shot trajectories for programmatic geographic data videos."
+    },
+    {
+      "paper_id": "CV-464",
+      "canonical_id": "arxiv:2306.07560",
+      "short_name": "Emordle",
+      "title": "Creating Emordle: Animating Word Cloud for Emotion Expression",
+      "date": "2023-06-13",
+      "venue": "IEEE TVCG",
+      "primary_folder": "01_forward_2d_programmatic_video",
+      "primary_file": "vector_svg_lottie_and_motion_graphics.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Controls animated word-cloud (wordle) trajectories programmatically via entropy and speed parameters to convey affect."
+    },
+    {
+      "paper_id": "CV-465",
+      "canonical_id": "arxiv:2308.00224",
+      "short_name": "Wakey-Wakey",
+      "title": "Wakey-Wakey: Animate Text by Mimicking Characters in a GIF",
+      "date": "2023-08-01",
+      "venue": "ACM UIST 2023",
+      "primary_folder": "01_forward_2d_programmatic_video",
+      "primary_file": "vector_svg_lottie_and_motion_graphics.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Transfers character motion trajectories from reference GIFs onto vector typography control points with topology-preserving animation."
+    },
+    {
+      "paper_id": "CV-466",
+      "canonical_id": "arxiv:2309.02967",
+      "short_name": "Live Charts",
+      "title": "Reviving Static Charts into Live Charts",
+      "date": "2023-09-06",
+      "venue": "IEEE TVCG",
+      "primary_folder": "01_forward_2d_programmatic_video",
+      "primary_file": "data_videos_and_presentations.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Decomposes static data charts into structured visual marks and declarative animation programs to synthesize live, explanatory chart videos."
+    },
+    {
+      "paper_id": "CV-467",
+      "canonical_id": "arxiv:2310.01361",
+      "short_name": "GenSim",
+      "title": "GenSim: Generating Robotic Simulation Tasks via Large Language Models",
+      "date": "2023-10-02",
+      "venue": "arXiv",
+      "primary_folder": "02_forward_3d_simulation_and_games",
+      "primary_file": "procedural_4d_scenes_and_physics_code.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Synthesizes executable Python robotic simulation environments and task code via LLMs to generate diverse 3D manipulation demonstrations."
+    },
+    {
+      "paper_id": "CV-468",
+      "canonical_id": "arxiv:2311.01455",
+      "short_name": "RoboGen",
+      "title": "RoboGen: Towards Unleashing Infinite Data for Automated Robot Learning via Generative Simulation",
+      "date": "2023-11-02",
+      "venue": "ICML 2024",
+      "primary_folder": "02_forward_3d_simulation_and_games",
+      "primary_file": "procedural_4d_scenes_and_physics_code.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Autonomously proposes tasks, generates 3D simulation scenes, decomposes skills, and synthesizes training code inside generative physics simulators."
+    },
+    {
+      "paper_id": "CV-469",
+      "canonical_id": "arxiv:2312.01409",
+      "short_name": "Generative Rendering",
+      "title": "Generative Rendering: Controllable 4D-Guided Video Generation with 2D Diffusion Models",
+      "date": "2023-12-03",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "physics_and_previs_proxy_video.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Couples animated 3D/4D rigged scene renders and UV correspondences with video diffusion for controllable, consistent video synthesis."
+    },
+    {
+      "paper_id": "CV-470",
+      "canonical_id": "arxiv:2404.09833",
+      "short_name": "Video2Game",
+      "title": "Video2Game: Real-time, Interactive, Realistic and Browser-Compatible Environment from a Single Video",
+      "date": "2024-04-15",
+      "venue": "CVPR 2024",
+      "primary_folder": "05_inverse_video_to_code_and_real2sim",
+      "primary_file": "visual_game_rule_induction_and_play.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Converts real-world videos into real-time, physics-enabled, browser-compatible interactive 3D game environments."
+    },
+    {
+      "paper_id": "CV-471",
+      "canonical_id": "arxiv:2405.13557",
+      "short_name": "MotionCraft",
+      "title": "MotionCraft: Physics-based Zero-Shot Video Generation",
+      "date": "2024-05-22",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "physics_and_previs_proxy_video.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Drives zero-shot video generation by warping diffusion noise latents along optical flows computed from explicit physics simulations."
+    },
+    {
+      "paper_id": "CV-472",
+      "canonical_id": "arxiv:2406.09386",
+      "short_name": "SimGen",
+      "title": "SimGen: Simulator-conditioned Driving Scene Generation",
+      "date": "2024-06-13",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "embodied_driving_and_domain_cwms.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Conditions driving video/image diffusion directly on 3D simulator outputs for diverse, safety-critical synthetic scene generation."
+    },
+    {
+      "paper_id": "CV-473",
+      "canonical_id": "arxiv:2406.17986",
+      "short_name": "VisConductor",
+      "title": "VisConductor: Affect-Varying Widgets for Animated Data Storytelling in Gesture-Aware Augmented Video Presentation",
+      "date": "2024-06-25",
+      "venue": "ACM ISS 2024",
+      "primary_folder": "01_forward_2d_programmatic_video",
+      "primary_file": "data_videos_and_presentations.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Binds configurable gesture widgets to programmatic animated chart transitions overlaid on live presentation video feeds."
+    },
+    {
+      "paper_id": "CV-474",
+      "canonical_id": "arxiv:2408.01101",
+      "short_name": "NotePlayer",
+      "title": "NotePlayer: Engaging Jupyter Notebooks for Dynamic Presentation of Analytical Processes",
+      "date": "2024-08-02",
+      "venue": "UIST 2024",
+      "primary_folder": "01_forward_2d_programmatic_video",
+      "primary_file": "data_videos_and_presentations.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Transforms Python Jupyter notebooks into animated tutorial videos synchronizing code execution states, visualizations, and narration."
+    },
+    {
+      "paper_id": "CV-475",
+      "canonical_id": "arxiv:2410.01791",
+      "short_name": "DreamGarden",
+      "title": "DreamGarden: A Designer Assistant for Growing Games from a Single Prompt",
+      "date": "2024-10-02",
+      "venue": "CHI 2025",
+      "primary_folder": "02_forward_3d_simulation_and_games",
+      "primary_file": "playable_games_and_world_modding.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Interactive agentic game design assistant that plans, writes, and refines executable game engine code and simulation logic from prompts."
+    },
+    {
+      "paper_id": "CV-476",
+      "canonical_id": "arxiv:2410.13882",
+      "short_name": "Articulate-Anything",
+      "title": "Articulate-Anything: Automatic Modeling of Articulated Objects via a Vision-Language Foundation Model",
+      "date": "2024-10-03",
+      "venue": "ICLR 2025",
+      "primary_folder": "05_inverse_video_to_code_and_real2sim",
+      "primary_file": "video_to_4d_physics_and_real2sim.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Synthesizes interactive articulated 3D URDF models from text, images, or videos via VLM code generation and visual critic feedback."
+    },
+    {
+      "paper_id": "CV-477",
+      "canonical_id": "arxiv:2410.16770",
+      "short_name": "The Scene Language",
+      "title": "The Scene Language: Representing Scenes with Programs, Words, and Embeddings",
+      "date": "2024-10-22",
+      "venue": "CVPR 2025",
+      "primary_folder": "02_forward_3d_simulation_and_games",
+      "primary_file": "procedural_4d_scenes_and_physics_code.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Represents scenes as hierarchical executable programs paired with semantic words and identity embeddings for controllable 3D and 4D scene generation."
+    },
+    {
+      "paper_id": "CV-478",
+      "canonical_id": "arxiv:2411.16800",
+      "short_name": "Phys4DGen",
+      "title": "Phys4DGen: Physics-Compliant 4D Generation with Multi-Material Composition Perception",
+      "date": "2024-11-25",
+      "venue": "ACM MM 2025",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "physics_and_previs_proxy_video.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Automates multi-material physical property inference and simulation to synthesize physics-compliant dynamic 4D scenes."
+    },
+    {
+      "paper_id": "CV-479",
+      "canonical_id": "arxiv:2411.17189",
+      "short_name": "PhysMotion",
+      "title": "PhysMotion: Physics-Grounded Dynamics From a Single Image",
+      "date": "2024-11-26",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "physics_and_previs_proxy_video.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Uses continuum-mechanics simulation over reconstructed 3D Gaussians to produce physically grounded motion proxies for video generation."
+    },
+    {
+      "paper_id": "CV-480",
+      "canonical_id": "arxiv:2412.03934",
+      "short_name": "InfiniCube",
+      "title": "InfiniCube: Unbounded and Controllable Dynamic 3D Driving Scene Generation with World-Guided Video Models",
+      "date": "2024-12-05",
+      "venue": "ICCV 2025",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "embodied_driving_and_domain_cwms.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Generates unbounded sparse-voxel 3D driving worlds and renders pixel-aligned guidance buffers to drive consistent dynamic video and 4D Gaussians."
+    },
+    {
+      "paper_id": "CV-481",
+      "canonical_id": "arxiv:2501.16550",
+      "short_name": "PhysAnimator",
+      "title": "PhysAnimator: Physics-Guided Generative Cartoon Animation",
+      "date": "2025-01-27",
+      "venue": "CVPR 2025",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "physics_and_previs_proxy_video.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Couples deformable-body physics simulation of illustration strokes with video diffusion to synthesize stylized cartoon animation."
+    },
+    {
+      "paper_id": "CV-482",
+      "canonical_id": "arxiv:2501.18590",
+      "short_name": "DiffusionRenderer",
+      "title": "DiffusionRenderer: Neural Inverse and Forward Rendering with Video Diffusion Models",
+      "date": "2025-01-30",
+      "venue": "CVPR 2025",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "generative_renderers_and_appearance_memory.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Bidirectional video diffusion framework for both inverse G-buffer estimation and forward PBR-conditioned video rendering."
+    },
+    {
+      "paper_id": "CV-483",
+      "canonical_id": "doi:10.1109/tvcg.2024.3491504",
+      "short_name": "CAST+",
+      "title": "Authoring Data-Driven Chart Animations Through Direct Manipulation",
+      "date": "2025-02-01",
+      "venue": "IEEE TVCG 2025",
+      "primary_folder": "01_forward_2d_programmatic_video",
+      "primary_file": "data_videos_and_presentations.md",
+      "route": "route_c",
+      "verification_source": "Crossref API (doi:10.1109/tvcg.2024.3491504) + Project Page",
+      "inclusion_rationale": "Extends CV-002 (Canis) and CV-005 (CAST) in IEEE TVCG, compiling direct-manipulation keyframes over data-enriched SVGs into declarative Canis DSL and Lottie animations."
+    },
+    {
+      "paper_id": "CV-484",
+      "canonical_id": "arxiv:2502.07007",
+      "short_name": "Physics Priors in AIGC Survey",
+      "title": "Grounding Creativity in Physics: A Brief Survey of Physical Priors in AIGC",
+      "date": "2025-02-10",
+      "venue": "IJCAI 2025 Survey Track",
+      "primary_folder": "07_benchmarks_and_surveys",
+      "primary_file": "surveys_and_position_papers.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "IJCAI 2025 survey reviewing how physical simulations and laws are integrated into dynamic 3D/4D and video generation."
+    },
+    {
+      "paper_id": "CV-485",
+      "canonical_id": "arxiv:2502.08639",
+      "short_name": "CineMaster",
+      "title": "CineMaster: A 3D-Aware and Controllable Framework for Cinematic Text-to-Video Generation",
+      "date": "2025-02-12",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "physics_and_previs_proxy_video.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Lets directors place 3D object boxes and camera motions, renders depth/trajectory proxies, and guides text-to-video diffusion."
+    },
+    {
+      "paper_id": "CV-486",
+      "canonical_id": "arxiv:2502.08645",
+      "short_name": "Re3Sim",
+      "title": "Re$^3$Sim: Generating High-Fidelity Simulation Data via 3D-Photorealistic Real-to-Sim for Robotic Manipulation",
+      "date": "2025-02-12",
+      "venue": "arXiv",
+      "primary_folder": "05_inverse_video_to_code_and_real2sim",
+      "primary_file": "video_to_4d_physics_and_real2sim.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Builds 3D-photorealistic real-to-sim simulation pipelines bridging visual and geometric gaps for robotic policy transfer."
+    },
+    {
+      "paper_id": "CV-487",
+      "canonical_id": "arxiv:2502.09886",
+      "short_name": "Video2Policy",
+      "title": "Video2Policy: Scaling up Manipulation Tasks in Simulation through Internet Videos",
+      "date": "2025-02-14",
+      "venue": "arXiv",
+      "primary_folder": "05_inverse_video_to_code_and_real2sim",
+      "primary_file": "video_to_4d_physics_and_real2sim.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Automatically translates internet demonstration videos into executable robotic simulation environments and training tasks."
+    },
+    {
+      "paper_id": "CV-488",
+      "canonical_id": "arxiv:2503.14526",
+      "short_name": "ReBot",
+      "title": "ReBot: Scaling Robot Learning with Real-to-Sim-to-Real Robotic Video Synthesis",
+      "date": "2025-03-15",
+      "venue": "arXiv",
+      "primary_folder": "05_inverse_video_to_code_and_real2sim",
+      "primary_file": "video_to_4d_physics_and_real2sim.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Combines real-to-sim reconstruction with simulation replay and photorealistic video synthesis to scale VLA robot policies."
+    },
+    {
+      "paper_id": "CV-489",
+      "canonical_id": "arxiv:2503.14492",
+      "short_name": "Cosmos-Transfer1",
+      "title": "Cosmos-Transfer1: Conditional World Generation with Adaptive Multimodal Control",
+      "date": "2025-03-18",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "embodied_driving_and_domain_cwms.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Adaptive multimodal spatial conditioning translating simulator segmentation, depth, and edge streams into photorealistic Physical AI videos."
+    },
+    {
+      "paper_id": "CV-490",
+      "canonical_id": "arxiv:2503.17973",
+      "short_name": "PhysTwin",
+      "title": "PhysTwin: Physics-Informed Reconstruction and Simulation of Deformable Objects from Videos",
+      "date": "2025-03-23",
+      "venue": "arXiv",
+      "primary_folder": "05_inverse_video_to_code_and_real2sim",
+      "primary_file": "video_to_4d_physics_and_real2sim.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Reconstructs spring-mass deformable physics models and geometry directly from sparse dynamic interaction videos for real-time simulation."
+    },
+    {
+      "paper_id": "CV-491",
+      "canonical_id": "arxiv:2504.14899",
+      "short_name": "Uni3C",
+      "title": "Uni3C: Unifying Precisely 3D-Enhanced Camera and Human Motion Controls for Video Generation",
+      "date": "2025-04-21",
+      "venue": "SIGGRAPH Asia 2025",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "physics_and_previs_proxy_video.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Unifies unprojected 3D point clouds and parametric SMPL-X human meshes into jointly aligned 3D world guidance for video diffusion."
+    },
+    {
+      "paper_id": "CV-492",
+      "canonical_id": "arxiv:2505.18151",
+      "short_name": "WonderPlay",
+      "title": "WonderPlay: Dynamic 3D Scene Generation from a Single Image and Actions",
+      "date": "2025-05-23",
+      "venue": "ICCV 2025 (Highlight)",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "physics_and_previs_proxy_video.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Integrates multi-material physics simulation directly with video generation to produce action-conditioned dynamic 3D scenes from one image."
+    },
+    {
+      "paper_id": "CV-493",
+      "canonical_id": "doi:10.5281/zenodo.15527116",
+      "short_name": "TransMit",
+      "title": "TransMit, A Programming Language for Live Video Performance",
+      "date": "2025-05-27",
+      "venue": "ICLC 2025",
+      "primary_folder": "04_programmatic_video_editing_and_vfx",
+      "primary_file": "procedural_vfx_and_shaders.md",
+      "route": "route_d",
+      "verification_source": "Zenodo API (zenodo.15527116) + GitHub",
+      "inclusion_rationale": "ICLC 2025 peer-reviewed paper introducing TransMit, a domain-specific programming language designed specifically for live video performance and dynamic 3D/video manipulation."
+    },
+    {
+      "paper_id": "CV-494",
+      "canonical_id": "doi:10.5281/zenodo.15527253",
+      "short_name": "Punctual 0.5",
+      "title": "Punctual 0.5: Combinatorial Variation in a Live Notation for Unified Audiovisual Improvisations",
+      "date": "2025-05-27",
+      "venue": "ICLC 2025",
+      "primary_folder": "04_programmatic_video_editing_and_vfx",
+      "primary_file": "procedural_vfx_and_shaders.md",
+      "route": "route_d",
+      "verification_source": "Zenodo API (zenodo.15527253) + GitHub",
+      "inclusion_rationale": "ICLC 2025 paper presenting Punctual 0.5, a unified audiovisual live-coding language compiling matrix combinatorial expressions on-the-fly into synchronized WebGL/GLSL visual shaders and WebAudio synthesis."
+    },
+    {
+      "paper_id": "CV-495",
+      "canonical_id": "arxiv:2506.18899",
+      "short_name": "FilMaster",
+      "title": "FilMaster: Bridging Cinematic Principles and Generative AI for Automated Film Generation",
+      "date": "2025-06-23",
+      "venue": "arXiv",
+      "primary_folder": "04_programmatic_video_editing_and_vfx",
+      "primary_file": "agentic_nle_and_timeline_editing.md",
+      "route": "route_d",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Industrial NLE pipeline that compiles MLLM-directed rough/fine cuts and multi-layered sound design into editable multi-track OpenTimelineIO (OTIO) timelines interoperable with DaVinci Resolve, alongside FilmEval."
+    },
+    {
+      "paper_id": "CV-496",
+      "canonical_id": "doi:10.1145/3721244.3742451",
+      "short_name": "Spatial p5",
+      "title": "Spatial p5 - Live-coding for Mixed Reality with p5.js",
+      "date": "2025-08-10",
+      "venue": "SIGGRAPH 2025",
+      "primary_folder": "02_forward_3d_simulation_and_games",
+      "primary_file": "procedural_4d_scenes_and_physics_code.md",
+      "route": "route_c",
+      "verification_source": "Crossref API (doi:10.1145/3721244.3742451) + GitHub",
+      "inclusion_rationale": "Live-coding p5.js/WebXR environment published at SIGGRAPH 2025 where executable JavaScript sketches drive real-time animated 3D/mixed-reality rendering."
+    },
+    {
+      "paper_id": "CV-497",
+      "canonical_id": "doi:10.1145/3721260.3733979",
+      "short_name": "AI3D Render",
+      "title": "AI3D Co-Create with AI3D Render",
+      "date": "2025-08-10",
+      "venue": "ACM SIGGRAPH 2025 Appy Hour",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "physics_and_previs_proxy_video.md",
+      "route": "route_b",
+      "verification_source": "Crossref / Official Publisher Verification (2026-12-28)",
+      "inclusion_rationale": "Pairs editable 3D scene/camera/animation layouts with optical-flow-warped generative video rendering."
+    },
+    {
+      "paper_id": "CV-498",
+      "canonical_id": "arxiv:2508.11836",
+      "short_name": "Finite Automata Extraction",
+      "title": "Finite Automata Extraction: Low-data World Model Learning as Programs from Gameplay Video",
+      "date": "2025-08-15",
+      "venue": "arXiv",
+      "primary_folder": "05_inverse_video_to_code_and_real2sim",
+      "primary_file": "visual_game_rule_induction_and_play.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Induces interpretable, generalizable finite-automaton world-model programs directly from raw gameplay video observations."
+    },
+    {
+      "paper_id": "CV-499",
+      "canonical_id": "arxiv:2509.26161",
+      "short_name": "UniGen",
+      "title": "90% Faster, 100% Code-Free: MLLM-Driven Zero-Code 3D Game Development",
+      "date": "2025-09-30",
+      "venue": "arXiv",
+      "primary_folder": "02_forward_3d_simulation_and_games",
+      "primary_file": "playable_games_and_world_modding.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Compiles multimodal specifications into executable 3D game engine projects, assets, and gameplay mechanics."
+    },
+    {
+      "paper_id": "CV-500",
+      "canonical_id": "arxiv:2510.08530",
+      "short_name": "X2Video",
+      "title": "X2Video: Adapting Diffusion Models for Multimodal Controllable Neural Video Rendering",
+      "date": "2025-10-09",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "generative_renderers_and_appearance_memory.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Renders photorealistic controllable videos conditioned on explicit PBR intrinsic channels and parametric lighting/material controls."
+    },
+    {
+      "paper_id": "CV-501",
+      "canonical_id": "arxiv:2510.14980",
+      "short_name": "BesiegeField",
+      "title": "Compositional Machine Design as Program Synthesis with LLMs",
+      "date": "2025-10-16",
+      "venue": "EMNLP 2026 (Oral)",
+      "primary_folder": "02_forward_3d_simulation_and_games",
+      "primary_file": "procedural_4d_scenes_and_physics_code.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Formulates compositional 3D machine design as program synthesis refined through closed-loop physical simulation videos and execution feedback."
+    },
+    {
+      "paper_id": "CV-502",
+      "canonical_id": "arxiv:2512.14696",
+      "short_name": "CRISP",
+      "title": "CRISP: Contact-Guided Real2Sim from Monocular Video with Planar Scene Primitives",
+      "date": "2025-12-16",
+      "venue": "ICLR 2026",
+      "primary_folder": "05_inverse_video_to_code_and_real2sim",
+      "primary_file": "video_to_4d_physics_and_real2sim.md",
+      "route": "route_c",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "ICLR 2026 Real2Sim system that recovers simulation-ready convex planar primitives and contact-consistent human motion from monocular videos (including Sora outputs) to drive humanoid RL physics controllers."
+    },
+    {
+      "paper_id": "CV-503",
+      "canonical_id": "arxiv:2512.16670",
+      "short_name": "FrameDiffuser",
+      "title": "FrameDiffuser: G-Buffer-Conditioned Diffusion for Neural Forward Frame Rendering",
+      "date": "2025-12-18",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "generative_renderers_and_appearance_memory.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Translates interactive game/3D-engine G-buffer streams frame-by-frame into temporally coherent photorealistic video."
+    },
+    {
+      "paper_id": "CV-504",
+      "canonical_id": "doi:10.5220/0014628000004852",
+      "short_name": "Blender Agentic AI",
+      "title": "3D Animation Generation Using Blender and Agentic AI",
+      "date": "2025-12-26",
+      "venue": "FusionX Global 2025 (SCITEPRESS)",
+      "primary_folder": "02_forward_3d_simulation_and_games",
+      "primary_file": "procedural_4d_scenes_and_physics_code.md",
+      "route": "route_b",
+      "verification_source": "Crossref API (doi:10.5220/0014628000004852)",
+      "inclusion_rationale": "Couples LLMs with Blender via Model Context Protocol (MCP) to translate natural language goals into multi-step executable 3D animation scripts."
+    },
+    {
+      "paper_id": "CV-505",
+      "canonical_id": "arxiv:2601.05138",
+      "short_name": "VerseCrafter",
+      "title": "VerseCrafter: Dynamic Realistic Video World Model with 4D Geometric Control",
+      "date": "2026-01-08",
+      "venue": "CVPR 2026",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "physics_and_previs_proxy_video.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Encodes world dynamics in a 4D Geometric Control proxy and renders 4D control maps to steer camera and multi-object motion in video diffusion."
+    },
+    {
+      "paper_id": "CV-506",
+      "canonical_id": "arxiv:2601.06928",
+      "short_name": "RenderFlow",
+      "title": "RenderFlow: Single-Step Neural Rendering via Flow Matching",
+      "date": "2026-01-11",
+      "venue": "CVPR 2026",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "generative_renderers_and_appearance_memory.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Deterministic single-step flow-matching neural renderer conditioned on 3D G-buffers and sparse PBR keyframes for temporal consistency."
+    },
+    {
+      "paper_id": "CV-507",
+      "canonical_id": "arxiv:2601.22301",
+      "short_name": "Coarse-to-Real",
+      "title": "Coarse-to-Real: Generative Rendering for Populated Dynamic Scenes",
+      "date": "2026-01-29",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "embodied_driving_and_domain_cwms.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Synthesizes controllable populated urban driving/scene videos from minimal 3D geometric and motion proxies."
+    },
+    {
+      "paper_id": "CV-508",
+      "canonical_id": "arxiv:2603.18811",
+      "short_name": "V-Dreamer",
+      "title": "V-Dreamer: Automating Robotic Simulation and Trajectory Synthesis via Video Generation Priors",
+      "date": "2026-03-19",
+      "venue": "arXiv",
+      "primary_folder": "05_inverse_video_to_code_and_real2sim",
+      "primary_file": "video_to_4d_physics_and_real2sim.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Extracts geometry and trajectories from generative video priors to synthesize executable robotic simulations and sim-to-real policies."
+    },
+    {
+      "paper_id": "CV-509",
+      "canonical_id": "arxiv:2604.02329",
+      "short_name": "Generative World Renderer",
+      "title": "Generative World Renderer",
+      "date": "2026-04-02",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "generative_renderers_and_appearance_memory.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Curates AAA game G-buffer streams and trains generative forward/inverse renderers for prompt-editable game video synthesis."
+    },
+    {
+      "paper_id": "CV-510",
+      "canonical_id": "arxiv:2604.02580",
+      "short_name": "VoxelCodeBench",
+      "title": "VoxelCodeBench: Benchmarking 3D World Modeling Through Code Generation",
+      "date": "2026-04-02",
+      "venue": "arXiv",
+      "primary_folder": "07_benchmarks_and_surveys",
+      "primary_file": "3d_world_and_game_benchmarks.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Benchmarks LLM code generation executed live inside Unreal Engine across symbolic interpretation, geometric construction, and composition."
+    },
+    {
+      "paper_id": "CV-511",
+      "canonical_id": "arxiv:2604.11386",
+      "short_name": "ComSim",
+      "title": "ComSim: Building Scalable Real-World Robot Data Generation via Compositional Simulation",
+      "date": "2026-04-13",
+      "venue": "arXiv",
+      "primary_folder": "05_inverse_video_to_code_and_real2sim",
+      "primary_file": "video_to_4d_physics_and_real2sim.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Composes executable simulation scenes and dynamic tasks from real-world reference captures for scalable robot data synthesis."
+    },
+    {
+      "paper_id": "CV-512",
+      "canonical_id": "arxiv:2604.18394",
+      "short_name": "OpenGame",
+      "title": "OpenGame: Open Agentic Coding for Games",
+      "date": "2026-04-20",
+      "venue": "arXiv",
+      "primary_folder": "02_forward_3d_simulation_and_games",
+      "primary_file": "playable_games_and_world_modding.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Open agentic coding framework orchestrating multi-file game engine architectures, real-time game loops, and interactive state."
+    },
+    {
+      "paper_id": "CV-513",
+      "canonical_id": "arxiv:2604.19742",
+      "short_name": "PlayCoder",
+      "title": "PlayCoder: Making LLM-Generated GUI Code Playable",
+      "date": "2026-04-21",
+      "venue": "FSE 2026",
+      "primary_folder": "02_forward_3d_simulation_and_games",
+      "primary_file": "playable_games_and_world_modding.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Tests and repairs LLM-generated interactive GUI and game programs by executing live gameplay loops to uncover runtime visual/logic bugs."
+    },
+    {
+      "paper_id": "CV-514",
+      "canonical_id": "arxiv:2604.19926",
+      "short_name": "CreativeGame",
+      "title": "CreativeGame:Toward Mechanic-Aware Creative Game Generation",
+      "date": "2026-04-21",
+      "venue": "arXiv",
+      "primary_folder": "02_forward_3d_simulation_and_games",
+      "primary_file": "playable_games_and_world_modding.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Agentic pipeline that evolves playable game programs across iterations via explicit mechanic modifications and runtime evaluation."
+    },
+    {
+      "paper_id": "CV-515",
+      "canonical_id": "doi:10.1145/3807895.3807932",
+      "short_name": "Scene2Scene",
+      "title": "Scene2Scene: LLM-driven 3D Spatial Blockout for Guided AI Video Synthesis",
+      "date": "2026-05-01",
+      "venue": "ACM I3D 2026 Companion",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "physics_and_previs_proxy_video.md",
+      "route": "route_b",
+      "verification_source": "Crossref / Official Publisher Verification (2026-12-28)",
+      "inclusion_rationale": "Parses narrative prompts via LLMs into editable 3D spatial blockouts to structurally guide downstream AI video synthesis."
+    },
+    {
+      "paper_id": "CV-516",
+      "canonical_id": "arxiv:2605.07442",
+      "short_name": "GameGen-Verifier",
+      "title": "GameGen-Verifier: Parallel Keypoint-Based Verification for LLM-Generated Games via Runtime State Injection",
+      "date": "2026-05-08",
+      "venue": "arXiv",
+      "primary_folder": "02_forward_3d_simulation_and_games",
+      "primary_file": "playable_games_and_world_modding.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Verifies long-horizon gameplay mechanics in LLM-generated executable games via parallel keypoint state injection."
+    },
+    {
+      "paper_id": "CV-517",
+      "canonical_id": "arxiv:2605.14462",
+      "short_name": "Real2Sim in HOI",
+      "title": "Real2Sim in HOI: Toward Physically Plausible HOI Reconstruction from Monocular Videos",
+      "date": "2026-05-14",
+      "venue": "arXiv",
+      "primary_folder": "05_inverse_video_to_code_and_real2sim",
+      "primary_file": "video_to_4d_physics_and_real2sim.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Recovers physically plausible 4D human-object interaction trajectories and simulation-ready states from monocular videos."
+    },
+    {
+      "paper_id": "CV-518",
+      "canonical_id": "arxiv:2605.15116",
+      "short_name": "DriveCtrl",
+      "title": "DriveCtrl: Controllable Sim-to-Real Driving Video Generation",
+      "date": "2026-05-14",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "embodied_driving_and_domain_cwms.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Preserves simulator scene layout and object dynamics during generative sim-to-real driving video translation."
+    },
+    {
+      "paper_id": "CV-519",
+      "canonical_id": "arxiv:2605.20576",
+      "short_name": "Dynamics",
+      "title": "$Δ$ynamics: Language-Based Representation for Inferring Rigid-Body Dynamics From Videos",
+      "date": "2026-05-20",
+      "venue": "CVPR 2026",
+      "primary_folder": "05_inverse_video_to_code_and_real2sim",
+      "primary_file": "video_to_4d_physics_and_real2sim.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Infers explicit rigid-body physical states and symbolic dynamics descriptions from monocular videos to initialize simulation."
+    },
+    {
+      "paper_id": "CV-520",
+      "canonical_id": "slug:manimbench-ntrpydev-2026",
+      "short_name": "ManimBench (NtrpyDev)",
+      "title": "ManimBench: Sandboxed Benchmark for ManimCE Mathematical Animation Quality",
+      "date": "2026-05-31",
+      "venue": "Technical Report",
+      "primary_folder": "07_benchmarks_and_surveys",
+      "primary_file": "forward_2d_and_web_benchmarks.md",
+      "route": "route_b",
+      "verification_source": "Crossref / Official Publisher Verification (2026-12-28)",
+      "inclusion_rationale": "Open sandboxed Docker benchmark suite evaluating LLMs on generating bug-free, visually clear Manim Community Edition math animations."
+    },
+    {
+      "paper_id": "CV-521",
+      "canonical_id": "arxiv:2606.11314",
+      "short_name": "TRON",
+      "title": "TRON: Tracing Rays to Orchestrate a Neural Renderer for 3D Gaussian Reconstructions",
+      "date": "2026-06-09",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "generative_renderers_and_appearance_memory.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Combines 3D Gaussian ray tracing proxies with neural rendering for dynamic lighting, object motion, and material edits."
+    },
+    {
+      "paper_id": "CV-522",
+      "canonical_id": "arxiv:2606.17861",
+      "short_name": "GameCraft-Bench",
+      "title": "GameCraft-Bench: Can Agents Build Playable Games End-to-End in a Real Game Engine?",
+      "date": "2026-06-16",
+      "venue": "arXiv",
+      "primary_folder": "07_benchmarks_and_surveys",
+      "primary_file": "3d_world_and_game_benchmarks.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Evaluates coding agents on building complete playable games inside a real game engine (scripts, scenes, rendering, runtime interaction)."
+    },
+    {
+      "paper_id": "CV-523",
+      "canonical_id": "doi:10.18653/v1/2026.findings-acl.1375",
+      "short_name": "PlotGen-Bench",
+      "title": "PlotGen-Bench: Evaluating VLMs on Generating Visualization Code from Diverse Plots across Multiple Libraries",
+      "date": "2026-07-01",
+      "venue": "ACL 2026 Findings",
+      "primary_folder": "07_benchmarks_and_surveys",
+      "primary_file": "forward_2d_and_web_benchmarks.md",
+      "route": "route_c",
+      "verification_source": "ACL Anthology (2026.findings-acl.1375) + Project Page",
+      "inclusion_rationale": "ACL 2026 Findings non-arXiv benchmark evaluating VLMs on executable visualization code generation across 5 libraries, explicitly including animated plots and animation generation tasks."
+    },
+    {
+      "paper_id": "CV-524",
+      "canonical_id": "arxiv:2607.03732",
+      "short_name": "ProxyUp",
+      "title": "ProxyUp: Training-Free Proxy-Conditioned Video Generation for Controllable Dynamics",
+      "date": "2026-07-04",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "physics_and_previs_proxy_video.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Training-free proxy-conditioned video generation that translates coarse physics-simulation renders into realistic videos."
+    },
+    {
+      "paper_id": "CV-525",
+      "canonical_id": "arxiv:2607.07459",
+      "short_name": "EmbodiedGen V2",
+      "title": "EmbodiedGen V2: An Agentic, Simulation-Ready 3D World Engine for Embodied AI",
+      "date": "2026-07-08",
+      "venue": "arXiv",
+      "primary_folder": "02_forward_3d_simulation_and_games",
+      "primary_file": "procedural_4d_scenes_and_physics_code.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Agentic generative 3D world engine compiling sim-ready articulated assets into executable closed-loop physics environments."
+    },
+    {
+      "paper_id": "CV-526",
+      "canonical_id": "arxiv:2607.08016",
+      "short_name": "LightCrafter",
+      "title": "LightCrafter: PBR-Conditioned Video Diffusion Refinement for Controllable and Consistent Relighting",
+      "date": "2026-07-09",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "generative_renderers_and_appearance_memory.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Couples physically based rendering (PBR) geometry/material/lighting buffers with video diffusion refinement for consistent video relighting."
+    },
+    {
+      "paper_id": "CV-527",
+      "canonical_id": "arxiv:2607.14076",
+      "short_name": "From Pixels to States",
+      "title": "From Pixels to States: Rethinking Interactive World Models as Game Engines",
+      "date": "2026-07-15",
+      "venue": "arXiv",
+      "primary_folder": "07_benchmarks_and_surveys",
+      "primary_file": "surveys_and_position_papers.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Analyzes video world models through the classical game-engine action-state-observation loop alongside a 90h ground-truth state dataset."
+    },
+    {
+      "paper_id": "CV-528",
+      "canonical_id": "arxiv:2607.18703",
+      "short_name": "AlayaRenderer-Flash",
+      "title": "Generative World Renderer at the Speed of Play",
+      "date": "2026-07-21",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "generative_renderers_and_appearance_memory.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Distilled 30 FPS generative world renderer converting structured physics-engine world states directly into playable RGB video."
+    },
+    {
+      "paper_id": "CV-529",
+      "canonical_id": "arxiv:2607.19190",
+      "short_name": "Agentic Real2Sim",
+      "title": "Agentic Real2Sim: Physics-based World Modeling with Vision-Language Agents",
+      "date": "2026-07-21",
+      "venue": "arXiv",
+      "primary_folder": "05_inverse_video_to_code_and_real2sim",
+      "primary_file": "video_to_4d_physics_and_real2sim.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Uses vision-language agents to recover object states, physical parameters, and trajectories from visual observations into runnable simulation code."
+    },
+    {
+      "paper_id": "CV-530",
+      "canonical_id": "arxiv:2607.21848",
+      "short_name": "Closing the Loop",
+      "title": "Closing the Loop: Training-Free Revisit Consistency for Autoregressive Generative Rendering",
+      "date": "2026-07-23",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "generative_renderers_and_appearance_memory.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Training-free revisit consistency mechanism for autoregressive generative renderers conditioned on 3D engine depth and geometry streams."
+    },
+    {
+      "paper_id": "CV-531",
+      "canonical_id": "arxiv:2608.01944",
+      "short_name": "UniMoCa",
+      "title": "UniMoCa: Unifying Motion and Camera Controls as Visual Proxies for Faithful Human Video Generation",
+      "date": "2026-08-03",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "physics_and_previs_proxy_video.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Renders 3D human body geometry and camera markers into a unified visual proxy to drive multi-person human video generation."
+    },
+    {
+      "paper_id": "CV-532",
+      "canonical_id": "arxiv:2608.13929",
+      "short_name": "RGBX-Next",
+      "title": "RGBX-Next: Towards Realistic Generative Rendering from G-Buffers",
+      "date": "2026-08-14",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "generative_renderers_and_appearance_memory.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Uses 3D engine-rendered G-buffers to drive controllable video diffusion for both generative forward and inverse rendering."
+    },
+    {
+      "paper_id": "CV-533",
+      "canonical_id": "arxiv:2608.20699",
+      "short_name": "ArtiMo",
+      "title": "ArtiMo: Agent-Driven Articulated Mesh Animation",
+      "date": "2026-08-21",
+      "venue": "arXiv",
+      "primary_folder": "02_forward_3d_simulation_and_games",
+      "primary_file": "procedural_4d_scenes_and_physics_code.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Zero-shot agentic pipeline coupling explicit URDF kinematic constraints with VLM keyframe inspection to animate articulated 3D meshes."
+    },
+    {
+      "paper_id": "CV-534",
+      "canonical_id": "arxiv:2608.23070",
+      "short_name": "From Generation to Simulation",
+      "title": "From Generation to Simulation: How Far Are World Models from Being True Simulators?",
+      "date": "2026-08-24",
+      "venue": "arXiv",
+      "primary_folder": "07_benchmarks_and_surveys",
+      "primary_file": "surveys_and_position_papers.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Survey analyzing the gap between generative video models and explicit physics/game simulators, including cross-route hybridization."
+    },
+    {
+      "paper_id": "CV-535",
+      "canonical_id": "arxiv:2608.26947",
+      "short_name": "4DSynth",
+      "title": "4DSynth: Controllable Procedural World Synthesis for Dynamic Embodied Simulation",
+      "date": "2026-08-27",
+      "venue": "arXiv",
+      "primary_folder": "02_forward_3d_simulation_and_games",
+      "primary_file": "procedural_4d_scenes_and_physics_code.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Combines procedural simulator scene synthesis with dynamic 4D object/physics evolution to build controllable interactive embodied environments."
+    },
+    {
+      "paper_id": "CV-536",
+      "canonical_id": "arxiv:2608.27168",
+      "short_name": "Magpie",
+      "title": "Magpie: Real-Time World Renderer for Interactive Games",
+      "date": "2026-08-27",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "generative_renderers_and_appearance_memory.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Real-time neural world renderer driven by deterministic game-engine prototypes, preserving gameplay reproducibility without full art assets."
+    },
+    {
+      "paper_id": "CV-537",
+      "canonical_id": "arxiv:2609.03673",
+      "short_name": "StateAgent",
+      "title": "Do Video Generators Track the World Across Segments? A Benchmark and Method for World-State Reasoning in Video Continuation",
+      "date": "2026-09-03",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "code_world_models_and_stateful_engines.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Maintains and updates an explicit entity-state world representation across video segments to guide occluded/causal video continuation."
+    },
+    {
+      "paper_id": "CV-538",
+      "canonical_id": "slug:genra-macpaw-2026",
+      "short_name": "GenRA",
+      "title": "GenRA: End-to-end Framework for LLM-Driven Animation of Rigged 3D Models",
+      "date": "2026-09-03",
+      "venue": "OpenSUN3D @ ECCV 2026",
+      "primary_folder": "02_forward_3d_simulation_and_games",
+      "primary_file": "procedural_4d_scenes_and_physics_code.md",
+      "route": "route_b",
+      "verification_source": "Crossref / Official Publisher Verification (2026-12-28)",
+      "inclusion_rationale": "Training-free framework generating and iteratively refining Blender/code animations for rigged 3D assets directly from natural language."
+    },
+    {
+      "paper_id": "CV-539",
+      "canonical_id": "arxiv:2609.16679",
+      "short_name": "AI for Games in the Foundation Model Era",
+      "title": "AI for Games in the Foundation Model Era",
+      "date": "2026-09-15",
+      "venue": "arXiv",
+      "primary_folder": "07_benchmarks_and_surveys",
+      "primary_file": "surveys_and_position_papers.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Comprehensive 137-page survey covering code-based game development, game-world models, runtime adaptation, and verification."
+    },
+    {
+      "paper_id": "CV-540",
+      "canonical_id": "arxiv:2609.24487",
+      "short_name": "AgentSTAR",
+      "title": "AgentSTAR: Agentic Shape Tracking and Reconstruction from Monocular Videos",
+      "date": "2026-09-21",
+      "venue": "arXiv",
+      "primary_folder": "05_inverse_video_to_code_and_real2sim",
+      "primary_file": "video_to_4d_physics_and_real2sim.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Recovers structured 3D articulated geometry and kinematic motion trajectories from monocular videos via agentic analysis-by-synthesis."
+    },
+    {
+      "paper_id": "CV-541",
+      "canonical_id": "arxiv:2609.31715",
+      "short_name": "Fysiverse-3D-SimReady",
+      "title": "Fysiverse-3D-SimReady Technical Report: Agentic Physical Simulation for Pragmatic 3D World Reconstruction",
+      "date": "2026-09-21",
+      "venue": "arXiv",
+      "primary_folder": "05_inverse_video_to_code_and_real2sim",
+      "primary_file": "video_to_4d_physics_and_real2sim.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Converts single-image visual observations into simulation-ready 3D worlds validated through goal-conditioned physics rollouts."
+    },
+    {
+      "paper_id": "CV-542",
+      "canonical_id": "arxiv:2609.35023",
+      "short_name": "Proxy2World",
+      "title": "Proxy2World: Learning to Generate Worlds From Lightweight Proxies without Seeing Them",
+      "date": "2026-09-28",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "physics_and_previs_proxy_video.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Generates controllable world videos directly from coarse user/simulator 3D layout and motion proxies without needing paired proxy supervision."
+    },
+    {
+      "paper_id": "CV-543",
+      "canonical_id": "arxiv:2609.35047",
+      "short_name": "EMPIRIC",
+      "title": "EMPIRIC: Experiment-Driven Learning of Residual World Models for Robot Planning",
+      "date": "2026-09-28",
+      "venue": "arXiv",
+      "primary_folder": "06_code_driven_video_reasoning_and_self_play",
+      "primary_file": "executable_world_self_play.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Learns residual Python physics modules extending an interactive physics simulator via visual/physical experiment feedback and Bayesian inference."
+    },
+    {
+      "paper_id": "CV-544",
+      "canonical_id": "arxiv:2609.36024",
+      "short_name": "CoDimRecon",
+      "title": "CoDimRecon: Agentic Reconstruction of Sim-Ready 3D Scenes with Deformable Curves, Surfaces, and Volumes",
+      "date": "2026-09-28",
+      "venue": "arXiv",
+      "primary_folder": "05_inverse_video_to_code_and_real2sim",
+      "primary_file": "video_to_4d_physics_and_real2sim.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Agentically reconstructs multi-dimensional deformable scenes (curves, surfaces, volumes) into executable physical simulations."
+    },
+    {
+      "paper_id": "CV-545",
+      "canonical_id": "arxiv:2609.37067",
+      "short_name": "FACT",
+      "title": "FACT: Fidelity-Aware Construction of Articulated Twins",
+      "date": "2026-09-29",
+      "venue": "arXiv",
+      "primary_folder": "05_inverse_video_to_code_and_real2sim",
+      "primary_file": "video_to_4d_physics_and_real2sim.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Progressively constructs and validates articulated physics twins through contact-rich simulation testing."
+    },
+    {
+      "paper_id": "CV-546",
+      "canonical_id": "arxiv:2609.40325",
+      "short_name": "WorldAuditBench",
+      "title": "WorldAuditBench: Interactive 3D World Auditing with Multimodal Agents",
+      "date": "2026-09-30",
+      "venue": "arXiv",
+      "primary_folder": "07_benchmarks_and_surveys",
+      "primary_file": "3d_world_and_game_benchmarks.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Evaluates multimodal agents exploring interactive 3D simulated worlds to detect physical/geometric anomalies."
+    },
+    {
+      "paper_id": "CV-547",
+      "canonical_id": "arxiv:2610.02180",
+      "short_name": "Generative Cinematographer",
+      "title": "Generative Cinematographer: Composing Camera and Object Motion in 3D",
+      "date": "2026-10-01",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "physics_and_previs_proxy_video.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Renders explicit 3D camera-relative object trajectories into structural conditioning for controllable cinematic video synthesis."
+    },
+    {
+      "paper_id": "CV-548",
+      "canonical_id": "arxiv:2610.02274",
+      "short_name": "Awomo-SimDataEngine",
+      "title": "Awomo-SimDataEngine: Agentic Simulation-ReadyWorld Generation",
+      "date": "2026-10-01",
+      "venue": "arXiv",
+      "primary_folder": "02_forward_3d_simulation_and_games",
+      "primary_file": "procedural_4d_scenes_and_physics_code.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Connects programmatic rigid/articulated scene generation directly to repeatable physical simulation rollouts for cross-simulator learning."
+    },
+    {
+      "paper_id": "CV-549",
+      "canonical_id": "slug:streaming-cwm-liao-2026",
+      "short_name": "Streaming CWM",
+      "title": "Streaming Code World Model",
+      "date": "2026-10-02",
+      "venue": "Technical Report",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "code_world_models_and_stateful_engines.md",
+      "route": "route_b",
+      "verification_source": "Crossref / Official Publisher Verification (2026-12-28)",
+      "inclusion_rationale": "Adapts Code World Model into causal chunk-by-chunk video rendering via diffusion forcing and 4-step DMD self-forcing over CWM proxies."
+    },
+    {
+      "paper_id": "CV-550",
+      "canonical_id": "arxiv:2610.04301",
+      "short_name": "EnvDreamer",
+      "title": "EnvDreamer: Large-Scale Multimodal-to-Environment Generation for Embodied AI",
+      "date": "2026-10-03",
+      "venue": "arXiv",
+      "primary_folder": "02_forward_3d_simulation_and_games",
+      "primary_file": "procedural_4d_scenes_and_physics_code.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Synthesizes 20,000 validator-passed Unreal Engine 5 dynamic environments with executable task programs and trajectories."
+    },
+    {
+      "paper_id": "CV-551",
+      "canonical_id": "arxiv:2610.08684",
+      "short_name": "RenderBench",
+      "title": "RenderBench: Benchmarking Render-to-Real Video Transfer with Editable Scene Reconstructions",
+      "date": "2026-10-06",
+      "venue": "arXiv",
+      "primary_folder": "07_benchmarks_and_surveys",
+      "primary_file": "proxy_and_video_editing_benchmarks.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Evaluates render-to-real generative video transfer using re-renderable, editable 3D engine scene proxies."
+    },
+    {
+      "paper_id": "CV-552",
+      "canonical_id": "arxiv:2610.09254",
+      "short_name": "RoboRender",
+      "title": "RoboRender: Robot-Oriented Video Generation for Visual Sim-to-Real Transfer",
+      "date": "2026-10-07",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "embodied_driving_and_domain_cwms.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Bridges the visual sim-to-real gap in robotic manipulation by rendering simulation trajectories into photorealistic video."
+    },
+    {
+      "paper_id": "CV-553",
+      "canonical_id": "arxiv:2610.24436",
+      "short_name": "BodyBridge",
+      "title": "BodyBridge: Grounded Body Layers for Sim-to-Real Translation of Vulnerable Road Users",
+      "date": "2026-10-17",
+      "venue": "WACV 2027",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "embodied_driving_and_domain_cwms.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Grounds sim-to-real driving video synthesis in articulated 3D body layers from simulation for pedestrian/cyclist fidelity."
+    },
+    {
+      "paper_id": "CV-554",
+      "canonical_id": "arxiv:2610.29200",
+      "short_name": "NeuralSRender",
+      "title": "NeuralSRender: G-Buffer Guided Video Diffusion for Sim-to-Real Rendering",
+      "date": "2026-10-21",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "embodied_driving_and_domain_cwms.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Conditions video diffusion on simulator G-buffers to translate synthetic driving clips into photorealistic perception-ready videos."
+    },
+    {
+      "paper_id": "CV-555",
+      "canonical_id": "arxiv:2610.30781",
+      "short_name": "DeXplicit",
+      "title": "DeXplicit: Making Physical State Explicit in Dexterous Manipulation World Models",
+      "date": "2026-10-22",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "embodied_driving_and_domain_cwms.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Decouples explicit metric 3D object/hand dynamics prediction from appearance transport and causal neural video rendering."
+    },
+    {
+      "paper_id": "CV-556",
+      "canonical_id": "arxiv:2610.32381",
+      "short_name": "UniWorld",
+      "title": "UniWorld: Stateful Depth-Conditioned Rendering and Synchronized Continuation for Visual World Models",
+      "date": "2026-10-23",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "generative_renderers_and_appearance_memory.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Renders temporally consistent streaming video on the fly from incremental depth maps emitted by a physics simulator."
+    },
+    {
+      "paper_id": "CV-557",
+      "canonical_id": "slug:sensenova-6-8-code2video-2026",
+      "short_name": "SenseNova 6.8 Code2Video",
+      "title": "SenseNova 6.8 Code2Video: A First Step toward Code-Driven Video Creation with Small Open Models",
+      "date": "2026-10-27",
+      "venue": "Technical Report",
+      "primary_folder": "01_forward_2d_programmatic_video",
+      "primary_file": "manim_and_stem_explainers.md",
+      "route": "route_b",
+      "verification_source": "Crossref / Official Publisher Verification (2026-12-28)",
+      "inclusion_rationale": "Open-weight 27B multimodal code model trained specifically to write and render short motion-design videos and compose 3D/editing tools via executable code."
+    },
+    {
+      "paper_id": "CV-558",
+      "canonical_id": "arxiv:2610.40339",
+      "short_name": "Wizard",
+      "title": "Wizard: Manipulate Any World in Real Time via Agentic Control",
+      "date": "2026-10-29",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "code_world_models_and_stateful_engines.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Decouples explicit agentic game state tracking and skeleton/geometry proxies from a 2-step real-time video renderer."
+    },
+    {
+      "paper_id": "CV-559",
+      "canonical_id": "arxiv:2610.40565",
+      "short_name": "Gym-Anything",
+      "title": "Gym-Anything for Robotics: Scaling physical simulations with digital agents",
+      "date": "2026-10-29",
+      "venue": "arXiv",
+      "primary_folder": "02_forward_3d_simulation_and_games",
+      "primary_file": "procedural_4d_scenes_and_physics_code.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Uses digital agents to write, verify, and scale diverse dynamic physical robotics simulation environments and benchmarks."
+    },
+    {
+      "paper_id": "CV-560",
+      "canonical_id": "doi:10.1145/3830398.3830510",
+      "short_name": "Precise Duration Control",
+      "title": "Precise Duration Control for Video Editing via LLM Scoring and Constrained Optimization",
+      "date": "2026-11-02",
+      "venue": "UIST 2026",
+      "primary_folder": "04_programmatic_video_editing_and_vfx",
+      "primary_file": "agentic_nle_and_timeline_editing.md",
+      "route": "route_c",
+      "verification_source": "Crossref API (doi:10.1145/3830398.3830510)",
+      "inclusion_rationale": "UIST 2026 hybrid programmatic video-editing system coupling LLM semantic scoring with formal MILP constrained optimization to synthesize millisecond-accurate video edit timelines."
+    },
+    {
+      "paper_id": "CV-561",
+      "canonical_id": "doi:10.1145/3767308.3834912",
+      "short_name": "DynoGen",
+      "title": "DynoGen: An Execution-Grounded Benchmark for Dynamic Front-End Code Generation",
+      "date": "2026-11-10",
+      "venue": "ACM MM 2026",
+      "primary_folder": "07_benchmarks_and_surveys",
+      "primary_file": "forward_2d_and_web_benchmarks.md",
+      "route": "route_b",
+      "verification_source": "Crossref / Official Publisher Verification (2026-12-28)",
+      "inclusion_rationale": "Execution-grounded benchmark using a DSL pipeline to evaluate dynamic front-end web code across state transitions and interactions."
+    },
+    {
+      "paper_id": "CV-562",
+      "canonical_id": "arxiv:2611.31098",
+      "short_name": "Real2Worlds2Real",
+      "title": "Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation",
+      "date": "2026-11-23",
+      "venue": "arXiv",
+      "primary_folder": "05_inverse_video_to_code_and_real2sim",
+      "primary_file": "video_to_4d_physics_and_real2sim.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Self-improving agentic real-to-sim-to-real pipeline turning real observations into diverse executable robotic simulation worlds."
+    },
+    {
+      "paper_id": "CV-563",
+      "canonical_id": "arxiv:2611.31239",
+      "short_name": "Lyris",
+      "title": "Lyris: Layout-Guided Long Video Generation with Persistent 3D Memory",
+      "date": "2026-11-23",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "generative_renderers_and_appearance_memory.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Anchors multi-minute video walkthroughs in persistent 3D point clouds and VLM-authored 3D box layouts rendered along camera paths."
+    },
+    {
+      "paper_id": "CV-564",
+      "canonical_id": "arxiv:2611.31894",
+      "short_name": "RESET",
+      "title": "RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments",
+      "date": "2026-11-24",
+      "venue": "arXiv",
+      "primary_folder": "05_inverse_video_to_code_and_real2sim",
+      "primary_file": "video_to_4d_physics_and_real2sim.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Turns one real demonstration video into a resettable executable simulation world with auto-synthesized success verifiers for coding agents."
+    },
+    {
+      "paper_id": "CV-565",
+      "canonical_id": "arxiv:2611.31976",
+      "short_name": "CodeHOI",
+      "title": "CodeHOI: Code with Agents for Physically Plausible 4D Hand-Object Interaction",
+      "date": "2026-11-24",
+      "venue": "arXiv",
+      "primary_folder": "02_forward_3d_simulation_and_games",
+      "primary_file": "procedural_4d_scenes_and_physics_code.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Multi-agent framework that synthesizes executable physics programs across diverse material laws to simulate physically plausible 4D hand-object interactions."
+    },
+    {
+      "paper_id": "CV-566",
+      "canonical_id": "arxiv:2611.32534",
+      "short_name": "EmbodiedStudio",
+      "title": "EmbodiedStudio: A Task-Driven Simulation Generation Platform for Embodied Learning and Evaluation",
+      "date": "2026-11-24",
+      "venue": "arXiv",
+      "primary_folder": "02_forward_3d_simulation_and_games",
+      "primary_file": "procedural_4d_scenes_and_physics_code.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Generates physically stable, task-ready interactive 3D simulation environments with automated rubric verification."
+    },
+    {
+      "paper_id": "CV-567",
+      "canonical_id": "arxiv:2611.34940",
+      "short_name": "LuxAvatar",
+      "title": "LuxAvatar: Real-Time Relightable Head Avatars via Causal Neural Shading of 3D Intrinsic Proxies",
+      "date": "2026-11-25",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "generative_renderers_and_appearance_memory.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Factorizes relightable real-time head animation into an animatable 3D intrinsic Gaussian proxy and a causal autoregressive neural shader."
+    },
+    {
+      "paper_id": "CV-568",
+      "canonical_id": "arxiv:2611.36476",
+      "short_name": "CamCanvas",
+      "title": "CamCanvas: Absolute Camera Placement in Video World Models",
+      "date": "2026-11-26",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "generative_renderers_and_appearance_memory.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Renders stored 3D panorama and point-cloud canvases at commanded camera poses as noise-free conditions for revisit-consistent world video."
+    },
+    {
+      "paper_id": "CV-569",
+      "canonical_id": "arxiv:2612.32296",
+      "short_name": "Evidence Not in Pixels",
+      "title": "The Evidence Is Not in the Pixels: Code-Rendered AI Video and the Limits of Artifact-Based Detection and Labeling",
+      "date": "2026-11-26",
+      "venue": "arXiv",
+      "primary_folder": "06_code_driven_video_reasoning_and_self_play",
+      "primary_file": "emerging_and_cross_domain.md",
+      "route": "route_d",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Direct post-arXiv:2610.08137 companion study on code-rendered AI video provenance, proving theoretically and empirically on Manim/Remotion/Blender clips why artifact detectors and C2PA IPTC vocabularies fail on deterministic code-rendered videos."
+    },
+    {
+      "paper_id": "CV-570",
+      "canonical_id": "arxiv:2611.36808",
+      "short_name": "Predictive Code Worlds",
+      "title": "Predictive Code Worlds: Write the World First, Then Predict It, for Robot Code Agents",
+      "date": "2026-11-27",
+      "venue": "arXiv",
+      "primary_folder": "06_code_driven_video_reasoning_and_self_play",
+      "primary_file": "executable_world_self_play.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Synthesizes predictive executable code world models alongside robot programs to foresee visual/physical failures and recover closed-loop."
+    },
+    {
+      "paper_id": "CV-571",
+      "canonical_id": "arxiv:2611.38361",
+      "short_name": "WorldEdge",
+      "title": "WorldEdge: Persistent Task-Driven World Expansion",
+      "date": "2026-11-27",
+      "venue": "arXiv",
+      "primary_folder": "02_forward_3d_simulation_and_games",
+      "primary_file": "procedural_4d_scenes_and_physics_code.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Maintains persistent interactive 3D simulation worlds that expand across sequential tasks while preserving prior physical state changes."
+    },
+    {
+      "paper_id": "CV-572",
+      "canonical_id": "arxiv:2611.41314",
+      "short_name": "RIFT",
+      "title": "RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds?",
+      "date": "2026-11-30",
+      "venue": "arXiv",
+      "primary_folder": "07_benchmarks_and_surveys",
+      "primary_file": "inverse_video2code_and_real2sim_benchmarks.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Benchmarks multimodal coding agents on authoring interactive physics simulation code from static outer photographs."
+    },
+    {
+      "paper_id": "CV-573",
+      "canonical_id": "arxiv:2612.14294",
+      "short_name": "Wearable-Free Human Real2Sim2Real",
+      "title": "The Missing Data for Human-Interactive Physical Intelligence: Wearable-Free Human Real2Sim2Real",
+      "date": "2026-12-09",
+      "venue": "CoRL 2026 LBR",
+      "primary_folder": "05_inverse_video_to_code_and_real2sim",
+      "primary_file": "video_to_4d_physics_and_real2sim.md",
+      "route": "route_c",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "CoRL 2026 Late Breaking Results work turning multi-person room-camera videos into an interactive physics digital twin where a coding agent synthesizes and verifies humanoid control programs."
+    },
+    {
+      "paper_id": "CV-574",
+      "canonical_id": "arxiv:2612.15631",
+      "short_name": "Qwen-SVG",
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "date": "2026-12-09",
+      "venue": "arXiv",
+      "primary_folder": "01_forward_2d_programmatic_video",
+      "primary_file": "vector_svg_lottie_and_motion_graphics.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Unifies text, vector images, dynamic CodeVideo animations, and CodeAudio waveforms inside a single executable SVG/JavaScript code document."
+    },
+    {
+      "paper_id": "CV-575",
+      "canonical_id": "arxiv:2612.16144",
+      "short_name": "Film2World",
+      "title": "Film2World: Reconstructing Worlds from Edited Films through Semantic and Geometric Reasoning",
+      "date": "2026-12-10",
+      "venue": "arXiv",
+      "primary_folder": "05_inverse_video_to_code_and_real2sim",
+      "primary_file": "video_to_4d_physics_and_real2sim.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Reconstructs persistent 3D world geometry and spatial relationships across discontinuous, edited film shots via semantic-geometric reasoning."
+    },
+    {
+      "paper_id": "CV-576",
+      "canonical_id": "arxiv:2612.17071",
+      "short_name": "DriveVerse",
+      "title": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation",
+      "date": "2026-12-10",
+      "venue": "arXiv",
+      "primary_folder": "02_forward_3d_simulation_and_games",
+      "primary_file": "playable_games_and_world_modding.md",
+      "route": "route_b",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Autonomous driving world modeling coupling explicit actor behavior/scenario evolution with interactive video simulation and evaluation."
+    },
+    {
+      "paper_id": "CV-577",
+      "canonical_id": "slug:roblox-reality-2026",
+      "short_name": "Roblox Reality",
+      "title": "Inside Roblox Reality's First Player Preview",
+      "date": "2026-12-16",
+      "venue": "Technical Report",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "generative_renderers_and_appearance_memory.md",
+      "route": "route_b",
+      "verification_source": "Crossref / Official Publisher Verification (2026-12-28)",
+      "inclusion_rationale": "Hybrid multiplayer architecture coupling the deterministic Roblox game engine (logic, physics, state) with a real-time autoregressive Video World Model renderer."
+    },
+    {
+      "paper_id": "CV-578",
+      "canonical_id": "arxiv:2612.28293",
+      "short_name": "GameEvoBench",
+      "title": "GameEvoBench: Evaluating Multimodal Coding Agents under Evolving Game Requirements",
+      "date": "2026-12-17",
+      "venue": "arXiv",
+      "primary_folder": "07_benchmarks_and_surveys",
+      "primary_file": "3d_world_and_game_benchmarks.md",
+      "route": "route_a",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "360 multi-turn Godot game development tasks with executable behavioral validators and VLM gameplay screenshot verification under evolving requirements (submitted 2026-12-17, uncaptured in baseline)."
+    },
+    {
+      "paper_id": "CV-579",
+      "canonical_id": "arxiv:2612.30523",
+      "short_name": "VideoAHE",
+      "title": "VideoAHE: Annotation-Free Harness Evolution for Multi-Task Video Understanding",
+      "date": "2026-12-18",
+      "venue": "arXiv",
+      "primary_folder": "06_code_driven_video_reasoning_and_self_play",
+      "primary_file": "coding_agents_memory_and_harness_evolution.md",
+      "route": "route_a",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Coding agent iteratively proposes, verifies, and evolves executable video-understanding harnesses directly from unannotated videos across VideoQA, temporal grounding, and retrieval."
+    },
+    {
+      "paper_id": "CV-580",
+      "canonical_id": "arxiv:2612.30598",
+      "short_name": "SetPiece",
+      "title": "Co-Authoring Interactive 3D Scenes with LLM Agents: Editable Layout Plans and Behavior Nodes in a Running Scene",
+      "date": "2026-12-18",
+      "venue": "arXiv",
+      "primary_folder": "02_forward_3d_simulation_and_games",
+      "primary_file": "procedural_4d_scenes_and_physics_code.md",
+      "route": "route_a",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "LLM agents generate interactive 3D/VR scene layouts and runtime-loaded behavior scripts controlling dynamic object timings and animations with live execution rollback."
+    },
+    {
+      "paper_id": "CV-581",
+      "canonical_id": "arxiv:2612.31059",
+      "short_name": "ExecWorld",
+      "title": "ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback",
+      "date": "2026-12-18",
+      "venue": "arXiv",
+      "primary_folder": "05_inverse_video_to_code_and_real2sim",
+      "primary_file": "video_to_4d_physics_and_real2sim.md",
+      "route": "route_a",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "MLLM coding agent reconstructs simulation-ready 3D worlds via code synthesis from embodied manipulation videos, iteratively refining world code and policies via execute-feedback-refine cycles on Video2World."
+    },
+    {
+      "paper_id": "CV-582",
+      "canonical_id": "arxiv:2612.31579",
+      "short_name": "NeuRender",
+      "title": "NeuRender: Photorealistic Generative Rendering from Engine Signals",
+      "date": "2026-12-18",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "generative_renderers_and_appearance_memory.md",
+      "route": "route_a",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Causal few-step streaming generative renderer translating game-engine G-buffers and draft engine renders into photorealistic video, paired with the NeuRender-Unreal native engine benchmark."
+    },
+    {
+      "paper_id": "CV-583",
+      "canonical_id": "arxiv:2612.32424",
+      "short_name": "VibeArena",
+      "title": "VibeArena: Self-Evolving Executable Worlds for Embodied Agents",
+      "date": "2026-12-19",
+      "venue": "arXiv",
+      "primary_folder": "02_forward_3d_simulation_and_games",
+      "primary_file": "procedural_4d_scenes_and_physics_code.md",
+      "route": "route_a",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Builds executable 3D/4D articulated worlds in code linking layout, geometry, physics, and tasks while self-evolving reusable templates, conditional repair rules, and agent harness scheduling policies."
+    },
+    {
+      "paper_id": "CV-584",
+      "canonical_id": "arxiv:2612.32888",
+      "short_name": "Code2Anything (Co-Evolution)",
+      "title": "Code2Anything: Agent Harness and World Model Co-Evolution",
+      "date": "2026-12-20",
+      "venue": "arXiv",
+      "primary_folder": "07_benchmarks_and_surveys",
+      "primary_file": "surveys_and_position_papers.md",
+      "route": "route_a",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Comprehensive survey analyzing code-driven world modeling, environment/observation construction, and recursive co-evolution between executable world models and agent harnesses."
+    },
+    {
+      "paper_id": "CV-585",
+      "canonical_id": "arxiv:2612.33100",
+      "short_name": "ScenePress",
+      "title": "ScenePress: Fast, Low-Cost, Simulation-Ready Indoor Worlds from Lightweight LLMs",
+      "date": "2026-12-20",
+      "venue": "arXiv",
+      "primary_folder": "02_forward_3d_simulation_and_games",
+      "primary_file": "procedural_4d_scenes_and_physics_code.md",
+      "route": "route_a",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "High-level scene DSL, constraint compiler with line-level error repair, and PartKit asset programs generating simulation-ready articulated indoor worlds validated via dynamic robot simulation."
+    },
+    {
+      "paper_id": "CV-586",
+      "canonical_id": "arxiv:2612.33372",
+      "short_name": "FrontierAnimation",
+      "title": "FrontierAnimation: Benchmarking the Limits of Coding Agents on Complex 2D and 3D Animation Tasks",
+      "date": "2026-12-20",
+      "venue": "arXiv",
+      "primary_folder": "07_benchmarks_and_surveys",
+      "primary_file": "forward_2d_and_web_benchmarks.md",
+      "route": "route_a",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Comprehensive 115-task, 1,437-criterion diagnostic benchmark evaluating coding agents on 2D and 3D programmatic animation across four rendering stacks and iterative code-render-inspect loops."
+    },
+    {
+      "paper_id": "CV-587",
+      "canonical_id": "arxiv:2612.33569",
+      "short_name": "Embodied Studio",
+      "title": "Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation",
+      "date": "2026-12-20",
+      "venue": "arXiv",
+      "primary_folder": "02_forward_3d_simulation_and_games",
+      "primary_file": "procedural_4d_scenes_and_physics_code.md",
+      "route": "route_a",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Agentic platform converting text, visual references, and scoring rules into executable 3D physics simulation tasks (RoboCha-40) with critic-guided code refinement for visual VLA/WAM evaluation."
+    },
+    {
+      "paper_id": "CV-588",
+      "canonical_id": "arxiv:2612.34071",
+      "short_name": "CoSiT",
+      "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+      "date": "2026-12-21",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "embodied_driving_and_domain_cwms.md",
+      "route": "route_a",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "VLM agent writes code to reconstruct a 3D scene from real visual observations, runs physics simulation to render proxy videos, and translates them into photorealistic videos via an autoregressive diffusion renderer."
+    },
+    {
+      "paper_id": "CV-589",
+      "canonical_id": "arxiv:2612.34164",
+      "short_name": "GRACE-Bench",
+      "title": "GRACE-Bench: Can Coding Agents Make Game Systems Work Together?",
+      "date": "2026-12-21",
+      "venue": "arXiv",
+      "primary_folder": "07_benchmarks_and_surveys",
+      "primary_file": "3d_world_and_game_benchmarks.md",
+      "route": "route_a",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "60 extension and repair tasks in Godot 2D projects with 1,268 layered executable checks verifying cross-system integration across player input, physics, runtime state, and visual feedback."
+    },
+    {
+      "paper_id": "CV-590",
+      "canonical_id": "arxiv:2612.34255",
+      "short_name": "VS-Code Bench",
+      "title": "VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers",
+      "date": "2026-12-21",
+      "venue": "arXiv",
+      "primary_folder": "07_benchmarks_and_surveys",
+      "primary_file": "forward_2d_and_web_benchmarks.md",
+      "route": "route_a",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "1,373-instance benchmark evaluating coding agents across visual production and pixel tasks, including 500 dedicated programmatic video generation and video editing instances."
+    },
+    {
+      "paper_id": "CV-591",
+      "canonical_id": "arxiv:2612.35623",
+      "short_name": "RenderWeave",
+      "title": "RenderWeave: Toward Texture-Free Games through Object-Centric Neural Rendering",
+      "date": "2026-12-21",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "generative_renderers_and_appearance_memory.md",
+      "route": "route_a",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Neural game renderer combining Unreal Engine exported depth and object-ID buffers with per-object visual references for texture-free game video synthesis, plus RenderWeave Worlds benchmark."
+    },
+    {
+      "paper_id": "CV-592",
+      "canonical_id": "arxiv:2612.36125",
+      "short_name": "VE-Coder",
+      "title": "VE-Coder: Harnessing Coding Agents for Video Editing",
+      "date": "2026-12-22",
+      "venue": "arXiv",
+      "primary_folder": "04_programmatic_video_editing_and_vfx",
+      "primary_file": "agentic_nle_and_timeline_editing.md",
+      "route": "route_a",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Places a general-purpose coding agent at the center of an adaptive video-editing workflow combining task-specific editing/compositing code, persistent asset state, and video generation models."
+    },
+    {
+      "paper_id": "CV-593",
+      "canonical_id": "arxiv:2612.36366",
+      "short_name": "Code as Memory",
+      "title": "Code as Memory: Succinct World Modeling for Long-Horizon Video Generation",
+      "date": "2026-12-22",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "generative_renderers_and_appearance_memory.md",
+      "route": "route_a",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Training-free long-horizon video world model storing persistent scene geometry in compact executable code (~22 KiB), rendering structural proxy videos to condition frozen video diffusion and updating scene code via a coding agent."
+    },
+    {
+      "paper_id": "CV-594",
+      "canonical_id": "arxiv:2612.36434",
+      "short_name": "ACT (Make Room for the Text)",
+      "title": "Make Room for the Text: Self-Evolving Agentic Text-Scene Co-Design for Informative Video Generation",
+      "date": "2026-12-22",
+      "venue": "arXiv",
+      "primary_folder": "04_programmatic_video_editing_and_vfx",
+      "primary_file": "agentic_nle_and_timeline_editing.md",
+      "route": "route_a",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Co-designs scene generation and deterministic programmatic on-screen text rendering via a shared spatial/temporal layout contract, paired with verifier-guided dual harness/generator evolution and IVBench."
+    },
+    {
+      "paper_id": "CV-595",
+      "canonical_id": "arxiv:2612.37228",
+      "short_name": "World Before Pixels",
+      "title": "World Before Pixels: Agentic Physical Simulation for Text-to-Video Synthesis",
+      "date": "2026-12-22",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "physics_and_previs_proxy_video.md",
+      "route": "route_a",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Agent constructs and iteratively repairs an executable 3D physical simulation (rigid bodies, deformation, fluids) via VLM inspection, then renders aligned depth, contour, and material proxies to guide T2V synthesis."
+    },
+    {
+      "paper_id": "CV-596",
+      "canonical_id": "arxiv:2612.37331",
+      "short_name": "CourtCode",
+      "title": "CourtCode: When and What - Thinking with a Spatiotemporal Code for VLM-Grounded Basketball Event Understanding",
+      "date": "2026-12-22",
+      "venue": "arXiv",
+      "primary_folder": "06_code_driven_video_reasoning_and_self_play",
+      "primary_file": "visual_programming_and_symbolic_video_qa.md",
+      "route": "route_a",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Extends static spatial code to dynamic spatiotemporal event code compiled from perception primitives (ball motion, rim interaction, possession transitions) for cascaded symbolic-visual reasoning over untrimmed basketball videos."
+    },
+    {
+      "paper_id": "CV-597",
+      "canonical_id": "arxiv:2612.37753",
+      "short_name": "UniVA-Skill",
+      "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+      "date": "2026-12-22",
+      "venue": "arXiv",
+      "primary_folder": "04_programmatic_video_editing_and_vfx",
+      "primary_file": "agentic_nle_and_timeline_editing.md",
+      "route": "route_a",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Full-stack coding-agent harness compiling multi-shot video production briefs into approval-bound contracts and deterministic Remotion/FFmpeg/ASS/WebCodecs timeline compositions alongside generative media tools."
+    },
+    {
+      "paper_id": "CV-598",
+      "canonical_id": "arxiv:2612.40781",
+      "short_name": "PlayForge",
+      "title": "PlayForge: Test-Time Training of Multimodal Agents for End-to-End Game Creation",
+      "date": "2026-12-22",
+      "venue": "arXiv",
+      "primary_folder": "02_forward_3d_simulation_and_games",
+      "primary_file": "playable_games_and_world_modding.md",
+      "route": "route_a",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Online test-time training framework for end-to-end 2D/3D game creation that trains an inspection router on playtest videos to localize visual bugs and optimizes a review graph over Python tools."
+    },
+    {
+      "paper_id": "CV-599",
+      "canonical_id": "arxiv:2612.38163",
+      "short_name": "Litchi",
+      "title": "Litchi: A Multiscale Agentic Simulator for Physical AI",
+      "date": "2026-12-23",
+      "venue": "arXiv",
+      "primary_folder": "02_forward_3d_simulation_and_games",
+      "primary_file": "procedural_4d_scenes_and_physics_code.md",
+      "route": "route_a",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Fourth-generation multiscale agentic simulator (Litchi-Pangea/Agora/Forge) where coding agents author 3D worlds, compose reusable Warp physics solvers, and calibrate against real demonstrations in a Real2Sim2Real loop."
+    },
+    {
+      "paper_id": "CV-600",
+      "canonical_id": "arxiv:2612.39090",
+      "short_name": "StreamRender-H3",
+      "title": "StreamRender-H3: Interactive Coding Worlds with Real-time Streaming Diffusion Render",
+      "date": "2026-12-23",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "generative_renderers_and_appearance_memory.md",
+      "route": "route_a",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Decouples deterministic game-engine simulation (maps, physics, collisions, camera poses) from a 2-step DMD streaming diffusion renderer with coding-agent-optimized Fast Causal H3 VAE kernels."
+    },
+    {
+      "paper_id": "CV-601",
+      "canonical_id": "arxiv:2612.39129",
+      "short_name": "Visual Coding",
+      "title": "Visual Coding: From Human Intent to Executable Visual Artifacts",
+      "date": "2026-12-23",
+      "venue": "arXiv",
+      "primary_folder": "07_benchmarks_and_surveys",
+      "primary_file": "surveys_and_position_papers.md",
+      "route": "route_a",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "62-page technical survey synthesizing 105 works across visual coding—formalizing executable representations, runtime harnesses, RL optimization, and interactive/temporal animations and games."
+    },
+    {
+      "paper_id": "CV-602",
+      "canonical_id": "arxiv:2612.39604",
+      "short_name": "Video Editing is a Coding Problem",
+      "title": "Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs",
+      "date": "2026-12-23",
+      "venue": "arXiv",
+      "primary_folder": "04_programmatic_video_editing_and_vfx",
+      "primary_file": "agentic_nle_and_timeline_editing.md",
+      "route": "route_a",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Lifts source videos into reusable executable 3D scene programs and performs two-loop agentic code editing and physics/geometry simulation to drive viewpoint- and physics-consistent video edits."
+    },
+    {
+      "paper_id": "CV-603",
+      "canonical_id": "arxiv:2612.40376",
+      "short_name": "PercepTune",
+      "title": "PercepTune: Human-Perception-Guided Code Search for Graphics Programming",
+      "date": "2026-12-24",
+      "venue": "arXiv",
+      "primary_folder": "04_programmatic_video_editing_and_vfx",
+      "primary_file": "procedural_vfx_and_shaders.md",
+      "route": "route_a",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Human-perception-guided LLM code search optimizing real-time graphics rendering pipelines (Godot 4.8 Mobile, 3DGS.cpp, Quake 2 RTX videos) along the latency-ColorVideoVDP perceptual quality Pareto frontier."
+    },
+    {
+      "paper_id": "CV-604",
+      "canonical_id": "arxiv:2612.40699",
+      "short_name": "LitchiCore",
+      "title": "LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning",
+      "date": "2026-12-24",
+      "venue": "arXiv",
+      "primary_folder": "02_forward_3d_simulation_and_games",
+      "primary_file": "procedural_4d_scenes_and_physics_code.md",
+      "route": "route_a",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Companion engine and traceable harness behind Litchi where coding agents assemble modular Warp solvers calibrated against real human demonstrations and sensor/visual recordings in a Real2Sim2Real loop."
+    },
+    {
+      "paper_id": "CV-605",
+      "canonical_id": "arxiv:2612.40964",
+      "short_name": "MoRA-World",
+      "title": "MoRA-World: A World Robots Can Practice In",
+      "date": "2026-12-24",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "embodied_driving_and_domain_cwms.md",
+      "route": "route_a",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Hybrid neural simulator combining a distilled 24 fps video generator with explicit 3D physics updates and a coding agent translating single demonstrations into simulation task programs rendered by MoRA-World."
+    },
+    {
+      "paper_id": "CV-606",
+      "canonical_id": "arxiv:2612.40984",
+      "short_name": "OneCritic",
+      "title": "OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL",
+      "date": "2026-12-24",
+      "venue": "arXiv",
+      "primary_folder": "06_code_driven_video_reasoning_and_self_play",
+      "primary_file": "coding_agents_memory_and_harness_evolution.md",
+      "route": "route_a",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Bidirectional harness-RL flywheel for omni-modal video generation evaluation using dual-sandbox RSI to evolve tool-augmented verification harnesses alongside verifiable evidence-set RL."
+    },
+    {
+      "paper_id": "CV-607",
+      "canonical_id": "arxiv:2612.41084",
+      "short_name": "World2Code",
+      "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+      "date": "2026-12-24",
+      "venue": "arXiv",
+      "primary_folder": "06_code_driven_video_reasoning_and_self_play",
+      "primary_file": "executable_world_self_play.md",
+      "route": "route_a",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Directly couples coarse-conditioned/freely generated video diffusion with inverse code world modeling (recovering editable physics, interaction rules, and policies) in an RSI feedback loop."
+    },
+    {
+      "paper_id": "CV-608",
+      "canonical_id": "arxiv:2612.41291",
+      "short_name": "3DGameAgentBench",
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "date": "2026-12-24",
+      "venue": "arXiv",
+      "primary_folder": "07_benchmarks_and_surveys",
+      "primary_file": "3d_world_and_game_benchmarks.md",
+      "route": "route_a",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Benchmarks coding agents building and iteratively revising 65 browser-based playable 3D games across 529 multi-turn user requests with regression-aware behavioral replay verification."
+    },
+    {
+      "paper_id": "CV-609",
+      "canonical_id": "arxiv:2612.41293",
+      "short_name": "WorldGPT",
+      "title": "WorldGPT: Geometry-Grounded Video Synthesis with Revisit Consistency and Input Fidelity",
+      "date": "2026-12-24",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "generative_renderers_and_appearance_memory.md",
+      "route": "route_a",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "Translates executable 3D scene programs (geometry, motion, camera trajectories) into photorealistic videos using region-aware flow matching and geometry-addressed appearance memory for revisit consistency."
+    },
+    {
+      "paper_id": "CV-610",
+      "canonical_id": "arxiv:2612.41443",
+      "short_name": "PixRenderer",
+      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+      "date": "2026-12-24",
+      "venue": "arXiv",
+      "primary_folder": "03_proxy_and_code_world_models",
+      "primary_file": "generative_renderers_and_appearance_memory.md",
+      "route": "route_a",
+      "verification_source": "export.arxiv.org live API (2026-12-28)",
+      "inclusion_rationale": "5B VAE-free streaming generative reference renderer turning rough game-engine or simulator outputs into photorealistic video at 25.65 FPS with user-tunable geometric adherence."
+    }
+  ]
+}

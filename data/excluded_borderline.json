@@ -1,0 +1,3901 @@
+{
+  "generated_date": "2026-12-28",
+  "total_excluded": 244,
+  "category_counts": {
+    "static_image_only": 27,
+    "non_visual_symbolic_gridworld": 22,
+    "no_code_execution_tool_only": 39,
+    "offline_sim_trained_diffusion_no_runtime_code": 11,
+    "non_visual_symbolic_pddl": 2,
+    "duplicate_companion_demo": 2,
+    "static_structured_artifacts_only": 11,
+    "static_ui_dashboard_no_video": 7,
+    "static_3d_asset_codegen": 24,
+    "neural_rig_no_code_or_dsl": 4,
+    "static_3d_scene_reconstruction": 18,
+    "general_videoqa_no_code": 6,
+    "pixel_i2v_benchmark_only": 14,
+    "classical_layout_retargeting_no_code": 3,
+    "latent_diffusion_intervention_no_code": 2,
+    "social_wm_no_explicit_code_mechanism": 1,
+    "prompt_rewriting_only_no_code": 5,
+    "pixel_reference_editing_no_code": 18,
+    "non_visual_numeric_physics_code": 5,
+    "offline_sim_parameter_calibration_no_codegen": 1,
+    "robot_control_policy_code_only": 6,
+    "neural_motion_proxy_no_code": 1,
+    "security_vulnerability_analysis_no_video": 1,
+    "neural_world_model_no_code": 6,
+    "audio_only_no_video": 1,
+    "game_playing_agent_no_world_code": 2,
+    "neural_diffusion_world_model_no_code": 1,
+    "non_visual_audio_dsp_primary": 2,
+    "out_of_time_window_pre_2016": 1,
+    "withdrawn_submission": 1
+  },
+  "note": "Transparent audit log of borderline or out-of-scope candidates excluded during baseline curation and the 2026-12-28 5-route expansion because they fall outside the strict Code<->Video boundary (static-only, non-visual symbolic, non-code pixel-tool wrappers, neural world models without code/DSL, pixel-only I2V benchmarks, offline-sim diffusion without runtime code/proxy, or companion demo duplicates).",
+  "excluded_papers": [
+    {
+      "canonical_id": "arxiv:2211.11559",
+      "arxiv_id": "2211.11559",
+      "url": "https://arxiv.org/abs/2211.11559",
+      "title": "Visual Programming: Compositional visual reasoning without training",
+      "short_name": "Visual Programming",
+      "date": "2022-11-18",
+      "venue": "CVPR 2023",
+      "sources": [
+        "snowball"
+      ],
+      "exclusion_category": "static_image_only",
+      "exclusion_reason": "VISPROG performs compositional visual programming strictly on static images (GQA, image pairs, object tagging, image editing) with no video, animation, or temporal reasoning."
+    },
+    {
+      "canonical_id": "arxiv:2306.05392",
+      "arxiv_id": "2306.05392",
+      "url": "https://arxiv.org/abs/2306.05392",
+      "title": "Modular Visual Question Answering via Code Generation",
+      "short_name": "Modular Visual Question Answering",
+      "date": "2023-06-08",
+      "venue": "EMNLP 2023",
+      "sources": [
+        "snowball"
+      ],
+      "exclusion_category": "static_image_only",
+      "exclusion_reason": "Modular VQA via Code Generation (CodeVQA) evaluates strictly on static image datasets (COVR image sets and GQA) with no video or temporal reasoning."
+    },
+    {
+      "canonical_id": "arxiv:2402.12275",
+      "arxiv_id": "2402.12275",
+      "url": "https://arxiv.org/abs/2402.12275",
+      "title": "WorldCoder, a Model-Based LLM Agent: Building World Models by Writing Code and Interacting with the Environment",
+      "short_name": "WorldCoder",
+      "date": "2024-02-19",
+      "venue": "arXiv",
+      "sources": [
+        "arxiv"
+      ],
+      "exclusion_category": "non_visual_symbolic_gridworld",
+      "exclusion_reason": "WorldCoder synthesizes Python world models for text/gridworld RL task planning without video, animation, or visual rendering coupling (notable conceptual precursor to visual Code World Models)."
+    },
+    {
+      "canonical_id": "arxiv:2508.04416",
+      "arxiv_id": "2508.04416",
+      "url": "https://arxiv.org/abs/2508.04416",
+      "title": "Thinking With Videos: Multimodal Tool-Augmented Reinforcement Learning for Long Video Reasoning",
+      "short_name": "Thinking With Videos",
+      "date": "2025-08-06",
+      "venue": "arXiv",
+      "sources": [
+        "snowball"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "Thinking With Videos (VITAL) trains an MLLM with RL over a fixed visual frame-sampling toolbox for long VideoQA; it does not synthesize or execute code, DSLs, or simulation programs."
+    },
+    {
+      "canonical_id": "arxiv:2509.20358",
+      "arxiv_id": "2509.20358",
+      "url": "https://arxiv.org/abs/2509.20358",
+      "title": "PhysCtrl: Generative Physics for Controllable and Physics-Grounded Video Generation",
+      "short_name": "PhysCtrl",
+      "date": "2025-09-24",
+      "venue": "NeurIPS 2025",
+      "sources": [
+        "snowball"
+      ],
+      "exclusion_category": "offline_sim_trained_diffusion_no_runtime_code",
+      "exclusion_reason": "PhysCtrl trains a neural generative physics diffusion network offline on synthetic simulator trajectories; no executable code, program, or physics simulator runs in the loop at generation time."
+    },
+    {
+      "canonical_id": "arxiv:2510.12088",
+      "arxiv_id": "2510.12088",
+      "url": "https://arxiv.org/abs/2510.12088",
+      "title": "One Life to Learn: Inferring Symbolic World Models for Stochastic Environments from Unguided Exploration",
+      "short_name": "OneLife",
+      "date": "2025-10-14",
+      "venue": "ICLR 2026",
+      "sources": [
+        "arxiv"
+      ],
+      "exclusion_category": "non_visual_symbolic_gridworld",
+      "exclusion_reason": "OneLife infers probabilistic programmatic transition laws over Crafter-OO symbolic object-oriented state dicts without video or visual rendering."
+    },
+    {
+      "canonical_id": "arxiv:2512.22336",
+      "arxiv_id": "2512.22336",
+      "url": "https://arxiv.org/abs/2512.22336",
+      "title": "Agent2World: Learning to Generate Symbolic World Models via Adaptive Multi-Agent Feedback",
+      "short_name": "Agent2World",
+      "date": "2025-12-26",
+      "venue": "arXiv",
+      "sources": [
+        "arxiv"
+      ],
+      "exclusion_category": "non_visual_symbolic_pddl",
+      "exclusion_reason": "Agent2World synthesizes PDDL domains and symbolic text simulators via multi-agent testing without dynamic video, animation, or visual rendering coupling."
+    },
+    {
+      "canonical_id": "arxiv:2603.29852",
+      "arxiv_id": "2603.29852",
+      "url": "https://arxiv.org/abs/2603.29852",
+      "title": "VectorGym: A Multi-Task Benchmark for SVG Code Generation, Sketching and Editing",
+      "short_name": "VectorGym",
+      "date": "2026-02-22",
+      "venue": "EMNLP 2026",
+      "sources": [
+        "snowball"
+      ],
+      "exclusion_category": "static_image_only",
+      "exclusion_reason": "VectorGym benchmarks static 2D SVG generation, sketching, editing, and captioning with no animation, motion, or video component."
+    },
+    {
+      "canonical_id": "arxiv:2605.16725",
+      "arxiv_id": "2605.16725",
+      "url": "https://arxiv.org/abs/2605.16725",
+      "title": "Baba in Wonderland: Online Self-Supervised Dynamics Discovery for Executable World Models",
+      "short_name": "Alice (Baba in Wonderland)",
+      "date": "2026-05-16",
+      "venue": "NeurIPS 2026",
+      "sources": [
+        "arxiv"
+      ],
+      "exclusion_category": "non_visual_symbolic_gridworld",
+      "exclusion_reason": "Baba in Wonderland (Alice) performs online symbolic rule discovery on prior-misaligned text/grid state transitions without video or visual rendering."
+    },
+    {
+      "canonical_id": "arxiv:2606.08091",
+      "arxiv_id": "2606.08091",
+      "url": "https://arxiv.org/abs/2606.08091",
+      "title": "VideoWeaver: Evaluating and Evolving Skills for Agentic Long Video Generation",
+      "short_name": "VideoWeaver",
+      "date": "2026-06-06",
+      "venue": "arXiv",
+      "sources": [
+        "snowball"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "VideoWeaver composes pixel video-generation foundation skills/APIs for long video creation rather than generating executable code, DSLs, or 3D/physics simulation proxies."
+    },
+    {
+      "canonical_id": "arxiv:2606.20388",
+      "arxiv_id": "2606.20388",
+      "url": "https://arxiv.org/abs/2606.20388",
+      "title": "DataMagic: Transforming Tabular Data into Data Insight Video",
+      "short_name": "DataMagic",
+      "date": "2026-06-18",
+      "venue": "PVLDB 2026",
+      "sources": [
+        "snowball"
+      ],
+      "exclusion_category": "duplicate_companion_demo",
+      "exclusion_reason": "PVLDB 2026 short demonstration paper of the same DataMagic/DVSpec system superseded by the full IEEE VIS 2026 paper (arxiv:2609.33403), retained once under the full paper to avoid double counting."
+    },
+    {
+      "canonical_id": "arxiv:2607.01883",
+      "arxiv_id": "2607.01883",
+      "url": "https://arxiv.org/abs/2607.01883",
+      "title": "PairCoder++: Pair Programming as a Universal Paradigm for Verified Code-Driven Multimodal and Structured-Artifact Generation",
+      "short_name": "PairCoder++",
+      "date": "2026-07-02",
+      "venue": "ACL 2026",
+      "sources": [
+        "snowball"
+      ],
+      "exclusion_category": "static_structured_artifacts_only",
+      "exclusion_reason": "PairCoder++ evaluates two-agent pair programming across static structured artifacts (charts, scientific figures, static SVGs, CAD, static Blender scenes, hardware) without dynamic video or animation."
+    },
+    {
+      "canonical_id": "arxiv:2607.04727",
+      "arxiv_id": "2607.04727",
+      "url": "https://arxiv.org/abs/2607.04727",
+      "title": "Dashboard2Code: Evaluating Multimodal Models on Reconstructing Interactive Dashboards",
+      "short_name": "Dashboard2Code",
+      "date": "2026-07-06",
+      "venue": "ACL 2026",
+      "sources": [
+        "snowball"
+      ],
+      "exclusion_category": "static_ui_dashboard_no_video",
+      "exclusion_reason": "Dashboard2Code benchmarks reconstructing interactive Plotly+Dash data dashboards from clicks/filters; lacks video, animation, or dynamic motion synthesis/recovery."
+    },
+    {
+      "canonical_id": "arxiv:2607.22738",
+      "arxiv_id": "2607.22738",
+      "url": "https://arxiv.org/abs/2607.22738",
+      "title": "Nova3D: Code-Native Generation of Programmable 3D Assets",
+      "short_name": "Nova3D",
+      "date": "2026-07-22",
+      "venue": "arXiv",
+      "sources": [
+        "arxiv"
+      ],
+      "exclusion_category": "static_3d_asset_codegen",
+      "exclusion_reason": "Nova3D generates single 3D objects/meshes with articulated joints as Blender code from text/image; evaluates static/part geometry without dynamic scene simulation, animation sequences, or video."
+    },
+    {
+      "canonical_id": "arxiv:2607.27348",
+      "arxiv_id": "2607.27348",
+      "url": "https://arxiv.org/abs/2607.27348",
+      "title": "Bunraku: Turning a Single Illustration into an Editable Live2D Character",
+      "short_name": "Bunraku",
+      "date": "2026-07-29",
+      "venue": "arXiv",
+      "sources": [
+        "snowball"
+      ],
+      "exclusion_category": "neural_rig_no_code_or_dsl",
+      "exclusion_reason": "Bunraku uses layered diffusion and a neural vertex-displacement network to turn an illustration into a Live2D character rig without executable code, DSLs, or coding agents."
+    },
+    {
+      "canonical_id": "arxiv:2609.11499",
+      "arxiv_id": "2609.11499",
+      "url": "https://arxiv.org/abs/2609.11499",
+      "title": "Recursive Code World Models: Building Complex Worlds through Recursive Scene Programs",
+      "short_name": "Recursive Code World Models",
+      "date": "2026-09-10",
+      "venue": "arXiv",
+      "sources": [
+        "arxiv",
+        "snowball"
+      ],
+      "exclusion_category": "static_3d_scene_reconstruction",
+      "exclusion_reason": "Recursive Code World Models (RCWM) reconstructs static 3D scenes from a single reference image via recursive scene programs; despite its title, it evaluates static image-to-3D geometry without temporal dynamics or video."
+    },
+    {
+      "canonical_id": "arxiv:2609.21386",
+      "arxiv_id": "2609.21386",
+      "url": "https://arxiv.org/abs/2609.21386",
+      "title": "AgentVidBench: A Multi-Hop Video Question Answering Benchmark for Evaluating MLLM Agents",
+      "short_name": "AgentVidBench",
+      "date": "2026-09-18",
+      "venue": "arXiv",
+      "sources": [
+        "snowball"
+      ],
+      "exclusion_category": "general_videoqa_no_code",
+      "exclusion_reason": "AgentVidBench is a general multi-hop VideoQA benchmark for MLLM agents without executable code, visual programming, or programmatic world-state requirements."
+    },
+    {
+      "canonical_id": "arxiv:2609.24997",
+      "arxiv_id": "2609.24997",
+      "url": "https://arxiv.org/abs/2609.24997",
+      "title": "VideoGen-Agent: Reinforcing Video Generation Agents",
+      "short_name": "VideoGen-Agent",
+      "date": "2026-09-21",
+      "venue": "arXiv",
+      "sources": [
+        "snowball"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "VideoGen-Agent trains a multi-turn RL policy to invoke pixel video generation, augmentation, and verification APIs without generating executable code, DSLs, or 3D/physics proxies."
+    },
+    {
+      "canonical_id": "arxiv:2609.38152",
+      "arxiv_id": "2609.38152",
+      "url": "https://arxiv.org/abs/2609.38152",
+      "title": "FracGen: Learning How Objects Stretch and Tear with Physics-Informed Video Generation",
+      "short_name": "FracGen",
+      "date": "2026-09-29",
+      "venue": "arXiv",
+      "sources": [
+        "snowball"
+      ],
+      "exclusion_category": "offline_sim_trained_diffusion_no_runtime_code",
+      "exclusion_reason": "FracGen trains a fracture-aware pixel video diffusion model offline on MPM simulation data explicitly 'without expensive test-time simulation'; no code or simulator operates at inference."
+    },
+    {
+      "canonical_id": "arxiv:2610.15562",
+      "arxiv_id": "2610.15562",
+      "url": "https://arxiv.org/abs/2610.15562",
+      "title": "A Plausible Future Is Not a Causal Future: Can Video Models Generate How the World Unfolds?",
+      "short_name": "CausalCascade",
+      "date": "2026-10-11",
+      "venue": "arXiv",
+      "sources": [
+        "arxiv"
+      ],
+      "exclusion_category": "pixel_i2v_benchmark_only",
+      "exclusion_reason": "CausalCascade uses pre-rendered Blender scenes strictly as a test set to evaluate pixel-space image-to-video diffusion models; it does not evaluate Code->Video generation or inverse Video->Code."
+    },
+    {
+      "canonical_id": "doi:10.1145/3830398.3830716",
+      "arxiv_id": null,
+      "url": "https://doi.org/10.1145/3830398.3830716",
+      "title": "CARVid: Content-Aware Retargeting of Videos with On-Screen Graphics",
+      "short_name": "CARVid",
+      "date": "2026-11-02",
+      "venue": "UIST 2026",
+      "sources": [
+        "snowball"
+      ],
+      "exclusion_category": "classical_layout_retargeting_no_code",
+      "exclusion_reason": "CARVid uses foundation segmentation and classical graphics layout-retargeting algorithms (guided by a VLM critic) to reframe video overlays without code synthesis, DSLs, or coding agents."
+    },
+    {
+      "canonical_id": "arxiv:2611.20535",
+      "arxiv_id": "2611.20535",
+      "url": "https://arxiv.org/abs/2611.20535",
+      "title": "VAHBench: A Harness Benchmark for Agentic Long-Video Generation",
+      "short_name": "VAHBench",
+      "date": "2026-11-16",
+      "venue": "arXiv",
+      "sources": [
+        "snowball"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "VAHBench benchmarks multi-agent orchestration of shared pixel video-generation tools from drama briefs without executable code, DSLs, or 3D proxy synthesis."
+    },
+    {
+      "canonical_id": "arxiv:2611.28098",
+      "arxiv_id": "2611.28098",
+      "url": "https://arxiv.org/abs/2611.28098",
+      "title": "Causal Dioramas: Controllable Video Generation, Revision and Editing via Intervention",
+      "short_name": "Causal Dioramas",
+      "date": "2026-11-17",
+      "venue": "arXiv",
+      "sources": [
+        "snowball"
+      ],
+      "exclusion_category": "latent_diffusion_intervention_no_code",
+      "exclusion_reason": "Causal Dioramas intervenes on a neural concept graph connected directly into video diffusion noise rather than synthesizing or executing code, DSLs, or simulators."
+    },
+    {
+      "canonical_id": "arxiv:2611.28902",
+      "arxiv_id": "2611.28902",
+      "url": "https://arxiv.org/abs/2611.28902",
+      "title": "StudioBench: Benchmarking Agentic Multimodal Large Language Models for Productive Audiovisual Creation",
+      "short_name": "StudioBench",
+      "date": "2026-11-21",
+      "venue": "arXiv",
+      "sources": [
+        "snowball"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "StudioBench evaluates MLLMs calling 33 atomic audiovisual generation/editing APIs explicitly 'without shell access or workflow templates', excluding programmatic/code-driven production."
+    },
+    {
+      "canonical_id": "arxiv:2611.31590",
+      "arxiv_id": "2611.31590",
+      "url": "https://arxiv.org/abs/2611.31590",
+      "title": "GoldiBench: Right Tools, Wrong Amount -- Benchmarking Agents on Effect Judgement in Professional Editing",
+      "short_name": "GoldiBench",
+      "date": "2026-11-23",
+      "venue": "arXiv",
+      "sources": [
+        "snowball"
+      ],
+      "exclusion_category": "static_image_only",
+      "exclusion_reason": "GoldiBench benchmarks 500 static image-editing tasks across darktable, RawTherapee, GIMP, Inkscape, and static Blender renders (START image -> TARGET image) with no video or animation."
+    },
+    {
+      "canonical_id": "arxiv:2611.35062",
+      "arxiv_id": "2611.35062",
+      "url": "https://arxiv.org/abs/2611.35062",
+      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+      "short_name": "Toward Social World Models",
+      "date": "2026-11-25",
+      "venue": "arXiv",
+      "sources": [
+        "snowball"
+      ],
+      "exclusion_category": "social_wm_no_explicit_code_mechanism",
+      "exclusion_reason": "Toward Social World Models (Zoooo-WM) outlines a multi-agent social world model for emergent playable cinema with explicit state control, but lacks an explicit executable-code/DSL synthesis mechanism."
+    },
+    {
+      "canonical_id": "arxiv:2611.37090",
+      "arxiv_id": "2611.37090",
+      "url": "https://arxiv.org/abs/2611.37090",
+      "title": "FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation",
+      "short_name": "FantasyEvo",
+      "date": "2026-11-27",
+      "venue": "arXiv",
+      "sources": [
+        "snowball"
+      ],
+      "exclusion_category": "prompt_rewriting_only_no_code",
+      "exclusion_reason": "FantasyEvo evolves a natural-language prompt-rewriting policy for video diffusion models ('adds a single prompt-writing step per task') with no executable code, DSL, or physics simulator."
+    },
+    {
+      "canonical_id": "arxiv:2612.01798",
+      "arxiv_id": "2612.01798",
+      "url": "https://arxiv.org/abs/2612.01798",
+      "title": "GenViC: Learning to Generate, Verify, and Commit for Agentic Long Audio-Video Generation",
+      "short_name": "GenViC",
+      "date": "2026-12-01",
+      "venue": "arXiv",
+      "sources": [
+        "snowball"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "GenViC learns a Generate-Verify-Commit director policy for prompt rewriting and memory admission over a frozen pixel audio-video generator without code, DSL, or simulation proxies."
+    },
+    {
+      "canonical_id": "arxiv:2612.05086",
+      "arxiv_id": "2612.05086",
+      "url": "https://arxiv.org/abs/2612.05086",
+      "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+      "short_name": "Seoul World Model 2",
+      "date": "2026-12-03",
+      "venue": "arXiv",
+      "sources": [
+        "snowball"
+      ],
+      "exclusion_category": "pixel_reference_editing_no_code",
+      "exclusion_reason": "Seoul World Model 2 (SWM2) retrieves geospatial panoramas and edits reference images as visual drafts for aerial/street video diffusion without synthesizing executable simulation code (unlike Seoul Drive Model 2612.11222)."
+    },
+    {
+      "canonical_id": "arxiv:2612.23406",
+      "arxiv_id": "2612.23406",
+      "url": "https://arxiv.org/abs/2612.23406",
+      "title": "PhysAgentGym: Physical-Law Verifiers for Training Small Code-Reasoning Agents",
+      "short_name": "PhysAgentGym",
+      "date": "2026-12-14",
+      "venue": "NeurIPS 2026",
+      "sources": [
+        "snowball"
+      ],
+      "exclusion_category": "non_visual_numeric_physics_code",
+      "exclusion_reason": "PhysAgentGym is a classical point-mass mechanics Python code-reasoning gym verified purely on numerical trajectories without visual rendering, animation, or video."
+    },
+    {
+      "canonical_id": "arxiv:2612.28265",
+      "arxiv_id": "2612.28265",
+      "url": "https://arxiv.org/abs/2612.28265",
+      "title": "Act, Observe, Evolve: Dynamics-Grounded Real2Sim2Real for Adaptive Deformable Manipulation",
+      "short_name": "Act, Observe, Evolve",
+      "date": "2026-12-17",
+      "venue": "arXiv",
+      "sources": [
+        "arxiv_route_a"
+      ],
+      "exclusion_category": "offline_sim_parameter_calibration_no_codegen",
+      "exclusion_reason": "AOE calibrates material/contact parameters from 4D real-interaction observations and refines manipulation skill graphs without synthesizing or repairing executable scene/video code."
+    },
+    {
+      "canonical_id": "arxiv:2612.28943",
+      "arxiv_id": "2612.28943",
+      "url": "https://arxiv.org/abs/2612.28943",
+      "title": "CodeWeave: Code-Driven Data Synthesis for Interleaved Reasoning in Unified Multimodal Models",
+      "short_name": "CodeWeave",
+      "date": "2026-12-17",
+      "venue": "AAAI 2027",
+      "sources": [
+        "arxiv_route_a"
+      ],
+      "exclusion_category": "static_image_only",
+      "exclusion_reason": "CodeWeave uses executable game generators to produce interleaved image-text reasoning trajectories rather than video generation, animation, or dynamic video understanding."
+    },
+    {
+      "canonical_id": "arxiv:2612.29952",
+      "arxiv_id": "2612.29952",
+      "url": "https://arxiv.org/abs/2612.29952",
+      "title": "EnactPhys: Executing Evolving Physical Processes in Video Diffusion",
+      "short_name": "EnactPhys",
+      "date": "2026-12-18",
+      "venue": "arXiv",
+      "sources": [
+        "arxiv_route_a"
+      ],
+      "exclusion_category": "offline_sim_trained_diffusion_no_runtime_code",
+      "exclusion_reason": "EnactPhys injects a learned neural object-state DiT branch conditioned on physical parameter embeddings into Wan video diffusion; no executable code or physics simulator runs at inference."
+    },
+    {
+      "canonical_id": "arxiv:2612.30335",
+      "arxiv_id": "2612.30335",
+      "url": "https://arxiv.org/abs/2612.30335",
+      "title": "slisvg: A Lightweight SVG-Based Visualization Library for Two-Dimensional Scalar and Vector Fields",
+      "short_name": "slisvg",
+      "date": "2026-12-18",
+      "venue": "arXiv",
+      "sources": [
+        "arxiv_route_a"
+      ],
+      "exclusion_category": "static_structured_artifacts_only",
+      "exclusion_reason": "slisvg is a Fortran scientific plotting library exporting 2D simulation slice contour/vector SVGs (with minor arrow glyphs) rather than a generative/agentic Code<->Video system."
+    },
+    {
+      "canonical_id": "arxiv:2612.30813",
+      "arxiv_id": "2612.30813",
+      "url": "https://arxiv.org/abs/2612.30813",
+      "title": "IterUI: Learning DOM-Grounded Local Visual Code Editing for UI-to-Code",
+      "short_name": "IterUI",
+      "date": "2026-12-18",
+      "venue": "arXiv",
+      "sources": [
+        "arxiv_route_a"
+      ],
+      "exclusion_category": "static_ui_dashboard_no_video",
+      "exclusion_reason": "IterUI performs DOM-grounded local HTML/CSS UI editing from static webpage screenshots without animation, video, or temporal dynamics."
+    },
+    {
+      "canonical_id": "arxiv:2612.31455",
+      "arxiv_id": "2612.31455",
+      "url": "https://arxiv.org/abs/2612.31455",
+      "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+      "short_name": "DeskEval-Slides",
+      "date": "2026-12-18",
+      "venue": "arXiv",
+      "sources": [
+        "arxiv_route_a"
+      ],
+      "exclusion_category": "static_structured_artifacts_only",
+      "exclusion_reason": "DeskEval-Slides benchmarks static presentation slide deck generation (structure, content, visual layout) without video or animation synthesis."
+    },
+    {
+      "canonical_id": "arxiv:2612.32134",
+      "arxiv_id": "2612.32134",
+      "url": "https://arxiv.org/abs/2612.32134",
+      "title": "CodeMotion: Agentic, Teleop-Free Humanoid Loco-Manipulation Data Generation with Human Motion Priors",
+      "short_name": "CodeMotion",
+      "date": "2026-12-19",
+      "venue": "arXiv",
+      "sources": [
+        "arxiv_route_a"
+      ],
+      "exclusion_category": "robot_control_policy_code_only",
+      "exclusion_reason": "CodeMotion uses an LLM coding agent to generate humanoid whole-body tracking control programs for teleop-free policy data generation rather than video synthesis/editing or 4D world rendering."
+    },
+    {
+      "canonical_id": "arxiv:2612.32725",
+      "arxiv_id": "2612.32725",
+      "url": "https://arxiv.org/abs/2612.32725",
+      "title": "WBC-Agent: Scaling Self-Improving Agents for Humanoid Whole-Body Control",
+      "short_name": "WBC-Agent",
+      "date": "2026-12-20",
+      "venue": "arXiv",
+      "sources": [
+        "arxiv_route_a"
+      ],
+      "exclusion_category": "robot_control_policy_code_only",
+      "exclusion_reason": "WBC-Agent develops humanoid whole-body control skill programs in simulation rather than dynamic video/animation synthesis, editing, or video reasoning."
+    },
+    {
+      "canonical_id": "arxiv:2612.32883",
+      "arxiv_id": "2612.32883",
+      "url": "https://arxiv.org/abs/2612.32883",
+      "title": "VeriWeb-RL: Agentic Reinforcement Learning for Multimodal Web Generation with Verifiable Rewards",
+      "short_name": "VeriWeb-RL",
+      "date": "2026-12-20",
+      "venue": "arXiv",
+      "sources": [
+        "arxiv_route_a"
+      ],
+      "exclusion_category": "static_ui_dashboard_no_video",
+      "exclusion_reason": "VeriWeb-RL optimizes static webpage HTML generation using browser geometry and screenshot rewards without dynamic video or animation tasks."
+    },
+    {
+      "canonical_id": "arxiv:2612.33800",
+      "arxiv_id": "2612.33800",
+      "url": "https://arxiv.org/abs/2612.33800",
+      "title": "Scaling Robotic Problem Solving Agents through RL in Programmable Physical Worlds",
+      "short_name": "PRIME",
+      "date": "2026-12-21",
+      "venue": "arXiv",
+      "sources": [
+        "arxiv_route_a"
+      ],
+      "exclusion_category": "robot_control_policy_code_only",
+      "exclusion_reason": "PRIME trains a robot manipulation coding agent in Python REPLs over RGB-D observations to compute end-effector trajectories rather than Code<->Video generation or Real2Sim scene synthesis."
+    },
+    {
+      "canonical_id": "arxiv:2612.33823",
+      "arxiv_id": "2612.33823",
+      "url": "https://arxiv.org/abs/2612.33823",
+      "title": "Agentic MLLM-Centric Video Generation Operating System (Agentic Video OS): Unified Cognitive Orchestration, Composite Hidden State Trajectories, and Decoupled Projection Rendering",
+      "short_name": "Agentic Video OS",
+      "date": "2026-12-21",
+      "venue": "arXiv",
+      "sources": [
+        "arxiv_route_a"
+      ],
+      "exclusion_category": "latent_diffusion_intervention_no_code",
+      "exclusion_reason": "Agentic Video OS emits continuous MLLM hidden-state trajectories into a DiT projection renderer without synthesizing or executing code, DSLs, or simulation engines."
+    },
+    {
+      "canonical_id": "arxiv:2612.34143",
+      "arxiv_id": "2612.34143",
+      "url": "https://arxiv.org/abs/2612.34143",
+      "title": "KinePart: Self-Discovered Kinematic Part States for 4D Controllable Video World Models",
+      "short_name": "KinePart",
+      "date": "2026-12-21",
+      "venue": "arXiv",
+      "sources": [
+        "arxiv_route_a"
+      ],
+      "exclusion_category": "neural_motion_proxy_no_code",
+      "exclusion_reason": "KinePart extracts 3D point tracks and fits continuous polynomial-Fourier trajectories to condition video diffusion without executable code, DSLs, or physics simulators."
+    },
+    {
+      "canonical_id": "arxiv:2612.34577",
+      "arxiv_id": "2612.34577",
+      "url": "https://arxiv.org/abs/2612.34577",
+      "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
+      "short_name": "LLScenes",
+      "date": "2026-12-21",
+      "venue": "arXiv",
+      "sources": [
+        "arxiv_route_a"
+      ],
+      "exclusion_category": "static_3d_scene_reconstruction",
+      "exclusion_reason": "LLScenes reconstructs static 3D Blender scenes from multi-view real-world scans (DL3DV/ScanNet++) without dynamic temporal evolution or animation code."
+    },
+    {
+      "canonical_id": "arxiv:2612.34655",
+      "arxiv_id": "2612.34655",
+      "url": "https://arxiv.org/abs/2612.34655",
+      "title": "Beyond Code Generation: Evaluating LLM Agents' Software Engineering Capabilities via Board Game Digitization",
+      "short_name": "BG-100",
+      "date": "2026-12-21",
+      "venue": "arXiv",
+      "sources": [
+        "arxiv_route_a"
+      ],
+      "exclusion_category": "non_visual_symbolic_gridworld",
+      "exclusion_reason": "BG-100 explicitly evaluates turning board-game rules into non-visual Python engines verified via deterministic action replay."
+    },
+    {
+      "canonical_id": "arxiv:2612.35255",
+      "arxiv_id": "2612.35255",
+      "url": "https://arxiv.org/abs/2612.35255",
+      "title": "From Imagining Questions to Imagining Tools: Building Executable World Models for Simulation Question Answering",
+      "short_name": "Imagining Tools for Simulation QA",
+      "date": "2026-12-21",
+      "venue": "arXiv",
+      "sources": [
+        "arxiv_route_a"
+      ],
+      "exclusion_category": "non_visual_symbolic_gridworld",
+      "exclusion_reason": "Studies pre-question Python tool construction in simulation QA (ScienceWorld/symbolic/continuous dynamics) without video or visual rendering coupling."
+    },
+    {
+      "canonical_id": "arxiv:2612.35514",
+      "arxiv_id": "2612.35514",
+      "url": "https://arxiv.org/abs/2612.35514",
+      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+      "short_name": "SIMON",
+      "date": "2026-12-21",
+      "venue": "arXiv",
+      "sources": [
+        "arxiv_route_a"
+      ],
+      "exclusion_category": "robot_control_policy_code_only",
+      "exclusion_reason": "SIMON synthesizes 50 Hz humanoid whole-body robot control programs rather than video, animation, or 4D world rendering."
+    },
+    {
+      "canonical_id": "arxiv:2612.36194",
+      "arxiv_id": "2612.36194",
+      "url": "https://arxiv.org/abs/2612.36194",
+      "title": "Systematic Discovery and Exploitation of Implicit Execution Paths in Real-Time 3D Engines",
+      "short_name": "IMPGUARD (RT3DE Implicit Paths)",
+      "date": "2026-12-22",
+      "venue": "arXiv",
+      "sources": [
+        "arxiv_route_a"
+      ],
+      "exclusion_category": "security_vulnerability_analysis_no_video",
+      "exclusion_reason": "Analyzes package import/build security vulnerabilities in Unity, Unreal, and Godot rather than Code<->Video generation or understanding."
+    },
+    {
+      "canonical_id": "arxiv:2612.36324",
+      "arxiv_id": "2612.36324",
+      "url": "https://arxiv.org/abs/2612.36324",
+      "title": "Auditable Metric-Blind 3D Program Repair: Evaluator Leakage and Abstention Fragility under Group-Relative RL",
+      "short_name": "Auditable Metric-Blind 3D Program Repair (Blender-RSI)",
+      "date": "2026-12-22",
+      "venue": "arXiv",
+      "sources": [
+        "arxiv_route_a"
+      ],
+      "exclusion_category": "static_3d_asset_codegen",
+      "exclusion_reason": "Despite its Blender-RSI repo name, it repairs static 3D GeoFunc object meshes from 2D target images (CAS-Bench) without animation, dynamics, or video."
+    },
+    {
+      "canonical_id": "arxiv:2612.36479",
+      "arxiv_id": "2612.36479",
+      "url": "https://arxiv.org/abs/2612.36479",
+      "title": "VoxelMem: video generation with 4D voxel control and memory",
+      "short_name": "VoxelMem",
+      "date": "2026-12-22",
+      "venue": "arXiv",
+      "sources": [
+        "arxiv_route_a"
+      ],
+      "exclusion_category": "neural_world_model_no_code",
+      "exclusion_reason": "VoxelMem conditions video generation on neural 4D voxel memory grids without executable code, DSLs, or programmatic engines."
+    },
+    {
+      "canonical_id": "arxiv:2612.37373",
+      "arxiv_id": "2612.37373",
+      "url": "https://arxiv.org/abs/2612.37373",
+      "title": "VAgentX: Unifying Video Agent Capabilities and Evaluation",
+      "short_name": "VAgentX",
+      "date": "2026-12-22",
+      "venue": "arXiv",
+      "sources": [
+        "arxiv_route_a"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "VAgentX benchmarks multi-shot video generation agents orchestrating generative media APIs/workflows rather than executable code/DSL-to-video coupling."
+    },
+    {
+      "canonical_id": "arxiv:2612.37604",
+      "arxiv_id": "2612.37604",
+      "url": "https://arxiv.org/abs/2612.37604",
+      "title": "Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning",
+      "short_name": "Body-of-Thought",
+      "date": "2026-12-22",
+      "venue": "arXiv",
+      "sources": [
+        "arxiv_route_a"
+      ],
+      "exclusion_category": "robot_control_policy_code_only",
+      "exclusion_reason": "BoT benchmarks coding agents synthesizing humanoid physical control policies in ROS2/simulation rather than video generation, editing, or video reasoning."
+    },
+    {
+      "canonical_id": "arxiv:2612.37697",
+      "arxiv_id": "2612.37697",
+      "url": "https://arxiv.org/abs/2612.37697",
+      "title": "VoxWM: A Self-Evolving Voxel World Model",
+      "short_name": "VoxWM",
+      "date": "2026-12-22",
+      "venue": "arXiv",
+      "sources": [
+        "arxiv_route_a"
+      ],
+      "exclusion_category": "neural_world_model_no_code",
+      "exclusion_reason": "VoxWM pairs a discrete voxel grid with modular neural operators (VoxGen, VoxEvolve, Vox2Pix) without executable code, DSLs, or coding agents."
+    },
+    {
+      "canonical_id": "arxiv:2612.37775",
+      "arxiv_id": "2612.37775",
+      "url": "https://arxiv.org/abs/2612.37775",
+      "title": "EverMem: Online Updating and Evolving World States for Long Video Generation",
+      "short_name": "EverMem",
+      "date": "2026-12-22",
+      "venue": "arXiv",
+      "sources": [
+        "arxiv_route_a"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "EverMem maintains a visual-textual graph memory and auxiliary video rollouts for multi-shot video generation without executable code or simulators."
+    },
+    {
+      "canonical_id": "arxiv:2612.38842",
+      "arxiv_id": "2612.38842",
+      "url": "https://arxiv.org/abs/2612.38842",
+      "title": "From Audio to Editable Code: Bi-Level Neuro-Symbolic Synthesis of Audio DSP Programs",
+      "short_name": "InvDSP",
+      "date": "2026-12-23",
+      "venue": "arXiv",
+      "sources": [
+        "arxiv_route_a"
+      ],
+      "exclusion_category": "audio_only_no_video",
+      "exclusion_reason": "InvDSP reverse-engineers unknown audio effects into editable Faust/DSP code from audio recordings with no visual or video modality."
+    },
+    {
+      "canonical_id": "arxiv:2612.39734",
+      "arxiv_id": "2612.39734",
+      "url": "https://arxiv.org/abs/2612.39734",
+      "title": "Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation",
+      "short_name": "Code2Object",
+      "date": "2026-12-23",
+      "venue": "arXiv",
+      "sources": [
+        "arxiv_route_a"
+      ],
+      "exclusion_category": "static_3d_asset_codegen",
+      "exclusion_reason": "Code2Object benchmarks and improves agentic procedural Blender code generation for static 3D objects without animation, physics dynamics, or video."
+    },
+    {
+      "canonical_id": "arxiv:2612.39739",
+      "arxiv_id": "2612.39739",
+      "url": "https://arxiv.org/abs/2612.39739",
+      "title": "The Harness: One Agent Harness for Anything that Acts",
+      "short_name": "The Harness",
+      "date": "2026-12-23",
+      "venue": "arXiv",
+      "sources": [
+        "arxiv_route_a"
+      ],
+      "exclusion_category": "game_playing_agent_no_world_code",
+      "exclusion_reason": "The Harness writes pixel-observing perception/action guard code to play Minecraft and operate desktops/robots rather than generating, editing, or reasoning over Code<->Video artifacts."
+    },
+    {
+      "canonical_id": "arxiv:2612.39800",
+      "arxiv_id": "2612.39800",
+      "url": "https://arxiv.org/abs/2612.39800",
+      "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
+      "short_name": "From Parts to Sim",
+      "date": "2026-12-23",
+      "venue": "arXiv",
+      "sources": [
+        "arxiv_route_a"
+      ],
+      "exclusion_category": "static_3d_asset_codegen",
+      "exclusion_reason": "Autoregressively generates articulated 3D asset meshes and kinematic parameters as quantized geometry tokens rather than executable code or video."
+    },
+    {
+      "canonical_id": "arxiv:2612.40075",
+      "arxiv_id": "2612.40075",
+      "url": "https://arxiv.org/abs/2612.40075",
+      "title": "QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime",
+      "short_name": "QuickGameBench",
+      "date": "2026-12-23",
+      "venue": "arXiv",
+      "sources": [
+        "arxiv_route_a"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "Evaluates real-time pixel-observing desktop/game-playing agents on 20 browser games without code/world generation or video synthesis."
+    },
+    {
+      "canonical_id": "arxiv:2612.40242",
+      "arxiv_id": "2612.40242",
+      "url": "https://arxiv.org/abs/2612.40242",
+      "title": "Fetch, Frame, and Focus: Retrieval-Augmented Panoramic-Spotlight Memory for Scalable Vector Graphics Generation",
+      "short_name": "F3SVG",
+      "date": "2026-12-24",
+      "venue": "ACM MM 2026",
+      "sources": [
+        "arxiv_route_a"
+      ],
+      "exclusion_category": "static_image_only",
+      "exclusion_reason": "Retrieval-augmented autoregressive generation of static 2D SVGs (MMSVGBench) without animation or temporal dynamics."
+    },
+    {
+      "canonical_id": "arxiv:2612.40577",
+      "arxiv_id": "2612.40577",
+      "url": "https://arxiv.org/abs/2612.40577",
+      "title": "Coding Agents as Task Compilers: From Specifications to State-Centric Visual Control Specialists",
+      "short_name": "SCTC (Coding Agents as Task Compilers)",
+      "date": "2026-12-24",
+      "venue": "arXiv",
+      "sources": [
+        "arxiv_route_a"
+      ],
+      "exclusion_category": "game_playing_agent_no_world_code",
+      "exclusion_reason": "Compiles coding-agent outputs into frozen visual control specialists for playing Craftax/Minecraft and robot pushing rather than video/animation synthesis or video understanding."
+    },
+    {
+      "canonical_id": "arxiv:2612.41040",
+      "arxiv_id": "2612.41040",
+      "url": "https://arxiv.org/abs/2612.41040",
+      "title": "Manicraft: Agentic Manipulation of Articulated Objects",
+      "short_name": "Manicraft",
+      "date": "2026-12-24",
+      "venue": "arXiv",
+      "sources": [
+        "arxiv_route_a"
+      ],
+      "exclusion_category": "robot_control_policy_code_only",
+      "exclusion_reason": "LLM agent writes hand-object grasp motion programs in simulation to build manipulation datasets (Manicraft-20K) rather than video synthesis/editing or visual world rendering."
+    },
+    {
+      "canonical_id": "arxiv:2612.41447",
+      "arxiv_id": "2612.41447",
+      "url": "https://arxiv.org/abs/2612.41447",
+      "title": "Strongly Language-Centric Causal World Models",
+      "short_name": "Strongly Language-Centric Causal World Models",
+      "date": "2026-12-24",
+      "venue": "arXiv",
+      "sources": [
+        "arxiv_route_a"
+      ],
+      "exclusion_category": "prompt_rewriting_only_no_code",
+      "exclusion_reason": "Interleaves dense natural-language state text with a flow-matching video renderer rather than executable code, DSLs, or formal programs."
+    },
+    {
+      "canonical_id": "arxiv:2612.41455",
+      "arxiv_id": "2612.41455",
+      "url": "https://arxiv.org/abs/2612.41455",
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "short_name": "WorldShop",
+      "date": "2026-12-24",
+      "venue": "arXiv",
+      "sources": [
+        "arxiv_route_a"
+      ],
+      "exclusion_category": "pixel_reference_editing_no_code",
+      "exclusion_reason": "Edits autoregressive world-model context memory via panoramic image projection and latent synchronization without executable code or simulation programs."
+    },
+    {
+      "canonical_id": "arxiv:2612.29305",
+      "arxiv_id": "2612.29305",
+      "url": "https://arxiv.org/abs/2612.29305",
+      "title": "ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation",
+      "short_name": "ReelBranch",
+      "date": "2026-12-17",
+      "venue": "arXiv",
+      "sources": [
+        "adversarial_route_d"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "Direct inspection of arXiv:2612.29305 (ReelBranch) confirms it trains RL credit assignment (CacheTree + AsyncFlow) over fixed idea-to-video-vimax pixel-generation tool calls (story/script validation, T2I character views, I2V shot generation, frame extraction, concatenation) without generating or executing code, DSLs, or 3D/physics simulation proxies."
+    },
+    {
+      "canonical_id": "arxiv:2609.38444",
+      "arxiv_id": "2609.38444",
+      "url": "https://arxiv.org/abs/2609.38444",
+      "title": "Audible World Models: Spatially Aware Sound Generation for 3D Worlds",
+      "short_name": "Audible World Models",
+      "date": "2026-09-29",
+      "venue": "NeurIPS 2026",
+      "sources": [
+        "adversarial_route_d"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "Training-free VLM pipeline that assigns semantic sound labels to a panoramic 3D proxy, synthesizes dry audio clips, and calls a fixed geometric acoustic renderer (GSound) rather than synthesizing executable code, DSLs, or simulation scripts."
+    },
+    {
+      "canonical_id": "arxiv:2512.00883",
+      "arxiv_id": "2512.00883",
+      "url": "https://arxiv.org/abs/2512.00883",
+      "title": "Audio-Visual World Models: Learning Physically Grounded Multisensory Dynamics",
+      "short_name": "Audio-Visual World Models (AV-CDiT)",
+      "date": "2025-11-30",
+      "venue": "arXiv",
+      "sources": [
+        "adversarial_route_d"
+      ],
+      "exclusion_category": "neural_diffusion_world_model_no_code",
+      "exclusion_reason": "Pure Audio-Visual Conditional Diffusion Transformer (AV-CDiT) trained on AVW-4k trajectories for joint binaural audio and pixel video prediction without executable code, DSLs, or symbolic world simulation."
+    },
+    {
+      "canonical_id": "arxiv:2408.09787",
+      "arxiv_id": "2408.09787",
+      "url": "https://arxiv.org/abs/2408.09787",
+      "title": "Anim-Director: A Large Multimodal Model Powered Agent for Controllable Animation Video Generation",
+      "short_name": "Anim-Director",
+      "date": "2024-08-19",
+      "venue": "SIGGRAPH Asia 2024",
+      "sources": [
+        "venue_route_c"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "LMM agent writes textual story/scene prompts and orchestrates pixel T2I and I2V generative tools without synthesizing or executing code, DSLs, or 3D proxies."
+    },
+    {
+      "canonical_id": "arxiv:2510.16147",
+      "arxiv_id": "2510.16147",
+      "url": "https://arxiv.org/abs/2510.16147",
+      "title": "Procedural Scene Programs for Open-Universe Scene Generation: LLM-Free Error Correction via Program Search",
+      "short_name": "Procedural Scene Programs",
+      "date": "2025-10-17",
+      "venue": "SIGGRAPH Asia 2025",
+      "sources": [
+        "venue_route_c"
+      ],
+      "exclusion_category": "static_3d_scene_reconstruction",
+      "exclusion_reason": "Generates imperative LLM programs with program-search error correction for static 3D scene object layouts without temporal dynamics, animation, or video."
+    },
+    {
+      "canonical_id": "arxiv:2411.12293",
+      "arxiv_id": "2411.12293",
+      "url": "https://arxiv.org/abs/2411.12293",
+      "title": "Generative Timelines for Instructed Visual Assembly",
+      "short_name": "Generative Timelines",
+      "date": "2024-11-19",
+      "venue": "arXiv",
+      "sources": [
+        "venue_route_c"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "Timeline Assembler MLLM predicts sequences of discrete clip pointer tokens to reorder/insert/remove media elements without generating executable code, NLE scripts, OTIO, or FFmpeg commands."
+    },
+    {
+      "canonical_id": "doi:10.1016/j.displa.2026.103575",
+      "arxiv_id": "2505.12237",
+      "url": "https://doi.org/10.1016/j.displa.2026.103575",
+      "title": "From shots to stories: LLM-assisted video editing with unified language representations",
+      "short_name": "From Shots to Stories (L-Storyboard)",
+      "date": "2026-12-01",
+      "venue": "Displays 2026",
+      "sources": [
+        "venue_route_c"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "Converts video shots into Markdown L-Storyboard text tables for shot attribute classification and ordering without generating or executing editing code or NLE timelines."
+    },
+    {
+      "canonical_id": "doi:10.1145/3742413.3789115",
+      "arxiv_id": null,
+      "url": "https://doi.org/10.1145/3742413.3789115",
+      "title": "RankCut: A Ranking-Based LLM Approach to Extractive Summarization for Transcript-Based Video Editing",
+      "short_name": "RankCut",
+      "date": "2026-03-22",
+      "venue": "ACM IUI 2026",
+      "sources": [
+        "venue_route_c"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "Extractive transcript-ranking LLM pipeline with a timeline-marker UI for video rough-cut selection; does not synthesize or execute code, DSLs, or programmatic optimization scripts."
+    },
+    {
+      "canonical_id": "doi:10.1111/cgf.14415",
+      "arxiv_id": null,
+      "url": "https://doi.org/10.1111/cgf.14415",
+      "title": "Write‐An‐Animation: High‐level Text‐based Animation Editing with Character‐Scene Interaction",
+      "short_name": "Write-An-Animation",
+      "date": "2021-11-27",
+      "venue": "Computer Graphics Forum 2021",
+      "sources": [
+        "venue_route_c"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "Parses natural-language text via CoreNLP into semantic scene graphs to retrieve 3D meshes/motion clips and synthesize character locomotion via neural state machines without executable code or formal DSLs."
+    },
+    {
+      "canonical_id": "doi:10.1109/tvcg.2026.3689056",
+      "arxiv_id": null,
+      "url": "https://doi.org/10.1109/tvcg.2026.3689056",
+      "title": "ChartBlender: An Interactive System for Authoring and Synchronizing Visualization Charts in Video",
+      "short_name": "ChartBlender",
+      "date": "2026-07-01",
+      "venue": "IEEE TVCG 2026",
+      "sources": [
+        "venue_route_c"
+      ],
+      "exclusion_category": "classical_layout_retargeting_no_code",
+      "exclusion_reason": "Interactive GUI chart-editor and Metric3D/Open3D camera- and object-tracking embedder for video overlays without code synthesis, animation DSLs, or coding agents."
+    },
+    {
+      "canonical_id": "doi:10.1109/tvcg.2022.3146329",
+      "arxiv_id": null,
+      "url": "https://doi.org/10.1109/tvcg.2022.3146329",
+      "title": "Roslingifier: Semi-Automated Storytelling for Animated Scatterplots",
+      "short_name": "Roslingifier",
+      "date": "2023-06-01",
+      "venue": "IEEE TVCG 2023",
+      "sources": [
+        "venue_route_c"
+      ],
+      "exclusion_category": "classical_layout_retargeting_no_code",
+      "exclusion_reason": "Semi-automated web authoring interface for animated scatterplot storytelling using data-driven temporal branching and narrative captions without an explicit declarative animation DSL or code generation."
+    },
+    {
+      "canonical_id": "doi:10.5281/zenodo.15527772",
+      "arxiv_id": null,
+      "url": "https://doi.org/10.5281/zenodo.15527772",
+      "title": "KabelSalat: Live Coding Audio-Visual Graphs on the Web and Beyond",
+      "short_name": "KabelSalat",
+      "date": "2025-05-27",
+      "venue": "ICLC 2025",
+      "sources": [
+        "adversarial_route_d"
+      ],
+      "exclusion_category": "non_visual_audio_dsp_primary",
+      "exclusion_reason": "Primarily a JavaScript-to-C/WebAudio DSP signal-flow graph compiler for audio synthesis; visual processing is only briefly prototyped via a stripped-down Hydra experiment."
+    },
+    {
+      "canonical_id": "doi:10.5281/zenodo.7842142",
+      "arxiv_id": null,
+      "url": "https://doi.org/10.5281/zenodo.7842142",
+      "title": "Strudel: Live Coding Patterns on the Web",
+      "short_name": "Strudel",
+      "date": "2023-04-18",
+      "venue": "ICLC 2023",
+      "sources": [
+        "adversarial_route_d"
+      ],
+      "exclusion_category": "non_visual_audio_dsp_primary",
+      "exclusion_reason": "JavaScript port of TidalCycles for live-coding algorithmic music patterns (WebAudio/MIDI/OSC) with pattern feedback visualizations rather than video or animation code generation."
+    },
+    {
+      "canonical_id": "doi:10.5281/zenodo.1176060",
+      "arxiv_id": null,
+      "url": "https://doi.org/10.5281/zenodo.1176060",
+      "title": "Live Writing : Writing as a Real-time Audiovisual Performance",
+      "short_name": "Live Writing",
+      "date": "2016-06-01",
+      "venue": "NIME 2016",
+      "sources": [
+        "adversarial_route_d"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "Captures real-time poetry typing gestures for temporal typography and audio sonification without executable code or animation DSL synthesis."
+    },
+    {
+      "canonical_id": "doi:10.1145/2633638.2633650",
+      "arxiv_id": null,
+      "url": "https://doi.org/10.1145/2633638.2633650",
+      "title": "LiveCodeLab 2.0 and its language LiveCodeLang",
+      "short_name": "LiveCodeLab 2.0",
+      "date": "2014-09-06",
+      "venue": "ACM FARM 2014",
+      "sources": [
+        "adversarial_route_d"
+      ],
+      "exclusion_category": "out_of_time_window_pre_2016",
+      "exclusion_reason": "Published in September 2014 (ACM FARM '14), outside the repository's 2016-2026 inclusion window."
+    },
+    {
+      "canonical_id": "arxiv:2312.11556",
+      "arxiv_id": "2312.11556",
+      "url": "https://arxiv.org/abs/2312.11556",
+      "title": "StarVector: Generating Scalable Vector Graphics Code from Images and Text",
+      "short_name": "StarVector",
+      "date": "2023-12-17",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "Awesome-Multimodal-LLM-for-Code (xjywhu)",
+        "Coding2Anything (OpenDCAI/Coding2Anything)",
+        "Survey CV-147 (2606.15932): Vector Graphics Generation Survey",
+        "Survey CV-258 (2611.01860): Advances in Agentic Computer Graphics",
+        "Survey CV-349 (2612.11844): Coding2Anything",
+        "Survey CV-354 (2612.17181): Awesome-3D-Coding / 3D Coding Survey",
+        "Survey CV-375 (2612.27804): Generative Renderers Survey"
+      ],
+      "exclusion_category": "static_image_only",
+      "exclusion_reason": "Generates static SVG vector icons/illustrations from images/text without animation or video."
+    },
+    {
+      "canonical_id": "arxiv:2504.06263",
+      "arxiv_id": "2504.06263",
+      "url": "https://arxiv.org/abs/2504.06263",
+      "title": "OmniSVG: A Unified Scalable Vector Graphics Generation Model",
+      "short_name": "OmniSVG",
+      "date": "2025-04-08",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "Awesome-Multimodal-LLM-for-Code (xjywhu)",
+        "Coding2Anything (OpenDCAI/Coding2Anything)",
+        "Survey CV-147 (2606.15932): Vector Graphics Generation Survey",
+        "Survey CV-354 (2612.17181): Awesome-3D-Coding / 3D Coding Survey",
+        "Survey CV-375 (2612.27804): Generative Renderers Survey"
+      ],
+      "exclusion_category": "static_image_only",
+      "exclusion_reason": "Unified multimodal static SVG generation without dynamic motion or video output."
+    },
+    {
+      "canonical_id": "arxiv:2506.03139",
+      "arxiv_id": "2506.03139",
+      "url": "https://arxiv.org/abs/2506.03139",
+      "title": "SVGenius: Benchmarking LLMs in SVG Understanding, Editing and Generation",
+      "short_name": "SVGenius",
+      "date": "2025-06-03",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "Awesome-Multimodal-LLM-for-Code (xjywhu)",
+        "Survey CV-147 (2606.15932): Vector Graphics Generation Survey",
+        "Survey CV-375 (2612.27804): Generative Renderers Survey"
+      ],
+      "exclusion_category": "static_image_only",
+      "exclusion_reason": "Benchmarks SVG code generation, editing, and understanding on static SVG graphics only."
+    },
+    {
+      "canonical_id": "arxiv:2508.07766",
+      "arxiv_id": "2508.07766",
+      "url": "https://arxiv.org/abs/2508.07766",
+      "title": "UniSVG: A Unified Dataset for Vector Graphic Understanding and Generation with Multimodal Large Language Models",
+      "short_name": "UniSVG",
+      "date": "2025-08-11",
+      "venue": "ACM MM 2025",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "Survey CV-147 (2606.15932): Vector Graphics Generation Survey",
+        "Survey CV-375 (2612.27804): Generative Renderers Survey"
+      ],
+      "exclusion_category": "static_image_only",
+      "exclusion_reason": "Unified static SVG generation and understanding benchmark without video/animation."
+    },
+    {
+      "canonical_id": "arxiv:2511.02778",
+      "arxiv_id": "2511.02778",
+      "url": "https://arxiv.org/abs/2511.02778",
+      "title": "VCode: a Multimodal Coding Benchmark with SVG as Symbolic Visual Representation",
+      "short_name": "VCode",
+      "date": "2025-11-04",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "Awesome-Multimodal-LLM-for-Code (xjywhu)",
+        "GenRender-Hub (Awesome-Generative-Renderers)",
+        "Survey CV-124 (2604.22748): Teaching and Learning Mathematics Using Manim",
+        "Survey CV-147 (2606.15932): Vector Graphics Generation Survey",
+        "Survey CV-263 (2612.02428): Code World Models Survey",
+        "Survey CV-375 (2612.27804): Generative Renderers Survey",
+        "genrender-hub.github.io"
+      ],
+      "exclusion_category": "static_image_only",
+      "exclusion_reason": "Multimodal coding benchmark over static SVG representations rather than dynamic video."
+    },
+    {
+      "canonical_id": "arxiv:2509.24299",
+      "arxiv_id": "2509.24299",
+      "url": "https://arxiv.org/abs/2509.24299",
+      "title": "SVGThinker: Instruction-Aligned and Reasoning-Driven Text-to-SVG Generation",
+      "short_name": "SVGThinker",
+      "date": "2025-09-29",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "Survey CV-147 (2606.15932): Vector Graphics Generation Survey",
+        "Survey CV-375 (2612.27804): Generative Renderers Survey"
+      ],
+      "exclusion_category": "static_image_only",
+      "exclusion_reason": "Reasoning-driven static SVG synthesis without temporal animation."
+    },
+    {
+      "canonical_id": "arxiv:2404.13710",
+      "arxiv_id": "2404.13710",
+      "url": "https://arxiv.org/abs/2404.13710",
+      "title": "SVGEditBench: A Benchmark Dataset for Quantitative Assessment of LLM's SVG Editing Capabilities",
+      "short_name": "SVGEditBench",
+      "date": "2024-04-21",
+      "venue": "CVPR2024",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "Awesome-Multimodal-LLM-for-Code (xjywhu)"
+      ],
+      "exclusion_category": "static_image_only",
+      "exclusion_reason": "Evaluates static SVG editing operations rather than video or animation."
+    },
+    {
+      "canonical_id": "arxiv:2604.20730",
+      "arxiv_id": "2604.20730",
+      "url": "https://arxiv.org/abs/2604.20730",
+      "title": "Render-in-the-Loop: Vector Graphics Generation via Visual Self-Feedback",
+      "short_name": "Render-in-the-Loop",
+      "date": "2026-04-22",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Agentic-Graphics (AgenticGraphics)",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "Survey CV-258 (2611.01860): Advances in Agentic Computer Graphics",
+        "Survey CV-375 (2612.27804): Generative Renderers Survey"
+      ],
+      "exclusion_category": "static_image_only",
+      "exclusion_reason": "Reinforcement learning for static SVG/vector generation via render feedback, no video."
+    },
+    {
+      "canonical_id": "arxiv:2603.09312",
+      "arxiv_id": "2603.09312",
+      "url": "https://arxiv.org/abs/2603.09312",
+      "title": "IntroSVG: Learning from Rendering Feedback for Text-to-SVG Generation via an Introspective Generator-Critic Framework",
+      "short_name": "IntroSVG",
+      "date": "2026-03-10",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Agentic-Graphics (AgenticGraphics)",
+        "Survey CV-258 (2611.01860): Advances in Agentic Computer Graphics",
+        "Survey CV-375 (2612.27804): Generative Renderers Survey"
+      ],
+      "exclusion_category": "static_image_only",
+      "exclusion_reason": "Static SVG reasoning and synthesis without temporal evolution."
+    },
+    {
+      "canonical_id": "arxiv:2607.27699",
+      "arxiv_id": "2607.27699",
+      "url": "https://arxiv.org/abs/2607.27699",
+      "title": "RefineSVG: Visual Feedback-Driven Reinforcement Learning for Image-to-SVG Generation",
+      "short_name": "RefineSVG",
+      "date": "2026-07-30",
+      "venue": "ACM MM 2026",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Agentic-Graphics (AgenticGraphics)",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)"
+      ],
+      "exclusion_category": "static_image_only",
+      "exclusion_reason": "Iterative refinement for static SVG images only."
+    },
+    {
+      "canonical_id": "arxiv:2607.03530",
+      "arxiv_id": "2607.03530",
+      "url": "https://arxiv.org/abs/2607.03530",
+      "title": "MentalThink: Shaping Thoughts in Mental SVG World",
+      "short_name": "MentalThink",
+      "date": "2026-07-03",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)"
+      ],
+      "exclusion_category": "static_image_only",
+      "exclusion_reason": "Equips MLLMs with static SVG scratchpad rendering for spatial reasoning rather than video."
+    },
+    {
+      "canonical_id": "arxiv:2605.30248",
+      "arxiv_id": "2605.30248",
+      "url": "https://arxiv.org/abs/2605.30248",
+      "title": "GenClaw: Code-Driven Agentic Image Generation",
+      "short_name": "GenClaw",
+      "date": "2026-05-28",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code-World-Models (pinglmlcv)",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)"
+      ],
+      "exclusion_category": "static_image_only",
+      "exclusion_reason": "Code-driven agentic static image generation without video/temporal synthesis."
+    },
+    {
+      "canonical_id": "arxiv:2505.24499",
+      "arxiv_id": "2505.24499",
+      "url": "https://arxiv.org/abs/2505.24499",
+      "title": "Reason-SVG: Enhancing Structured Reasoning for Vector Graphics Generation with Reinforcement Learning",
+      "short_name": "Reason-SVG",
+      "date": "2025-05-30",
+      "venue": "CVPR 2026",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-3D-Coding (Halley-Lab)",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "Awesome-Multimodal-LLM-for-Code (xjywhu)",
+        "Coding2Anything (OpenDCAI/Coding2Anything)",
+        "Survey CV-147 (2606.15932): Vector Graphics Generation Survey",
+        "Survey CV-349 (2612.11844): Coding2Anything",
+        "Survey CV-354 (2612.17181): Awesome-3D-Coding / 3D Coding Survey",
+        "Survey CV-375 (2612.27804): Generative Renderers Survey"
+      ],
+      "exclusion_category": "static_image_only",
+      "exclusion_reason": "Chain-of-thought reasoning for static SVG synthesis without video."
+    },
+    {
+      "canonical_id": "arxiv:2501.03936",
+      "arxiv_id": "2501.03936",
+      "url": "https://arxiv.org/abs/2501.03936",
+      "title": "PPTAgent: Generating and Evaluating Presentations Beyond Text-to-Slides",
+      "short_name": "PPTAgent",
+      "date": "2025-01-07",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Agentic-Graphics (AgenticGraphics)",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "Awesome-Multimodal-LLM-for-Code (xjywhu)",
+        "Coding2Anything (OpenDCAI/Coding2Anything)",
+        "Survey CV-147 (2606.15932): Vector Graphics Generation Survey",
+        "Survey CV-258 (2611.01860): Advances in Agentic Computer Graphics",
+        "Survey CV-349 (2612.11844): Coding2Anything"
+      ],
+      "exclusion_category": "static_structured_artifacts_only",
+      "exclusion_reason": "Generates static editable PowerPoint slide decks rather than narrated/animated videos."
+    },
+    {
+      "canonical_id": "arxiv:2501.00912",
+      "arxiv_id": "2501.00912",
+      "url": "https://arxiv.org/abs/2501.00912",
+      "title": "AutoPresent: Designing Structured Visuals from Scratch",
+      "short_name": "AutoPresent",
+      "date": "2025-01-01",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Agentic-Graphics (AgenticGraphics)",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "Awesome-Multimodal-LLM-for-Code (xjywhu)",
+        "Coding2Anything (OpenDCAI/Coding2Anything)",
+        "Survey CV-147 (2606.15932): Vector Graphics Generation Survey",
+        "Survey CV-258 (2611.01860): Advances in Agentic Computer Graphics",
+        "Survey CV-349 (2612.11844): Coding2Anything"
+      ],
+      "exclusion_category": "static_structured_artifacts_only",
+      "exclusion_reason": "Synthesizes static slide layouts from natural language without video rendering."
+    },
+    {
+      "canonical_id": "arxiv:2602.22839",
+      "arxiv_id": "2602.22839",
+      "url": "https://arxiv.org/abs/2602.22839",
+      "title": "DeepPresenter: Environment-Grounded Reflection for Agentic Presentation Generation",
+      "short_name": "DeepPresenter",
+      "date": "2026-02-26",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Agentic-Graphics (AgenticGraphics)",
+        "Survey CV-258 (2611.01860): Advances in Agentic Computer Graphics",
+        "Survey CV-349 (2612.11844): Coding2Anything",
+        "awesome-agentic-videogen (agentic-videogen)"
+      ],
+      "exclusion_category": "static_structured_artifacts_only",
+      "exclusion_reason": "Agentic static slide deck generation via environment-grounded reflection, no video."
+    },
+    {
+      "canonical_id": "arxiv:2609.03109",
+      "arxiv_id": "2609.03109",
+      "url": "https://arxiv.org/abs/2609.03109",
+      "title": "SLIDEFORGE: An LLM Agent for Controllable Editing of Slides as Structured Artifacts",
+      "short_name": "SLIDEFORGE",
+      "date": "2026-09-02",
+      "venue": "EMNLP 2026",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Agentic-Graphics (AgenticGraphics)",
+        "Survey CV-258 (2611.01860): Advances in Agentic Computer Graphics"
+      ],
+      "exclusion_category": "static_structured_artifacts_only",
+      "exclusion_reason": "Edits static slide decks as structured XML/JSON artifacts without video generation."
+    },
+    {
+      "canonical_id": "arxiv:2608.24103",
+      "arxiv_id": "2608.24103",
+      "url": "https://arxiv.org/abs/2608.24103",
+      "title": "ACE: A Self-Correcting Agentic Canvas Editor for Multi-Slide Presentation Automation",
+      "short_name": "ACE",
+      "date": "2026-08-25",
+      "venue": "EMNLP 2026",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Agentic-Graphics (AgenticGraphics)"
+      ],
+      "exclusion_category": "static_structured_artifacts_only",
+      "exclusion_reason": "Self-correcting canvas editor for static multi-slide presentations, no video."
+    },
+    {
+      "canonical_id": "arxiv:2609.00194",
+      "arxiv_id": "2609.00194",
+      "url": "https://arxiv.org/abs/2609.00194",
+      "title": "ReDeck: Step-Level Render-Grounded Refinement for Document-to-Slide Generation",
+      "short_name": "ReDeck",
+      "date": "2026-08-31",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Coding2Anything (OpenDCAI/Coding2Anything)",
+        "Survey CV-349 (2612.11844): Coding2Anything"
+      ],
+      "exclusion_category": "static_structured_artifacts_only",
+      "exclusion_reason": "Render-grounded iterative refinement for static slide decks, no video."
+    },
+    {
+      "canonical_id": "arxiv:2609.29718",
+      "arxiv_id": "2609.29718",
+      "url": "https://arxiv.org/abs/2609.29718",
+      "title": "PPTBench: Can Coding Agents Reconstruct the Visual World through Structured, Editable Slides",
+      "short_name": "PPTBench",
+      "date": "2026-08-31",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Agentic-Graphics (AgenticGraphics)"
+      ],
+      "exclusion_category": "static_structured_artifacts_only",
+      "exclusion_reason": "Benchmarks coding agents on reconstructing static editable slides rather than videos."
+    },
+    {
+      "canonical_id": "arxiv:2506.03930",
+      "arxiv_id": "2506.03930",
+      "url": "https://arxiv.org/abs/2506.03930",
+      "title": "VisCoder: Fine-Tuning LLMs for Executable Python Visualization Code Generation",
+      "short_name": "VisCoder",
+      "date": "2025-06-04",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Agentic-Graphics (AgenticGraphics)",
+        "Awesome-Multimodal-LLM-for-Code (xjywhu)",
+        "Survey CV-147 (2606.15932): Vector Graphics Generation Survey",
+        "Survey CV-258 (2611.01860): Advances in Agentic Computer Graphics"
+      ],
+      "exclusion_category": "static_image_only",
+      "exclusion_reason": "Fine-tunes LLMs for static Python data visualization charts rather than animated data videos."
+    },
+    {
+      "canonical_id": "arxiv:2403.03163",
+      "arxiv_id": "2403.03163",
+      "url": "https://arxiv.org/abs/2403.03163",
+      "title": "Design2Code: Benchmarking Multimodal Code Generation for Automated Front-End Engineering",
+      "short_name": "Design2Code",
+      "date": "2024-03-05",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "Awesome-Multimodal-LLM-for-Code (xjywhu)",
+        "Coding2Anything (OpenDCAI/Coding2Anything)",
+        "Survey CV-147 (2606.15932): Vector Graphics Generation Survey",
+        "Survey CV-349 (2612.11844): Coding2Anything"
+      ],
+      "exclusion_category": "static_ui_dashboard_no_video",
+      "exclusion_reason": "Static HTML/CSS webpage screenshot-to-code benchmark without dynamic animation/video."
+    },
+    {
+      "canonical_id": "arxiv:2406.20098",
+      "arxiv_id": "2406.20098",
+      "url": "https://arxiv.org/abs/2406.20098",
+      "title": "Web2Code: A Large-scale Webpage-to-Code Dataset and Evaluation Framework for Multimodal LLMs",
+      "short_name": "Web2Code",
+      "date": "2024-06-28",
+      "venue": "NeurIPS 2024",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "Awesome-Multimodal-LLM-for-Code (xjywhu)",
+        "Survey CV-147 (2606.15932): Vector Graphics Generation Survey"
+      ],
+      "exclusion_category": "static_ui_dashboard_no_video",
+      "exclusion_reason": "Static HTML webpage design-to-code dataset without temporal interaction/animation."
+    },
+    {
+      "canonical_id": "arxiv:2406.09961",
+      "arxiv_id": "2406.09961",
+      "url": "https://arxiv.org/abs/2406.09961",
+      "title": "ChartMimic: Evaluating LMM's Cross-Modal Reasoning Capability via Chart-to-Code Generation",
+      "short_name": "ChartMimic",
+      "date": "2024-06-14",
+      "venue": "ICLR 2025",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "Awesome-Multimodal-LLM-for-Code (xjywhu)",
+        "Coding2Anything (OpenDCAI/Coding2Anything)",
+        "Survey CV-147 (2606.15932): Vector Graphics Generation Survey",
+        "Survey CV-349 (2612.11844): Coding2Anything"
+      ],
+      "exclusion_category": "static_image_only",
+      "exclusion_reason": "Static matplotlib chart-to-code benchmark without animation."
+    },
+    {
+      "canonical_id": "arxiv:2405.15306",
+      "arxiv_id": "2405.15306",
+      "url": "https://arxiv.org/abs/2405.15306",
+      "title": "DeTikZify: Synthesizing Graphics Programs for Scientific Figures and Sketches with TikZ",
+      "short_name": "DeTikZify",
+      "date": "2024-05-24",
+      "venue": "NeurIPS 2024",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Agentic-Graphics (AgenticGraphics)",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "Coding2Anything (OpenDCAI/Coding2Anything)",
+        "Survey CV-258 (2611.01860): Advances in Agentic Computer Graphics",
+        "Survey CV-349 (2612.11844): Coding2Anything",
+        "Survey CV-354 (2612.17181): Awesome-3D-Coding / 3D Coding Survey",
+        "Survey CV-375 (2612.27804): Generative Renderers Survey"
+      ],
+      "exclusion_category": "static_image_only",
+      "exclusion_reason": "Translates static scientific sketches/figures into static TikZ code."
+    },
+    {
+      "canonical_id": "arxiv:2612.14575",
+      "arxiv_id": "2612.14575",
+      "url": "https://arxiv.org/abs/2612.14575",
+      "title": "Code-Native Visual Intelligence",
+      "short_name": "Code-Native Visual Intelligence",
+      "date": "2026-12-09",
+      "venue": "Technical Report",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code-World-Models (pinglmlcv)"
+      ],
+      "exclusion_category": "static_image_only",
+      "exclusion_reason": "Evaluates standalone pixel-drawing programs primarily on static image perception/editing tasks (masks, depth, PSNR) rather than video generation."
+    },
+    {
+      "canonical_id": "arxiv:2410.00400",
+      "arxiv_id": "2410.00400",
+      "url": "https://arxiv.org/abs/2410.00400",
+      "title": "DynEx: Dynamic Code Synthesis with Structured Design Exploration for Accelerated Exploratory Programming",
+      "short_name": "DynEx",
+      "date": "2024-10-01",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Multimodal-LLM-for-Code (xjywhu)"
+      ],
+      "exclusion_category": "static_ui_dashboard_no_video",
+      "exclusion_reason": "Exploratory front-end UI prototyping tool focused on static design matrices rather than dynamic video/animation."
+    },
+    {
+      "canonical_id": "arxiv:2606.01057",
+      "arxiv_id": "2606.01057",
+      "url": "https://arxiv.org/abs/2606.01057",
+      "title": "3DCodeBench: Benchmarking Agentic Procedural 3D Modeling Via Code",
+      "short_name": "3DCodeBench",
+      "date": "2026-05-31",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-3D-Coding (Halley-Lab)",
+        "Awesome-Agentic-Graphics (AgenticGraphics)",
+        "GenRender-Hub (Awesome-Generative-Renderers)",
+        "Survey CV-258 (2611.01860): Advances in Agentic Computer Graphics",
+        "Survey CV-263 (2612.02428): Code World Models Survey",
+        "Survey CV-354 (2612.17181): Awesome-3D-Coding / 3D Coding Survey",
+        "genrender-hub.github.io"
+      ],
+      "exclusion_category": "static_3d_asset_codegen",
+      "exclusion_reason": "Benchmarks procedural 3D asset modeling code (static geometry/materials) without video or 4D dynamics."
+    },
+    {
+      "canonical_id": "arxiv:2609.36777",
+      "arxiv_id": "2609.36777",
+      "url": "https://arxiv.org/abs/2609.36777",
+      "title": "Code4Scene: Benchmarking Coding Agents for Constructing and Editing 3D Scenes",
+      "short_name": "Code4Scene",
+      "date": "2026-09-29",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-3D-Coding (Halley-Lab)",
+        "Awesome-Agentic-Graphics (AgenticGraphics)",
+        "GenRender-Hub (Awesome-Generative-Renderers)",
+        "Survey CV-263 (2612.02428): Code World Models Survey",
+        "Survey CV-349 (2612.11844): Coding2Anything",
+        "Survey CV-354 (2612.17181): Awesome-3D-Coding / 3D Coding Survey",
+        "genrender-hub.github.io"
+      ],
+      "exclusion_category": "static_3d_scene_reconstruction",
+      "exclusion_reason": "Benchmarks coding agents on constructing/editing static 3D indoor scenes without video/animation."
+    },
+    {
+      "canonical_id": "arxiv:2609.06535",
+      "arxiv_id": "2609.06535",
+      "url": "https://arxiv.org/abs/2609.06535",
+      "title": "3DHarnessBench: Probing Agentic 3D-to-Code Capabilities of Frontier Vision-Language Models",
+      "short_name": "3DHarnessBench",
+      "date": "2026-09-06",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-3D-Coding (Halley-Lab)",
+        "Awesome-Agentic-Graphics (AgenticGraphics)",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "Survey CV-258 (2611.01860): Advances in Agentic Computer Graphics",
+        "Survey CV-354 (2612.17181): Awesome-3D-Coding / 3D Coding Survey"
+      ],
+      "exclusion_category": "static_3d_asset_codegen",
+      "exclusion_reason": "Evaluates VLM recovery of static 3D geometry in Blender Python without animation/4D."
+    },
+    {
+      "canonical_id": "arxiv:2611.36206",
+      "arxiv_id": "2611.36206",
+      "url": "https://arxiv.org/abs/2611.36206",
+      "title": "ReWorldBench: Evaluating Code-Based Reconstruction and Editing of Realistic 3D Scenes",
+      "short_name": "ReWorldBench",
+      "date": "2026-11-26",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-3D-Coding (Halley-Lab)",
+        "Awesome-Agentic-Graphics (AgenticGraphics)",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "Survey CV-354 (2612.17181): Awesome-3D-Coding / 3D Coding Survey"
+      ],
+      "exclusion_category": "static_3d_scene_reconstruction",
+      "exclusion_reason": "Benchmarks code-based reconstruction and editing of static 3D scenes without temporal video/dynamics."
+    },
+    {
+      "canonical_id": "arxiv:2611.36353",
+      "arxiv_id": "2611.36353",
+      "url": "https://arxiv.org/abs/2611.36353",
+      "title": "BlenderFaceBench: Evaluating Multimodal Coding Agents on Interactive Fine-Grained 3D Head Reconstruction",
+      "short_name": "BlenderFaceBench",
+      "date": "2026-11-26",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)"
+      ],
+      "exclusion_category": "static_3d_asset_codegen",
+      "exclusion_reason": "Evaluates multimodal coding agents on static 3D head mesh reconstruction without animation."
+    },
+    {
+      "canonical_id": "arxiv:2612.19785",
+      "arxiv_id": "2612.19785",
+      "url": "https://arxiv.org/abs/2612.19785",
+      "title": "BlenderArena: A Professional-Pipeline Benchmark for 3D Agents",
+      "short_name": "BlenderArena",
+      "date": "2026-12-12",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-3D-Coding (Halley-Lab)",
+        "Awesome-Multimodal-LLM-for-Code (xjywhu)"
+      ],
+      "exclusion_category": "static_3d_asset_codegen",
+      "exclusion_reason": "Benchmarks professional static 3D asset modeling/UV/rigging pipelines in Blender without dynamic video."
+    },
+    {
+      "canonical_id": "arxiv:2504.01786",
+      "arxiv_id": "2504.01786",
+      "url": "https://arxiv.org/abs/2504.01786",
+      "title": "BlenderGym: Benchmarking Foundational Model Systems for Graphics Editing",
+      "short_name": "BlenderGym",
+      "date": "2025-04-02",
+      "venue": "CVPR 2025",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-3D-Coding (Halley-Lab)",
+        "Awesome-Agentic-Graphics (AgenticGraphics)",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "Coding2Anything (OpenDCAI/Coding2Anything)",
+        "Survey CV-258 (2611.01860): Advances in Agentic Computer Graphics",
+        "Survey CV-354 (2612.17181): Awesome-3D-Coding / 3D Coding Survey"
+      ],
+      "exclusion_category": "static_3d_asset_codegen",
+      "exclusion_reason": "Benchmarks VLM refinement of static Blender 3D scenes (geometry, lighting, placement) without animation."
+    },
+    {
+      "canonical_id": "arxiv:2404.17672",
+      "arxiv_id": "2404.17672",
+      "url": "https://arxiv.org/abs/2404.17672",
+      "title": "BlenderAlchemy: Editing 3D Graphics with Vision-Language Models",
+      "short_name": "BlenderAlchemy",
+      "date": "2024-04-26",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-3D-Coding (Halley-Lab)",
+        "Awesome-Agentic-Graphics (AgenticGraphics)",
+        "Awesome-Code-World-Models (Danzer1xxxxChan)",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "Coding2Anything (OpenDCAI/Coding2Anything)",
+        "Survey CV-258 (2611.01860): Advances in Agentic Computer Graphics",
+        "Survey CV-354 (2612.17181): Awesome-3D-Coding / 3D Coding Survey"
+      ],
+      "exclusion_category": "static_3d_asset_codegen",
+      "exclusion_reason": "Iterative VLM editing of static procedural Blender materials/geometry without video."
+    },
+    {
+      "canonical_id": "arxiv:2610.22341",
+      "arxiv_id": "2610.22341",
+      "url": "https://arxiv.org/abs/2610.22341",
+      "title": "3DCodeVerse: Exploring 3D Worlds as Code",
+      "short_name": "3DCodeVerse",
+      "date": "2026-10-15",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-3D-Coding (Halley-Lab)",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "GenRender-Hub (Awesome-Generative-Renderers)",
+        "Survey CV-354 (2612.17181): Awesome-3D-Coding / 3D Coding Survey",
+        "genrender-hub.github.io"
+      ],
+      "exclusion_category": "static_3d_asset_codegen",
+      "exclusion_reason": "Static procedural 3D object code dataset/synthesis without animation or video."
+    },
+    {
+      "canonical_id": "arxiv:2310.12945",
+      "arxiv_id": "2310.12945",
+      "url": "https://arxiv.org/abs/2310.12945",
+      "title": "3D-GPT: Procedural 3D Modeling with Large Language Models",
+      "short_name": "3D-GPT",
+      "date": "2023-10-19",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-3D-Coding (Halley-Lab)",
+        "Awesome-Agentic-Graphics (AgenticGraphics)",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "Coding2Anything (OpenDCAI/Coding2Anything)",
+        "Survey CV-258 (2611.01860): Advances in Agentic Computer Graphics",
+        "Survey CV-349 (2612.11844): Coding2Anything",
+        "Survey CV-354 (2612.17181): Awesome-3D-Coding / 3D Coding Survey"
+      ],
+      "exclusion_category": "static_3d_asset_codegen",
+      "exclusion_reason": "Procedural static 3D scene modeling via Blender Python without dynamic video or 4D physics."
+    },
+    {
+      "canonical_id": "arxiv:2312.09067",
+      "arxiv_id": "2312.09067",
+      "url": "https://arxiv.org/abs/2312.09067",
+      "title": "Holodeck: Language Guided Generation of 3D Embodied AI Environments",
+      "short_name": "Holodeck",
+      "date": "2023-12-14",
+      "venue": "CVPR 2024",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-3D-Coding (Halley-Lab)",
+        "Awesome-Agentic-Graphics (AgenticGraphics)",
+        "Awesome-Code-World-Models (Danzer1xxxxChan)",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "Survey CV-354 (2612.17181): Awesome-3D-Coding / 3D Coding Survey"
+      ],
+      "exclusion_category": "static_3d_scene_reconstruction",
+      "exclusion_reason": "Generates static 3D indoor environments for embodied AI without temporal simulation/video."
+    },
+    {
+      "canonical_id": "arxiv:2306.09310",
+      "arxiv_id": "2306.09310",
+      "url": "https://arxiv.org/abs/2306.09310",
+      "title": "Infinite Photorealistic Worlds using Procedural Generation",
+      "short_name": "Infinigen",
+      "date": "2023-06-15",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-3D-Coding (Halley-Lab)",
+        "Awesome-Code-World-Models (Danzer1xxxxChan)",
+        "Awesome-Code-World-Models (pinglmlcv)",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "Survey CV-354 (2612.17181): Awesome-3D-Coding / 3D Coding Survey"
+      ],
+      "exclusion_category": "static_3d_asset_codegen",
+      "exclusion_reason": "Procedural static 3D natural world asset generator in Blender without dynamic video/physics coupling."
+    },
+    {
+      "canonical_id": "arxiv:2406.11824",
+      "arxiv_id": "2406.11824",
+      "url": "https://arxiv.org/abs/2406.11824",
+      "title": "Infinigen Indoors: Photorealistic Indoor Scenes using Procedural Generation",
+      "short_name": "Infinigen Indoors",
+      "date": "2024-06-17",
+      "venue": "CVPR 2024",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-3D-Coding (Halley-Lab)",
+        "Awesome-Code-World-Models (Danzer1xxxxChan)",
+        "Survey CV-354 (2612.17181): Awesome-3D-Coding / 3D Coding Survey"
+      ],
+      "exclusion_category": "static_3d_scene_reconstruction",
+      "exclusion_reason": "Procedural static indoor 3D scene generator in Blender without dynamic animation/video."
+    },
+    {
+      "canonical_id": "arxiv:2509.20414",
+      "arxiv_id": "2509.20414",
+      "url": "https://arxiv.org/abs/2509.20414",
+      "title": "SceneWeaver: All-in-One 3D Scene Synthesis with an Extensible and Self-Reflective Agent",
+      "short_name": "SceneWeaver",
+      "date": "2025-09-24",
+      "venue": "NeurIPS 2025",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-3D-Coding (Halley-Lab)",
+        "Awesome-Agentic-Graphics (AgenticGraphics)",
+        "Survey CV-258 (2611.01860): Advances in Agentic Computer Graphics",
+        "Survey CV-354 (2612.17181): Awesome-3D-Coding / 3D Coding Survey"
+      ],
+      "exclusion_category": "static_3d_scene_reconstruction",
+      "exclusion_reason": "Agentic static 3D indoor scene synthesis without dynamic video or temporal simulation."
+    },
+    {
+      "canonical_id": "arxiv:2602.09153",
+      "arxiv_id": "2602.09153",
+      "url": "https://arxiv.org/abs/2602.09153",
+      "title": "SceneSmith: Agentic Generation of Simulation-Ready Indoor Scenes",
+      "short_name": "SceneSmith",
+      "date": "2026-02-09",
+      "venue": "ICML 2026",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-3D-Coding (Halley-Lab)",
+        "Awesome-Agentic-Graphics (AgenticGraphics)",
+        "Survey CV-258 (2611.01860): Advances in Agentic Computer Graphics",
+        "Survey CV-354 (2612.17181): Awesome-3D-Coding / 3D Coding Survey"
+      ],
+      "exclusion_category": "static_3d_scene_reconstruction",
+      "exclusion_reason": "Hierarchical agentic static indoor 3D scene layout generation without dynamic video."
+    },
+    {
+      "canonical_id": "arxiv:2508.08228",
+      "arxiv_id": "2508.08228",
+      "url": "https://arxiv.org/abs/2508.08228",
+      "title": "LL3M: Large Language 3D Modelers",
+      "short_name": "LL3M",
+      "date": "2025-08-11",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-3D-Coding (Halley-Lab)",
+        "Awesome-Agentic-Graphics (AgenticGraphics)",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "Survey CV-258 (2611.01860): Advances in Agentic Computer Graphics",
+        "Survey CV-354 (2612.17181): Awesome-3D-Coding / 3D Coding Survey"
+      ],
+      "exclusion_category": "static_3d_asset_codegen",
+      "exclusion_reason": "Large language 3D modeling of static assets in Blender without animation."
+    },
+    {
+      "canonical_id": "arxiv:2508.14879",
+      "arxiv_id": "2508.14879",
+      "url": "https://arxiv.org/abs/2508.14879",
+      "title": "MeshCoder: LLM-Powered Structured Mesh Code Generation from Point Clouds",
+      "short_name": "MeshCoder",
+      "date": "2025-08-20",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-3D-Coding (Halley-Lab)",
+        "Awesome-Agentic-Graphics (AgenticGraphics)",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "Awesome-Multimodal-LLM-for-Code (xjywhu)",
+        "Survey CV-147 (2606.15932): Vector Graphics Generation Survey",
+        "Survey CV-354 (2612.17181): Awesome-3D-Coding / 3D Coding Survey"
+      ],
+      "exclusion_category": "static_3d_asset_codegen",
+      "exclusion_reason": "Point cloud to static Blender Python mesh code without temporal dynamics."
+    },
+    {
+      "canonical_id": "arxiv:2612.11499",
+      "arxiv_id": "2612.11499",
+      "url": "https://arxiv.org/abs/2612.11499",
+      "title": "HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation",
+      "short_name": "HoloCode",
+      "date": "2026-12-07",
+      "venue": "NeurIPS 2026",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Agentic-Graphics (AgenticGraphics)",
+        "Awesome-Code-World-Models (pinglmlcv)"
+      ],
+      "exclusion_category": "static_3d_scene_reconstruction",
+      "exclusion_reason": "Multi-agent image-to-static-3D scene code generation without dynamic video."
+    },
+    {
+      "canonical_id": "arxiv:2612.10470",
+      "arxiv_id": "2612.10470",
+      "url": "https://arxiv.org/abs/2612.10470",
+      "title": "RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation",
+      "short_name": "RoboCodeVerse",
+      "date": "2026-12-07",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Agentic-Graphics (AgenticGraphics)",
+        "Awesome-Code-World-Models (pinglmlcv)"
+      ],
+      "exclusion_category": "static_3d_asset_codegen",
+      "exclusion_reason": "Static 3D asset/object program synthesis without dynamic video rendering."
+    },
+    {
+      "canonical_id": "arxiv:2412.14042",
+      "arxiv_id": "2412.14042",
+      "url": "https://arxiv.org/abs/2412.14042",
+      "title": "CAD-Recode: Reverse Engineering CAD Code from Point Clouds",
+      "short_name": "CAD-Recode",
+      "date": "2024-12-18",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-3D-Coding (Halley-Lab)",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "Coding2Anything (OpenDCAI/Coding2Anything)",
+        "Survey CV-147 (2606.15932): Vector Graphics Generation Survey",
+        "Survey CV-349 (2612.11844): Coding2Anything",
+        "Survey CV-354 (2612.17181): Awesome-3D-Coding / 3D Coding Survey"
+      ],
+      "exclusion_category": "static_3d_asset_codegen",
+      "exclusion_reason": "Point cloud to static CADQuery Python code without video/animation."
+    },
+    {
+      "canonical_id": "arxiv:2406.08474",
+      "arxiv_id": "2406.08474",
+      "url": "https://arxiv.org/abs/2406.08474",
+      "title": "Real2Code: Reconstruct Articulated Objects via Code Generation",
+      "short_name": "Real2Code",
+      "date": "2024-06-12",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-3D-Coding (Halley-Lab)",
+        "Awesome-Code-World-Models (Danzer1xxxxChan)",
+        "Awesome-Code-World-Models (pinglmlcv)",
+        "Awesome-Multimodal-LLM-for-Code (xjywhu)",
+        "Survey CV-147 (2606.15932): Vector Graphics Generation Survey",
+        "Survey CV-354 (2612.17181): Awesome-3D-Coding / 3D Coding Survey"
+      ],
+      "exclusion_category": "static_3d_asset_codegen",
+      "exclusion_reason": "Recovers static articulated object joint code from static 3D shapes rather than video."
+    },
+    {
+      "canonical_id": "arxiv:2611.32462",
+      "arxiv_id": "2611.32462",
+      "url": "https://arxiv.org/abs/2611.32462",
+      "title": "MAGPIE: Agentic Multi-Reference Image Generation via Executable Scene Construction",
+      "short_name": "MAGPIE",
+      "date": "2026-11-24",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Agentic-Graphics (AgenticGraphics)",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)"
+      ],
+      "exclusion_category": "static_image_only",
+      "exclusion_reason": "Agentic multi-reference static image generation via 3D scene construction, no video."
+    },
+    {
+      "canonical_id": "arxiv:2612.17346",
+      "arxiv_id": "2612.17346",
+      "url": "https://arxiv.org/abs/2612.17346",
+      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+      "short_name": "Code as Pixels",
+      "date": "2026-12-10",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Agentic-Graphics (AgenticGraphics)",
+        "Awesome-Code-World-Models (pinglmlcv)"
+      ],
+      "exclusion_category": "static_image_only",
+      "exclusion_reason": "Static image synthesis/understanding via pixel-level code without video."
+    },
+    {
+      "canonical_id": "arxiv:2612.27210",
+      "arxiv_id": "2612.27210",
+      "url": "https://arxiv.org/abs/2612.27210",
+      "title": "Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness",
+      "short_name": "Image to Code to Image",
+      "date": "2026-12-16",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code-World-Models (pinglmlcv)"
+      ],
+      "exclusion_category": "static_image_only",
+      "exclusion_reason": "Static image reconstruction via code without video."
+    },
+    {
+      "canonical_id": "arxiv:2612.32791",
+      "arxiv_id": "2612.32791",
+      "url": "https://arxiv.org/abs/2612.32791",
+      "title": "Look Before You Code: Visual Priors for Agentic Image Generation",
+      "short_name": "Look Before You Code",
+      "date": "2026-12-13",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code-World-Models (pinglmlcv)"
+      ],
+      "exclusion_category": "static_3d_asset_codegen",
+      "exclusion_reason": "Static 3D visual-to-code synthesis without dynamic animation."
+    },
+    {
+      "canonical_id": "arxiv:2605.19587",
+      "arxiv_id": "2605.19587",
+      "url": "https://arxiv.org/abs/2605.19587",
+      "title": "SceneCode: Executable World Programs for Editable Indoor Scenes with Articulated Objects",
+      "short_name": "SceneCode",
+      "date": "2026-05-19",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-3D-Coding (Halley-Lab)",
+        "Awesome-Agentic-Graphics (AgenticGraphics)",
+        "Awesome-Code-World-Models (Danzer1xxxxChan)",
+        "Awesome-Code-World-Models (pinglmlcv)",
+        "Coding2Anything (OpenDCAI/Coding2Anything)",
+        "Survey CV-349 (2612.11844): Coding2Anything",
+        "Survey CV-354 (2612.17181): Awesome-3D-Coding / 3D Coding Survey"
+      ],
+      "exclusion_category": "static_3d_scene_reconstruction",
+      "exclusion_reason": "Compiles prompts into static articulated indoor Blender/SDF 3D scenes rather than dynamic video/animation."
+    },
+    {
+      "canonical_id": "arxiv:2608.18840",
+      "arxiv_id": "2608.18840",
+      "url": "https://arxiv.org/abs/2608.18840",
+      "title": "Beyond Placement and Articulation: Usage-Driven Code Scenes for Embodied Interaction",
+      "short_name": "RoomWright",
+      "date": "2026-08-19",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Agentic-Graphics (AgenticGraphics)"
+      ],
+      "exclusion_category": "static_3d_scene_reconstruction",
+      "exclusion_reason": "Generates static usage-driven indoor 3D code scenes rather than dynamic video."
+    },
+    {
+      "canonical_id": "arxiv:2610.01863",
+      "arxiv_id": "2610.01863",
+      "url": "https://arxiv.org/abs/2610.01863",
+      "title": "LiteReality-Agent: An Agentic System for Interactable 3D Indoor Scene Reconstruction",
+      "short_name": "LiteReality-Agent",
+      "date": "2026-10-01",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Agentic-Graphics (AgenticGraphics)",
+        "Survey CV-258 (2611.01860): Advances in Agentic Computer Graphics"
+      ],
+      "exclusion_category": "static_3d_scene_reconstruction",
+      "exclusion_reason": "Reconstructs static/articulated indoor 3D scenes from RGB-D scans into Blender/USD without video synthesis."
+    },
+    {
+      "canonical_id": "arxiv:2610.13098",
+      "arxiv_id": "2610.13098",
+      "url": "https://arxiv.org/abs/2610.13098",
+      "title": "VETR: Execution-Grounded Self-Improving Agent for Symbolic Graphics Reasoning",
+      "short_name": "VETR",
+      "date": "2026-10-09",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code-World-Models (Danzer1xxxxChan)"
+      ],
+      "exclusion_category": "static_3d_asset_codegen",
+      "exclusion_reason": "Self-improving execution refiner evaluated on static 3D BlenderGym and BlenderBench tasks without video/4D."
+    },
+    {
+      "canonical_id": "arxiv:2607.20889",
+      "arxiv_id": "2607.20889",
+      "url": "https://arxiv.org/abs/2607.20889",
+      "title": "Engine-Native Editable 3D World Reconstruction with Objects and Lighting",
+      "short_name": "Lumera",
+      "date": "2026-07-23",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Agentic-Graphics (AgenticGraphics)"
+      ],
+      "exclusion_category": "static_3d_scene_reconstruction",
+      "exclusion_reason": "Single-image engine-native static 3D scene and light reconstruction without temporal video."
+    },
+    {
+      "canonical_id": "arxiv:2608.05248",
+      "arxiv_id": "2608.05248",
+      "url": "https://arxiv.org/abs/2608.05248",
+      "title": "WorldClaw: Agentic 3D Open-World Generation at Scale",
+      "short_name": "WorldClaw",
+      "date": "2026-08-05",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Agentic-Graphics (AgenticGraphics)",
+        "Survey CV-354 (2612.17181): Awesome-3D-Coding / 3D Coding Survey"
+      ],
+      "exclusion_category": "static_3d_scene_reconstruction",
+      "exclusion_reason": "Coarse-to-fine static open-world 3D terrain and scene generation without dynamic video."
+    },
+    {
+      "canonical_id": "arxiv:2609.05594",
+      "arxiv_id": "2609.05594",
+      "url": "https://arxiv.org/abs/2609.05594",
+      "title": "SceneMosaic: Efficient and Diverse Simulation-Ready Scene Generation via Hybrid Agentic Layout Evolution",
+      "short_name": "SceneMosaic",
+      "date": "2026-09-04",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Agentic-Graphics (AgenticGraphics)"
+      ],
+      "exclusion_category": "static_3d_scene_reconstruction",
+      "exclusion_reason": "Hybrid agentic static indoor 3D scene layout generation without video."
+    },
+    {
+      "canonical_id": "arxiv:2507.06484",
+      "arxiv_id": "2507.06484",
+      "url": "https://arxiv.org/abs/2507.06484",
+      "title": "3D-Generalist: Self-Improving Vision-Language-Action Models for Crafting 3D Worlds",
+      "short_name": "3D-Generalist",
+      "date": "2025-07-09",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Agentic-Graphics (AgenticGraphics)",
+        "Survey CV-258 (2611.01860): Advances in Agentic Computer Graphics"
+      ],
+      "exclusion_category": "static_3d_scene_reconstruction",
+      "exclusion_reason": "VLA static 3D scene construction for synthetic data without temporal video generation."
+    },
+    {
+      "canonical_id": "arxiv:2510.17603",
+      "arxiv_id": "2510.17603",
+      "url": "https://arxiv.org/abs/2510.17603",
+      "title": "ShapeCraft: LLM Agents for Structured, Textured and Interactive 3D Modeling",
+      "short_name": "ShapeCraft",
+      "date": "2025-10-20",
+      "venue": "NeurIPS 2025",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Agentic-Graphics (AgenticGraphics)",
+        "Survey CV-258 (2611.01860): Advances in Agentic Computer Graphics",
+        "Survey CV-354 (2612.17181): Awesome-3D-Coding / 3D Coding Survey"
+      ],
+      "exclusion_category": "static_3d_asset_codegen",
+      "exclusion_reason": "Multi-agent procedural static 3D asset modeling via Graph-based Procedural Shape programs."
+    },
+    {
+      "canonical_id": "arxiv:2511.19137",
+      "arxiv_id": "2511.19137",
+      "url": "https://arxiv.org/abs/2511.19137",
+      "title": "FilmSceneDesigner: Chaining Set Design for Procedural Film Scene Generation",
+      "short_name": "FilmSceneDesigner",
+      "date": "2025-11-24",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)"
+      ],
+      "exclusion_category": "static_3d_scene_reconstruction",
+      "exclusion_reason": "Procedural static 3D film set layout synthesis without dynamic animation or video generation."
+    },
+    {
+      "canonical_id": "arxiv:2605.23771",
+      "arxiv_id": "2605.23771",
+      "url": "https://arxiv.org/abs/2605.23771",
+      "title": "PhotoFlow: Agentic 3D Virtual Photography Missions",
+      "short_name": "PhotoFlow",
+      "date": "2026-05-22",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)"
+      ],
+      "exclusion_category": "static_image_only",
+      "exclusion_reason": "Agentic 3D virtual photography placing static camera parameters to render single still photographs."
+    },
+    {
+      "canonical_id": "arxiv:2410.10821",
+      "arxiv_id": "2410.10821",
+      "url": "https://arxiv.org/abs/2410.10821",
+      "title": "Tex4D: Zero-shot 4D Scene Texturing with Video Diffusion Models",
+      "short_name": "Tex4D",
+      "date": "2024-10-14",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code-World-Models (Danzer1xxxxChan)"
+      ],
+      "exclusion_category": "neural_rig_no_code_or_dsl",
+      "exclusion_reason": "Zero-shot multi-view video diffusion texturing over pre-existing untextured mesh sequences without code/DSL synthesis."
+    },
+    {
+      "canonical_id": "arxiv:2405.15383",
+      "arxiv_id": "2405.15383",
+      "url": "https://arxiv.org/abs/2405.15383",
+      "title": "Generating Code World Models with Large Language Models Guided by Monte Carlo Tree Search",
+      "short_name": "GIF-MCTS (CWMB)",
+      "date": "2024-05-24",
+      "venue": "NeurIPS 2024",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code-World-Models (Danzer1xxxxChan)",
+        "Awesome-Code-World-Models (pinglmlcv)",
+        "Survey CV-124 (2604.22748): Teaching and Learning Mathematics Using Manim",
+        "Survey CV-354 (2612.17181): Awesome-3D-Coding / 3D Coding Survey",
+        "awesome-agentic-world-modeling (matrix-agent)"
+      ],
+      "exclusion_category": "non_visual_symbolic_gridworld",
+      "exclusion_reason": "Synthesizes Python world models for symbolic/text RL benchmarks rather than visual video rendering."
+    },
+    {
+      "canonical_id": "arxiv:2510.04542",
+      "arxiv_id": "2510.04542",
+      "url": "https://arxiv.org/abs/2510.04542",
+      "title": "Code World Models for General Game Playing",
+      "short_name": "Code World Models for General Game Playing",
+      "date": "2025-10-06",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code-World-Models (Danzer1xxxxChan)",
+        "Awesome-Code-World-Models (pinglmlcv)",
+        "Survey CV-124 (2604.22748): Teaching and Learning Mathematics Using Manim",
+        "Survey CV-354 (2612.17181): Awesome-3D-Coding / 3D Coding Survey",
+        "awesome-agentic-world-modeling (matrix-agent)"
+      ],
+      "exclusion_category": "non_visual_symbolic_gridworld",
+      "exclusion_reason": "Translates classical board/card game rules into symbolic Python CWMs without visual/video generation."
+    },
+    {
+      "canonical_id": "arxiv:2605.24375",
+      "arxiv_id": "2605.24375",
+      "url": "https://arxiv.org/abs/2605.24375",
+      "title": "Distilling Game Code World Model Generation into Lightweight Large Language Models",
+      "short_name": "Distilling Game CWM",
+      "date": "2026-05-23",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code-World-Models (Danzer1xxxxChan)",
+        "Awesome-Code-World-Models (pinglmlcv)",
+        "awesome-agentic-world-modeling (matrix-agent)"
+      ],
+      "exclusion_category": "non_visual_symbolic_gridworld",
+      "exclusion_reason": "Distills symbolic Python game CWMs for text/board environments without visual video synthesis."
+    },
+    {
+      "canonical_id": "arxiv:2605.30880",
+      "arxiv_id": "2605.30880",
+      "url": "https://arxiv.org/abs/2605.30880",
+      "title": "PatchWorld: Gradient-Free Optimization of Executable World Models for Agent Environments",
+      "short_name": "PatchWorld",
+      "date": "2026-05-29",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code-World-Models (pinglmlcv)"
+      ],
+      "exclusion_category": "non_visual_symbolic_gridworld",
+      "exclusion_reason": "Optimizes executable symbolic world models for text-based agent environments without video."
+    },
+    {
+      "canonical_id": "arxiv:2607.14169",
+      "arxiv_id": "2607.14169",
+      "url": "https://arxiv.org/abs/2607.14169",
+      "title": "When a Verified World Model Still Loses: Play-Adequacy vs Prediction-Accuracy in LLM-Synthesized Code World Models",
+      "short_name": "Play-Adequacy in LLM CWMs",
+      "date": "2026-07-15",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code-World-Models (Danzer1xxxxChan)",
+        "Awesome-Code-World-Models (pinglmlcv)"
+      ],
+      "exclusion_category": "non_visual_symbolic_gridworld",
+      "exclusion_reason": "Theoretical/empirical study of symbolic Python CWMs in planning without video rendering."
+    },
+    {
+      "canonical_id": "arxiv:2608.17956",
+      "arxiv_id": "2608.17956",
+      "url": "https://arxiv.org/abs/2608.17956",
+      "title": "An Omitted Mode Is a Rare Rule: The Sampling-Verification Danger Law in Continuous Code World Models",
+      "short_name": "Sampling-Verification Danger Law",
+      "date": "2026-08-18",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code-World-Models (pinglmlcv)",
+        "awesome-agentic-world-modeling (matrix-agent)"
+      ],
+      "exclusion_category": "non_visual_symbolic_gridworld",
+      "exclusion_reason": "Formal analysis of LLM-synthesized continuous control CWMs without visual/video coupling."
+    },
+    {
+      "canonical_id": "arxiv:2608.28541",
+      "arxiv_id": "2608.28541",
+      "url": "https://arxiv.org/abs/2608.28541",
+      "title": "An Enclosed Mode Is a Gauge Choice: Topology Relative to Reach in Certified Code World Models",
+      "short_name": "Enclosed Mode in Certified CWMs",
+      "date": "2026-08-28",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code-World-Models (pinglmlcv)",
+        "awesome-agentic-world-modeling (matrix-agent)"
+      ],
+      "exclusion_category": "non_visual_symbolic_gridworld",
+      "exclusion_reason": "Lean-formalized topology analysis of sampling-gated symbolic CWMs without visual video."
+    },
+    {
+      "canonical_id": "arxiv:2609.09163",
+      "arxiv_id": "2609.09163",
+      "url": "https://arxiv.org/abs/2609.09163",
+      "title": "World-Time Compute with Verified Code World Models",
+      "short_name": "World-Time Compute",
+      "date": "2026-07-07",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code-World-Models (Danzer1xxxxChan)",
+        "Awesome-Code-World-Models (pinglmlcv)"
+      ],
+      "exclusion_category": "non_visual_symbolic_gridworld",
+      "exclusion_reason": "Explicitly scoped to symbolic-state CWMs, excluding pixel/video domains."
+    },
+    {
+      "canonical_id": "arxiv:2610.11794",
+      "arxiv_id": "2610.11794",
+      "url": "https://arxiv.org/abs/2610.11794",
+      "title": "Memento 3: Model-Based Recursive Self-Improvement through Reflective Rulebooks",
+      "short_name": "Memento 3",
+      "date": "2026-10-08",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code-World-Models (Danzer1xxxxChan)"
+      ],
+      "exclusion_category": "non_visual_symbolic_gridworld",
+      "exclusion_reason": "Reflective rulebook learning over symbolic state/Atari feedback rather than video synthesis."
+    },
+    {
+      "canonical_id": "arxiv:2610.13172",
+      "arxiv_id": "2610.13172",
+      "url": "https://arxiv.org/abs/2610.13172",
+      "title": "RoleWorld: Knowledge Transfer in World Modeling with Functional Role Abstractions",
+      "short_name": "RoleWorld",
+      "date": "2026-10-09",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code-World-Models (Danzer1xxxxChan)",
+        "Awesome-Code-World-Models (pinglmlcv)"
+      ],
+      "exclusion_category": "non_visual_symbolic_pddl",
+      "exclusion_reason": "Symbolic functional-role world model transfer in text/gridworld environments without video."
+    },
+    {
+      "canonical_id": "arxiv:2512.23676",
+      "arxiv_id": "2512.23676",
+      "url": "https://arxiv.org/abs/2512.23676",
+      "title": "Web World Models",
+      "short_name": "Web World Models",
+      "date": "2025-12-29",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code-World-Models (pinglmlcv)",
+        "Survey CV-124 (2604.22748): Teaching and Learning Mathematics Using Manim",
+        "awesome-agentic-world-modeling (matrix-agent)"
+      ],
+      "exclusion_category": "non_visual_symbolic_gridworld",
+      "exclusion_reason": "Uses web stacks to store persistent state for text/language agents rather than video generation."
+    },
+    {
+      "canonical_id": "arxiv:2510.02387",
+      "arxiv_id": "2510.02387",
+      "url": "https://arxiv.org/abs/2510.02387",
+      "title": "CWM: An Open-Weights LLM for Research on Code Generation with World Models",
+      "short_name": "CWM (Meta)",
+      "date": "2025-09-30",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code-World-Models (pinglmlcv)",
+        "Survey CV-124 (2604.22748): Teaching and Learning Mathematics Using Manim",
+        "Survey CV-261 (2612.01249): Advances in Agentic Computer Graphics / Code World Models",
+        "Survey CV-354 (2612.17181): Awesome-3D-Coding / 3D Coding Survey",
+        "awesome-agentic-world-modeling (matrix-agent)"
+      ],
+      "exclusion_category": "non_visual_numeric_physics_code",
+      "exclusion_reason": "32B open-weights LLM mid-trained on Python execution/repo traces for general software coding, not video."
+    },
+    {
+      "canonical_id": "arxiv:2503.20124",
+      "arxiv_id": "2503.20124",
+      "url": "https://arxiv.org/abs/2503.20124",
+      "title": "Synthesizing world models for bilevel planning",
+      "short_name": "TheoryCoder",
+      "date": "2025-03-26",
+      "venue": "TMLR",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code-World-Models (Danzer1xxxxChan)",
+        "Awesome-Code-World-Models (pinglmlcv)",
+        "awesome-agentic-world-modeling (matrix-agent)"
+      ],
+      "exclusion_category": "non_visual_symbolic_gridworld",
+      "exclusion_reason": "Synthesizes symbolic hierarchical abstractions for theory-based RL games without video rendering."
+    },
+    {
+      "canonical_id": "arxiv:2409.17652",
+      "arxiv_id": "2409.17652",
+      "url": "https://arxiv.org/abs/2409.17652",
+      "title": "FactorSim: Generative Simulation via Factorized Representation",
+      "short_name": "FactorSim",
+      "date": "2024-09-26",
+      "venue": "neurips 2024",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code-World-Models (Danzer1xxxxChan)",
+        "Awesome-Code-World-Models (pinglmlcv)"
+      ],
+      "exclusion_category": "non_visual_symbolic_gridworld",
+      "exclusion_reason": "Synthesizes factorized symbolic simulation code for RL environments without video coupling."
+    },
+    {
+      "canonical_id": "arxiv:1912.13007",
+      "arxiv_id": "1912.13007",
+      "url": "https://arxiv.org/abs/1912.13007",
+      "title": "World Programs for Model-Based Learning and Planning in Compositional State and Action Spaces",
+      "short_name": "World Programs (ICML-W 2019)",
+      "date": "2019-12-30",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code-World-Models (pinglmlcv)"
+      ],
+      "exclusion_category": "non_visual_symbolic_gridworld",
+      "exclusion_reason": "Formalism for inducing symbolic dynamics world programs for MBRL without visual video rendering."
+    },
+    {
+      "canonical_id": "arxiv:2609.32692",
+      "arxiv_id": "2609.32692",
+      "url": "https://arxiv.org/abs/2609.32692",
+      "title": "WorldAgent: Toward Executable and Event-Driven Interactive Worlds",
+      "short_name": "WorldAgent (Event-Log Benchmark)",
+      "date": "2026-09-26",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code-World-Models (Danzer1xxxxChan)"
+      ],
+      "exclusion_category": "non_visual_symbolic_gridworld",
+      "exclusion_reason": "Explicitly separates simulation from rendering and scores frozen JSON event logs rather than video."
+    },
+    {
+      "canonical_id": "arxiv:2610.22289",
+      "arxiv_id": "2610.22289",
+      "url": "https://arxiv.org/abs/2610.22289",
+      "title": "Improving Environment-Agnostic Agents: The Role of Scaffolding",
+      "short_name": "EnvTraverse",
+      "date": "2026-10-15",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Survey/Awesome cross-check (Route B)"
+      ],
+      "exclusion_category": "non_visual_symbolic_gridworld",
+      "exclusion_reason": "Evaluates environment-agnostic agent scaffolding across ARC-AGI-3/AGI Maze/Terminal-Bench without video synthesis."
+    },
+    {
+      "canonical_id": "arxiv:2611.31162",
+      "arxiv_id": "2611.31162",
+      "url": "https://arxiv.org/abs/2611.31162",
+      "title": "Shaderous: A Browser-based Hydrodynamics Code for Physics Research and Teaching",
+      "short_name": "Shaderous",
+      "date": "2026-11-23",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)"
+      ],
+      "exclusion_category": "non_visual_numeric_physics_code",
+      "exclusion_reason": "Pure WebGPU hydrodynamics astrophysics PDE solver for teaching without generative AI or code-video coupling."
+    },
+    {
+      "canonical_id": "arxiv:2505.04997",
+      "arxiv_id": "2505.04997",
+      "url": "https://arxiv.org/abs/2505.04997",
+      "title": "Foam-Agent: A Large Language Model-Based Multi-Agent Framework for Automating Computational Fluid Dynamics Workflows",
+      "short_name": "Foam-Agent",
+      "date": "2025-05-08",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-3D-Coding (Halley-Lab)"
+      ],
+      "exclusion_category": "non_visual_numeric_physics_code",
+      "exclusion_reason": "Automates OpenFOAM engineering CFD numerical simulations without video/animation synthesis."
+    },
+    {
+      "canonical_id": "arxiv:2610.14104",
+      "arxiv_id": "2610.14104",
+      "url": "https://arxiv.org/abs/2610.14104",
+      "title": "CFD Forge: A Physics-Constrained Agentic Framework for Autonomous CFD",
+      "short_name": "CFD Forge",
+      "date": "2026-10-08",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Agentic-Graphics (AgenticGraphics)"
+      ],
+      "exclusion_category": "non_visual_numeric_physics_code",
+      "exclusion_reason": "Autonomous OpenFOAM numerical CFD simulation pipeline without generative video coupling."
+    },
+    {
+      "canonical_id": "arxiv:2408.14837",
+      "arxiv_id": "2408.14837",
+      "url": "https://arxiv.org/abs/2408.14837",
+      "title": "Diffusion Models Are Real-Time Game Engines",
+      "short_name": "GameNGen",
+      "date": "2024-08-27",
+      "venue": "ICLR 2025",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Interactive-World-Model (liujiuming123)",
+        "GenRender-Hub (Awesome-Generative-Renderers)",
+        "Survey CV-124 (2604.22748): Teaching and Learning Mathematics Using Manim",
+        "Survey CV-261 (2612.01249): Advances in Agentic Computer Graphics / Code World Models",
+        "Survey CV-263 (2612.02428): Code World Models Survey",
+        "Survey CV-354 (2612.17181): Awesome-3D-Coding / 3D Coding Survey",
+        "awesome-agentic-videogen (agentic-videogen)",
+        "awesome-agentic-world-modeling (matrix-agent)",
+        "genrender-hub.github.io"
+      ],
+      "exclusion_category": "pixel_reference_editing_no_code",
+      "exclusion_reason": "Pure neural diffusion game engine trained on DOOM gameplay frames without runtime game code or proxy."
+    },
+    {
+      "canonical_id": "arxiv:2411.00769",
+      "arxiv_id": "2411.00769",
+      "url": "https://arxiv.org/abs/2411.00769",
+      "title": "GameGen-X: Interactive Open-world Game Video Generation",
+      "short_name": "GameGen-X",
+      "date": "2024-11-01",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Interactive-World-Model (liujiuming123)",
+        "Survey CV-124 (2604.22748): Teaching and Learning Mathematics Using Manim",
+        "awesome-agentic-videogen (agentic-videogen)",
+        "awesome-agentic-world-modeling (matrix-agent)"
+      ],
+      "exclusion_category": "pixel_reference_editing_no_code",
+      "exclusion_reason": "Pure video diffusion model for game video generation without runtime code or simulation engine."
+    },
+    {
+      "canonical_id": "arxiv:2601.20540",
+      "arxiv_id": "2601.20540",
+      "url": "https://arxiv.org/abs/2601.20540",
+      "title": "Advancing Open-source World Models",
+      "short_name": "LingBot-World",
+      "date": "2026-01-28",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Interactive-World-Model (liujiuming123)",
+        "Awesome-Video-World-Models (hit-perfect)",
+        "GenRender-Hub (Awesome-Generative-Renderers)",
+        "Survey CV-261 (2612.01249): Advances in Agentic Computer Graphics / Code World Models",
+        "Survey CV-263 (2612.02428): Code World Models Survey",
+        "awesome-agentic-videogen (agentic-videogen)",
+        "awesome-agentic-world-modeling (matrix-agent)",
+        "genrender-hub.github.io"
+      ],
+      "exclusion_category": "pixel_reference_editing_no_code",
+      "exclusion_reason": "Pure neural video world simulator without runtime executable code or game engine."
+    },
+    {
+      "canonical_id": "arxiv:2607.07534",
+      "arxiv_id": "2607.07534",
+      "url": "https://arxiv.org/abs/2607.07534",
+      "title": "Infinite Worlds with Versatile Interactions",
+      "short_name": "LingBot-World 2.0",
+      "date": "2026-07-08",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Interactive-World-Model (liujiuming123)",
+        "GenRender-Hub (Awesome-Generative-Renderers)",
+        "Survey CV-263 (2612.02428): Code World Models Survey",
+        "awesome-agentic-videogen (agentic-videogen)",
+        "awesome-agentic-world-modeling (matrix-agent)",
+        "genrender-hub.github.io"
+      ],
+      "exclusion_category": "pixel_reference_editing_no_code",
+      "exclusion_reason": "Pure causal neural video world simulator without explicit runtime code."
+    },
+    {
+      "canonical_id": "arxiv:2512.14614",
+      "arxiv_id": "2512.14614",
+      "url": "https://arxiv.org/abs/2512.14614",
+      "title": "WorldPlay: Towards Long-Term Geometric Consistency for Real-Time Interactive World Modeling",
+      "short_name": "WorldPlay",
+      "date": "2025-12-16",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Interactive-World-Model (liujiuming123)",
+        "GenRender-Hub (Awesome-Generative-Renderers)",
+        "Survey CV-124 (2604.22748): Teaching and Learning Mathematics Using Manim",
+        "Survey CV-263 (2612.02428): Code World Models Survey",
+        "awesome-agentic-videogen (agentic-videogen)",
+        "awesome-agentic-world-modeling (matrix-agent)",
+        "genrender-hub.github.io"
+      ],
+      "exclusion_category": "pixel_reference_editing_no_code",
+      "exclusion_reason": "Streaming pixel/pose-conditioned video diffusion world model without code/DSL/simulation engine."
+    },
+    {
+      "canonical_id": "arxiv:2508.13009",
+      "arxiv_id": "2508.13009",
+      "url": "https://arxiv.org/abs/2508.13009",
+      "title": "Matrix-game 2.0: An open-source, real-time, and streaming interactive world model",
+      "short_name": "Matrix-Game 2.0",
+      "date": "2025-08-18",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Interactive-World-Model (liujiuming123)",
+        "GenRender-Hub (Awesome-Generative-Renderers)",
+        "Survey CV-263 (2612.02428): Code World Models Survey",
+        "awesome-agentic-videogen (agentic-videogen)",
+        "genrender-hub.github.io"
+      ],
+      "exclusion_category": "pixel_reference_editing_no_code",
+      "exclusion_reason": "Pure neural action-conditioned video world model without executable code or simulation proxy."
+    },
+    {
+      "canonical_id": "arxiv:2607.19191",
+      "arxiv_id": "2607.19191",
+      "url": "https://arxiv.org/abs/2607.19191",
+      "title": "ABot-World-0: Infinite Interactive World Rollout on a Single Desktop GPU",
+      "short_name": "ABot-World-0",
+      "date": "2026-07-21",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Interactive-World-Model (liujiuming123)",
+        "awesome-agentic-videogen (agentic-videogen)",
+        "awesome-agentic-world-modeling (matrix-agent)"
+      ],
+      "exclusion_category": "pixel_reference_editing_no_code",
+      "exclusion_reason": "Pure action-conditioned neural video world model without runtime code/proxy."
+    },
+    {
+      "canonical_id": "arxiv:2611.37049",
+      "arxiv_id": "2611.37049",
+      "url": "https://arxiv.org/abs/2611.37049",
+      "title": "FANE: Function-Aligned Neural Engine for Rule-Consistent Video Game Simulation",
+      "short_name": "FANE",
+      "date": "2026-11-27",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)"
+      ],
+      "exclusion_category": "pixel_reference_editing_no_code",
+      "exclusion_reason": "Neural function-aligned game simulator explicitly replacing code/LLM state engines with a frozen video backbone."
+    },
+    {
+      "canonical_id": "arxiv:2504.02515",
+      "arxiv_id": "2504.02515",
+      "url": "https://arxiv.org/abs/2504.02515",
+      "title": "Exploration-Driven Generative Interactive Environments",
+      "short_name": "GenieRedux",
+      "date": "2025-04-03",
+      "venue": "CVPR 2025",
+      "sources": [
+        "survey_crossref_route_b",
+        "awesome-agentic-videogen (agentic-videogen)"
+      ],
+      "exclusion_category": "pixel_reference_editing_no_code",
+      "exclusion_reason": "Pure neural latent-action world model (Genie reproduction) without runtime code."
+    },
+    {
+      "canonical_id": "arxiv:2504.12369",
+      "arxiv_id": "2504.12369",
+      "url": "https://arxiv.org/abs/2504.12369",
+      "title": "WorldMem: Long-term Consistent World Simulation with Memory",
+      "short_name": "WorldMem",
+      "date": "2025-04-16",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Interactive-World-Model (liujiuming123)",
+        "Awesome-Video-World-Models (hit-perfect)",
+        "awesome-agentic-videogen (agentic-videogen)"
+      ],
+      "exclusion_category": "pixel_reference_editing_no_code",
+      "exclusion_reason": "Pure pixel memory-bank attention for video world models without 3D/code rendering proxies."
+    },
+    {
+      "canonical_id": "arxiv:2608.30692",
+      "arxiv_id": "2608.30692",
+      "url": "https://arxiv.org/abs/2608.30692",
+      "title": "Can Video World Models Track Unobserved World States?",
+      "short_name": "Video Shell Game",
+      "date": "2026-08-31",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "GenRender-Hub (Awesome-Generative-Renderers)",
+        "Survey CV-263 (2612.02428): Code World Models Survey",
+        "awesome-agentic-world-modeling (matrix-agent)",
+        "genrender-hub.github.io"
+      ],
+      "exclusion_category": "pixel_reference_editing_no_code",
+      "exclusion_reason": "Diagnostic study of implicit neural state tracking in pixel video world models without code."
+    },
+    {
+      "canonical_id": "arxiv:2411.10818",
+      "arxiv_id": "2411.10818",
+      "url": "https://arxiv.org/abs/2411.10818",
+      "title": "FlipSketch: Flipping Static Drawings to Text-Guided Sketch Animations",
+      "short_name": "FlipSketch",
+      "date": "2024-11-16",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)"
+      ],
+      "exclusion_category": "pixel_reference_editing_no_code",
+      "exclusion_reason": "Pure video-diffusion raster sketch animation without vector/SVG/animation code."
+    },
+    {
+      "canonical_id": "arxiv:2407.10476",
+      "arxiv_id": "2407.10476",
+      "url": "https://arxiv.org/abs/2407.10476",
+      "title": "Kinetic Typography Diffusion Model",
+      "short_name": "Kinetic Typography Diffusion",
+      "date": "2024-07-15",
+      "venue": "ECCV 2024",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)"
+      ],
+      "exclusion_category": "pixel_reference_editing_no_code",
+      "exclusion_reason": "Pure video diffusion for raster animated text without SVG/CSS/code representation."
+    },
+    {
+      "canonical_id": "arxiv:2604.28169",
+      "arxiv_id": "2604.28169",
+      "url": "https://arxiv.org/abs/2604.28169",
+      "title": "PhyCo: Learning Controllable Physical Priors for Generative Motion",
+      "short_name": "PhyCo",
+      "date": "2026-04-30",
+      "venue": "CVPR 2026",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)"
+      ],
+      "exclusion_category": "offline_sim_trained_diffusion_no_runtime_code",
+      "exclusion_reason": "Diffusion model with learned continuous physical priors at training time, no runtime simulation code."
+    },
+    {
+      "canonical_id": "arxiv:2411.02385",
+      "arxiv_id": "2411.02385",
+      "url": "https://arxiv.org/abs/2411.02385",
+      "title": "How Far is Video Generation from World Model: A Physical Law Perspective",
+      "short_name": "PhyWorld",
+      "date": "2024-11-04",
+      "venue": "ICML 2025",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code-World-Models (Danzer1xxxxChan)",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "GenRender-Hub (Awesome-Generative-Renderers)",
+        "Survey CV-124 (2604.22748): Teaching and Learning Mathematics Using Manim",
+        "Survey CV-261 (2612.01249): Advances in Agentic Computer Graphics / Code World Models",
+        "Survey CV-263 (2612.02428): Code World Models Survey",
+        "Survey CV-354 (2612.17181): Awesome-3D-Coding / 3D Coding Survey",
+        "awesome-agentic-world-modeling (matrix-agent)",
+        "genrender-hub.github.io"
+      ],
+      "exclusion_category": "offline_sim_trained_diffusion_no_runtime_code",
+      "exclusion_reason": "Studies physics discovery in video diffusion trained on simulated data without runtime simulation."
+    },
+    {
+      "canonical_id": "arxiv:2605.19242",
+      "arxiv_id": "2605.19242",
+      "url": "https://arxiv.org/abs/2605.19242",
+      "title": "PhyWorld: Physics-Faithful World Model for Video Generation",
+      "short_name": "PhyWorld (2026)",
+      "date": "2026-05-19",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "awesome-agentic-world-modeling (matrix-agent)"
+      ],
+      "exclusion_category": "offline_sim_trained_diffusion_no_runtime_code",
+      "exclusion_reason": "Post-trains video diffusion with physics preference signals without runtime code/sim."
+    },
+    {
+      "canonical_id": "arxiv:2611.08904",
+      "arxiv_id": "2611.08904",
+      "url": "https://arxiv.org/abs/2611.08904",
+      "title": "MotionCore: A Latent Neural Simulator for Video Generation with Rigid-Body Dynamics",
+      "short_name": "MotionCore",
+      "date": "2026-11-06",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Agentic-Graphics (AgenticGraphics)",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)"
+      ],
+      "exclusion_category": "offline_sim_trained_diffusion_no_runtime_code",
+      "exclusion_reason": "Latent neural physics simulator inside video diffusion without explicit code or physics engine."
+    },
+    {
+      "canonical_id": "arxiv:2611.00293",
+      "arxiv_id": "2611.00293",
+      "url": "https://arxiv.org/abs/2611.00293",
+      "title": "Seeing the Unseen: Unified Visible--Invisible Motion for Physically Consistent Video Generation",
+      "short_name": "Seeing the Unseen",
+      "date": "2026-10-30",
+      "venue": "NeurIPS 2026",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Agentic-Graphics (AgenticGraphics)",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "awesome-agentic-world-modeling (matrix-agent)"
+      ],
+      "exclusion_category": "offline_sim_trained_diffusion_no_runtime_code",
+      "exclusion_reason": "Latent visible-invisible motion modeling in video diffusion without explicit simulator execution."
+    },
+    {
+      "canonical_id": "arxiv:2505.19386",
+      "arxiv_id": "2505.19386",
+      "url": "https://arxiv.org/abs/2505.19386",
+      "title": "Force Prompting: Video Generation Models Can Learn and Generalize Physics-based Control Signals",
+      "short_name": "Force Prompting",
+      "date": "2025-05-26",
+      "venue": "NeurIPS 2025",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "awesome-agentic-world-modeling (matrix-agent)"
+      ],
+      "exclusion_category": "offline_sim_trained_diffusion_no_runtime_code",
+      "exclusion_reason": "Trains video diffusion on force control signals without runtime simulation execution."
+    },
+    {
+      "canonical_id": "arxiv:2412.00596",
+      "arxiv_id": "2412.00596",
+      "url": "https://arxiv.org/abs/2412.00596",
+      "title": "PhyT2V: LLM-Guided Iterative Self-Refinement for Physics-Grounded Text-to-Video Generation",
+      "short_name": "PhyT2V",
+      "date": "2024-11-30",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "awesome-agentic-videogen (agentic-videogen)"
+      ],
+      "exclusion_category": "prompt_rewriting_only_no_code",
+      "exclusion_reason": "Iterative LLM physical prompt refinement over T2V diffusion without code/sim execution."
+    },
+    {
+      "canonical_id": "arxiv:2503.08153",
+      "arxiv_id": "2503.08153",
+      "url": "https://arxiv.org/abs/2503.08153",
+      "title": "WISA: World Simulator Assistant for Physics-Aware Text-to-Video Generation",
+      "short_name": "WISA",
+      "date": "2025-03-11",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "awesome-agentic-world-modeling (matrix-agent)"
+      ],
+      "exclusion_category": "prompt_rewriting_only_no_code",
+      "exclusion_reason": "Decomposes physical text prompts/quantities for T2V diffusion without runtime code execution."
+    },
+    {
+      "canonical_id": "arxiv:2503.07598",
+      "arxiv_id": "2503.07598",
+      "url": "https://arxiv.org/abs/2503.07598",
+      "title": "VACE: All-in-One Video Creation and Editing",
+      "short_name": "VACE",
+      "date": "2025-03-10",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "GenRender-Hub (Awesome-Generative-Renderers)",
+        "Survey CV-263 (2612.02428): Code World Models Survey",
+        "awesome-agentic-videogen (agentic-videogen)",
+        "genrender-hub.github.io"
+      ],
+      "exclusion_category": "pixel_reference_editing_no_code",
+      "exclusion_reason": "Unified pixel/mask video creation and editing diffusion without code/DSL."
+    },
+    {
+      "canonical_id": "arxiv:2606.28128",
+      "arxiv_id": "2606.28128",
+      "url": "https://arxiv.org/abs/2606.28128",
+      "title": "PhysisForcing: Physics Reinforced World Simulator for Robotic Manipulation",
+      "short_name": "PhysisForcing",
+      "date": "2026-06-26",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "awesome-agentic-world-modeling (matrix-agent)"
+      ],
+      "exclusion_category": "offline_sim_trained_diffusion_no_runtime_code",
+      "exclusion_reason": "Pixel/feature trajectory alignment losses for video diffusion without runtime simulation."
+    },
+    {
+      "canonical_id": "arxiv:2511.03997",
+      "arxiv_id": "2511.03997",
+      "url": "https://arxiv.org/abs/2511.03997",
+      "title": "PhysCorr: Dual-Reward DPO for Physics-Constrained Text-to-Video Generation with Automated Preference Selection",
+      "short_name": "PhysCorr",
+      "date": "2025-11-06",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)"
+      ],
+      "exclusion_category": "offline_sim_trained_diffusion_no_runtime_code",
+      "exclusion_reason": "Dual-reward DPO for physics-constrained T2V diffusion without runtime code."
+    },
+    {
+      "canonical_id": "arxiv:2609.00656",
+      "arxiv_id": "2609.00656",
+      "url": "https://arxiv.org/abs/2609.00656",
+      "title": "Physically Plausible Video Generation via Visual-Semantic Chain-of-Events Conditioning",
+      "short_name": "Visual-Semantic Chain-of-Events",
+      "date": "2026-09-01",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)"
+      ],
+      "exclusion_category": "prompt_rewriting_only_no_code",
+      "exclusion_reason": "CoT event conditioning for physically plausible video diffusion without executable code."
+    },
+    {
+      "canonical_id": "arxiv:2611.17324",
+      "arxiv_id": "2611.17324",
+      "url": "https://arxiv.org/abs/2611.17324",
+      "title": "K2V: Generative Keyframing For Physically Plausible Video Generation",
+      "short_name": "K2V",
+      "date": "2026-11-12",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "Generative keyframing + diffusion interpolation without executable code or simulation engine."
+    },
+    {
+      "canonical_id": "arxiv:2605.18396",
+      "arxiv_id": "2605.18396",
+      "url": "https://arxiv.org/abs/2605.18396",
+      "title": "NEWTON: Agentic Planning for Physically Grounded Video Generation",
+      "short_name": "NEWTON",
+      "date": "2026-05-18",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code-World-Models (pinglmlcv)",
+        "GenRender-Hub (Awesome-Generative-Renderers)",
+        "Survey CV-263 (2612.02428): Code World Models Survey",
+        "awesome-agentic-videogen (agentic-videogen)",
+        "genrender-hub.github.io"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "RL-trained planner calling keyframe/scientific-compute/prompt tools to condition frozen T2V diffusion rather than rendering code/3D proxy."
+    },
+    {
+      "canonical_id": "arxiv:2506.10540",
+      "arxiv_id": "2506.10540",
+      "url": "https://arxiv.org/abs/2506.10540",
+      "title": "AniMaker: Multi-Agent Animated Storytelling with MCTS-Driven Clip Generation",
+      "short_name": "AniMaker",
+      "date": "2025-06-12",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "awesome-agentic-videogen (agentic-videogen)"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "Multi-agent MCTS-driven pixel video clip selection without executable code or 3D engine."
+    },
+    {
+      "canonical_id": "arxiv:2503.07314",
+      "arxiv_id": "2503.07314",
+      "url": "https://arxiv.org/abs/2503.07314",
+      "title": "Automated Movie Generation via Multi-Agent CoT Planning",
+      "short_name": "MovieAgent",
+      "date": "2025-03-10",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "awesome-agentic-videogen (agentic-videogen)"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "Multi-agent CoT script/storyboard planning over generative video models without executable code."
+    },
+    {
+      "canonical_id": "arxiv:2601.17737",
+      "arxiv_id": "2601.17737",
+      "url": "https://arxiv.org/abs/2601.17737",
+      "title": "The Script is All You Need: An Agentic Framework for Long-Horizon Dialogue-to-Cinematic Video Generation",
+      "short_name": "The Script is All You Need",
+      "date": "2026-01-25",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "awesome-agentic-videogen (agentic-videogen)"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "Translates dialogue into directorial text scripts orchestrating pixel video models without code execution."
+    },
+    {
+      "canonical_id": "arxiv:2606.23327",
+      "arxiv_id": "2606.23327",
+      "url": "https://arxiv.org/abs/2606.23327",
+      "title": "VideoAgent: All-in-One Framework for Video Understanding and Editing",
+      "short_name": "VideoAgent (HKUDS)",
+      "date": "2026-06-22",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Coding2Anything (OpenDCAI/Coding2Anything)",
+        "awesome-agentic-videogen (agentic-videogen)"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "Multi-agent orchestration of 30+ neural editing tools/APIs without programmatic scene/NLE code generation."
+    },
+    {
+      "canonical_id": "arxiv:2605.18748",
+      "arxiv_id": "2605.18748",
+      "url": "https://arxiv.org/abs/2605.18748",
+      "title": "Aurora: Unified Video Editing with a Tool-Using Agent",
+      "short_name": "Aurora",
+      "date": "2026-05-18",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "awesome-agentic-videogen (agentic-videogen)"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "VLM agent mapping user edit requests to diffusion transformer conditioning channels without code."
+    },
+    {
+      "canonical_id": "arxiv:2608.26809",
+      "arxiv_id": "2608.26809",
+      "url": "https://arxiv.org/abs/2608.26809",
+      "title": "Thinking on Shots: Consistent Multi-Shot Video Editing with Agentic Reasoning",
+      "short_name": "Thinking on Shots",
+      "date": "2026-08-27",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "awesome-agentic-videogen (agentic-videogen)"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "LLM/VLM shot decoupling over generative pixel video editors without executable code."
+    },
+    {
+      "canonical_id": "arxiv:2604.10456",
+      "arxiv_id": "2604.10456",
+      "url": "https://arxiv.org/abs/2604.10456",
+      "title": "A Benchmark and Multi-Agent System for Instruction-driven Cinematic Video Compilation",
+      "short_name": "CineAgents",
+      "date": "2026-04-12",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "awesome-agentic-videogen (agentic-videogen)"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "Multi-agent compilation planning over existing video clips without programmatic rendering code."
+    },
+    {
+      "canonical_id": "arxiv:2605.17423",
+      "arxiv_id": "2605.17423",
+      "url": "https://arxiv.org/abs/2605.17423",
+      "title": "Soap2Soap: Long Cinematic Video Remaking via Multi-Agent Collaboration",
+      "short_name": "Soap2Soap",
+      "date": "2026-05-17",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "awesome-agentic-videogen (agentic-videogen)"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "JSON screenplay + keyframe grid orchestration for pixel video remaking without executable code."
+    },
+    {
+      "canonical_id": "arxiv:2608.29621",
+      "arxiv_id": "2608.29621",
+      "url": "https://arxiv.org/abs/2608.29621",
+      "title": "CineForge: Self-Improving Agents for Long-Horizon Video Generation",
+      "short_name": "CineForge",
+      "date": "2026-08-30",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "awesome-agentic-videogen (agentic-videogen)"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "Self-evolving multi-agent production policy orchestrating pixel video generators without code."
+    },
+    {
+      "canonical_id": "arxiv:2608.29814",
+      "arxiv_id": "2608.29814",
+      "url": "https://arxiv.org/abs/2608.29814",
+      "title": "FRAMEWORKERS: A Dynamic Multi-Agent Framework for AI-Generated Video Production",
+      "short_name": "FRAMEWORKERS",
+      "date": "2026-08-30",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "awesome-agentic-videogen (agentic-videogen)"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "Dynamic task-stack orchestrator over generative video sub-agents without code generation."
+    },
+    {
+      "canonical_id": "arxiv:2611.31466",
+      "arxiv_id": "2611.31466",
+      "url": "https://arxiv.org/abs/2611.31466",
+      "title": "AdProducer: Towards Agentic Advertising Video Generation",
+      "short_name": "AdProducer",
+      "date": "2026-11-23",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Agentic-Graphics (AgenticGraphics)",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "Web-research + storyboard RL agent driving frozen pixel video generators without code."
+    },
+    {
+      "canonical_id": "arxiv:2610.23677",
+      "arxiv_id": "2610.23677",
+      "url": "https://arxiv.org/abs/2610.23677",
+      "title": "Agentic Physics-Grounded Video Generation via Memory-Augmented In-Context Reasoning",
+      "short_name": "PhysRepair",
+      "date": "2026-10-16",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code-World-Models (pinglmlcv)"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "Generate-diagnose-repair VLM agent triggering local pixel video regeneration without code."
+    },
+    {
+      "canonical_id": "arxiv:2611.16748",
+      "arxiv_id": "2611.16748",
+      "url": "https://arxiv.org/abs/2611.16748",
+      "title": "PhysLoop: Harnessing LLMs' Physics Awareness for Self-Improving Video Generation Models",
+      "short_name": "PhysLoop",
+      "date": "2026-11-12",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Agentic-Graphics (AgenticGraphics)",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "GenRender-Hub (Awesome-Generative-Renderers)",
+        "Survey CV-263 (2612.02428): Code World Models Survey",
+        "genrender-hub.github.io"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "LLM verification/repair harness generating synthetic video training data without code engines."
+    },
+    {
+      "canonical_id": "arxiv:2608.15043",
+      "arxiv_id": "2608.15043",
+      "url": "https://arxiv.org/abs/2608.15043",
+      "title": "SCOPE: Score-Isolated Agentic Optimization for Video World Models",
+      "short_name": "SCOPE",
+      "date": "2026-08-15",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "awesome-agentic-videogen (agentic-videogen)"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "Score-isolated inference-time adaptation of frozen pixel video world models without code."
+    },
+    {
+      "canonical_id": "arxiv:2410.10076",
+      "arxiv_id": "2410.10076",
+      "url": "https://arxiv.org/abs/2410.10076",
+      "title": "VideoAgent: Self-Improving Video Generation",
+      "short_name": "VideoAgent (Self-Improving)",
+      "date": "2024-10-14",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "awesome-agentic-videogen (agentic-videogen)",
+        "awesome-agentic-world-modeling (matrix-agent)"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "Self-conditioning video plan refinement over pixel diffusion without code/sim."
+    },
+    {
+      "canonical_id": "arxiv:2603.08403",
+      "arxiv_id": "2603.08403",
+      "url": "https://arxiv.org/abs/2603.08403",
+      "title": "SPIRAL: Self-Evolving Action-Conditioned Video Generation via Reflective Planning Agents",
+      "short_name": "SPIRAL",
+      "date": "2026-03-09",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Video-World-Models (hit-perfect)",
+        "awesome-agentic-videogen (agentic-videogen)",
+        "awesome-agentic-world-modeling (matrix-agent)"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "Reflective action-conditioned TI2V video planning agent without code execution."
+    },
+    {
+      "canonical_id": "arxiv:2403.13248",
+      "arxiv_id": "2403.13248",
+      "url": "https://arxiv.org/abs/2403.13248",
+      "title": "Mora: Enabling Generalist Video Generation via A Multi-Agent Framework",
+      "short_name": "Mora",
+      "date": "2024-03-20",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)",
+        "awesome-agentic-videogen (agentic-videogen)"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "Multi-agent generalist pixel video generation orchestration without code."
+    },
+    {
+      "canonical_id": "arxiv:2412.07759",
+      "arxiv_id": "2412.07759",
+      "url": "https://arxiv.org/abs/2412.07759",
+      "title": "3DTrajMaster: Mastering 3D Trajectory for Multi-Entity Motion in Video Generation",
+      "short_name": "3DTrajMaster",
+      "date": "2024-12-10",
+      "venue": "ICLR 2025",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code-World-Models (Danzer1xxxxChan)"
+      ],
+      "exclusion_category": "pixel_reference_editing_no_code",
+      "exclusion_reason": "Injects numeric 6DoF pose sequences into video diffusion without rendered 3D/code proxy."
+    },
+    {
+      "canonical_id": "arxiv:2502.04299",
+      "arxiv_id": "2502.04299",
+      "url": "https://arxiv.org/abs/2502.04299",
+      "title": "MotionCanvas: Cinematic Shot Design with Controllable Image-to-Video Generation",
+      "short_name": "MotionCanvas",
+      "date": "2025-02-06",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code-World-Models (Danzer1xxxxChan)"
+      ],
+      "exclusion_category": "pixel_reference_editing_no_code",
+      "exclusion_reason": "User-drawn motion vectors/arrows conditioning I2V diffusion without code/3D engine."
+    },
+    {
+      "canonical_id": "arxiv:2509.00767",
+      "arxiv_id": "2509.00767",
+      "url": "https://arxiv.org/abs/2509.00767",
+      "title": "InterPose: Learning to Generate Human-Object Interactions from Large-Scale Web Videos",
+      "short_name": "InterPose",
+      "date": "2025-08-31",
+      "venue": "3DV 2026",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Agentic-Graphics (AgenticGraphics)"
+      ],
+      "exclusion_category": "neural_rig_no_code_or_dsl",
+      "exclusion_reason": "Extracts 3D human-object motion capture trajectories for motion diffusion without simulation code."
+    },
+    {
+      "canonical_id": "arxiv:2604.21686",
+      "arxiv_id": "2604.21686",
+      "url": "https://arxiv.org/abs/2604.21686",
+      "title": "WorldMark: A Unified Benchmark Suite for Interactive Video World Models",
+      "short_name": "WorldMark",
+      "date": "2026-04-23",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Interactive-World-Model (liujiuming123)",
+        "GenRender-Hub (Awesome-Generative-Renderers)",
+        "Survey CV-263 (2612.02428): Code World Models Survey",
+        "awesome-agentic-world-modeling (matrix-agent)",
+        "genrender-hub.github.io"
+      ],
+      "exclusion_category": "pixel_i2v_benchmark_only",
+      "exclusion_reason": "Evaluates pure action-conditioned pixel video world models without code/simulation."
+    },
+    {
+      "canonical_id": "arxiv:2605.25874",
+      "arxiv_id": "2605.25874",
+      "url": "https://arxiv.org/abs/2605.25874",
+      "title": "WBench: A Comprehensive Multi-turn Benchmark for Interactive Video World Model Evaluation",
+      "short_name": "WBench",
+      "date": "2026-05-25",
+      "venue": "Technical Report",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code-World-Models (Danzer1xxxxChan)",
+        "Awesome-Interactive-World-Model (liujiuming123)",
+        "Awesome-Video-World-Models (hit-perfect)",
+        "GenRender-Hub (Awesome-Generative-Renderers)",
+        "Survey CV-263 (2612.02428): Code World Models Survey",
+        "awesome-agentic-world-modeling (matrix-agent)",
+        "genrender-hub.github.io"
+      ],
+      "exclusion_category": "pixel_i2v_benchmark_only",
+      "exclusion_reason": "Multi-turn benchmark for pixel/action interactive video world models without code."
+    },
+    {
+      "canonical_id": "arxiv:2608.13552",
+      "arxiv_id": "2608.13552",
+      "url": "https://arxiv.org/abs/2608.13552",
+      "title": "PlayWorld: Benchmarking World Models with Agent Players over Long-Horizon Objectives",
+      "short_name": "PlayWorld",
+      "date": "2026-08-13",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code-World-Models (Danzer1xxxxChan)",
+        "Awesome-Interactive-World-Model (liujiuming123)",
+        "GenRender-Hub (Awesome-Generative-Renderers)",
+        "Survey CV-263 (2612.02428): Code World Models Survey",
+        "awesome-agentic-videogen (agentic-videogen)",
+        "awesome-agentic-world-modeling (matrix-agent)",
+        "genrender-hub.github.io"
+      ],
+      "exclusion_category": "pixel_i2v_benchmark_only",
+      "exclusion_reason": "Agent-player benchmark for pure interactive video world models without code."
+    },
+    {
+      "canonical_id": "arxiv:2610.20693",
+      "arxiv_id": "2610.20693",
+      "url": "https://arxiv.org/abs/2610.20693",
+      "title": "Orbia: Do Generated Videos Form a Consistent 3D World?",
+      "short_name": "Orbia",
+      "date": "2026-10-14",
+      "venue": "Technical Report",
+      "sources": [
+        "survey_crossref_route_b",
+        "GenRender-Hub (Awesome-Generative-Renderers)",
+        "Survey CV-263 (2612.02428): Code World Models Survey",
+        "awesome-agentic-videogen (agentic-videogen)",
+        "genrender-hub.github.io"
+      ],
+      "exclusion_category": "pixel_i2v_benchmark_only",
+      "exclusion_reason": "Evaluates 3D consistency of pixel video world models without code/simulation."
+    },
+    {
+      "canonical_id": "arxiv:2611.24408",
+      "arxiv_id": "2611.24408",
+      "url": "https://arxiv.org/abs/2611.24408",
+      "title": "StrideWorld: Benchmarking Scene Rigidity and Action Consistency in Interactive Video World Model",
+      "short_name": "StrideWorld",
+      "date": "2026-11-18",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "GenRender-Hub (Awesome-Generative-Renderers)",
+        "Survey CV-263 (2612.02428): Code World Models Survey",
+        "genrender-hub.github.io"
+      ],
+      "exclusion_category": "pixel_i2v_benchmark_only",
+      "exclusion_reason": "Evaluates scene rigidity and action stride in pixel video world models without code."
+    },
+    {
+      "canonical_id": "arxiv:2612.28941",
+      "arxiv_id": "2612.28941",
+      "url": "https://arxiv.org/abs/2612.28941",
+      "title": "LotusTea-Bench: Benchmarking Interaction-Induced State Memory in Video World Models",
+      "short_name": "LotusTea-Bench",
+      "date": "2026-12-17",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "GenRender-Hub (Awesome-Generative-Renderers)",
+        "genrender-hub.github.io"
+      ],
+      "exclusion_category": "pixel_i2v_benchmark_only",
+      "exclusion_reason": "Evaluates state memory in pixel video world models without code."
+    },
+    {
+      "canonical_id": "arxiv:2610.28402",
+      "arxiv_id": "2610.28402",
+      "url": "https://arxiv.org/abs/2610.28402",
+      "title": "StreamEval: Evaluating Interactive Streaming Video Generation Models",
+      "short_name": "StreamEval",
+      "date": "2026-10-20",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "GenRender-Hub (Awesome-Generative-Renderers)",
+        "Survey CV-263 (2612.02428): Code World Models Survey",
+        "genrender-hub.github.io"
+      ],
+      "exclusion_category": "pixel_i2v_benchmark_only",
+      "exclusion_reason": "Benchmarks interactive streaming pixel video generators without code."
+    },
+    {
+      "canonical_id": "arxiv:2605.10806",
+      "arxiv_id": "2605.10806",
+      "url": "https://arxiv.org/abs/2605.10806",
+      "title": "PhyGround: Benchmarking Physical Reasoning in Generative World Models",
+      "short_name": "PhyGround",
+      "date": "2026-05-11",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "awesome-agentic-videogen (agentic-videogen)",
+        "awesome-agentic-world-modeling (matrix-agent)"
+      ],
+      "exclusion_category": "pixel_i2v_benchmark_only",
+      "exclusion_reason": "Criteria-grounded physical reasoning benchmark for pixel video generation without simulation code."
+    },
+    {
+      "canonical_id": "arxiv:2608.05485",
+      "arxiv_id": "2608.05485",
+      "url": "https://arxiv.org/abs/2608.05485",
+      "title": "VideoArgus: Agentic Rubric-Grounded Unified Evaluation for Video Generation and Editing",
+      "short_name": "VideoArgus",
+      "date": "2026-08-06",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "awesome-agentic-videogen (agentic-videogen)"
+      ],
+      "exclusion_category": "general_videoqa_no_code",
+      "exclusion_reason": "Rubric-grounded VLM judge for general pixel video generation and editing without code."
+    },
+    {
+      "canonical_id": "arxiv:2609.03742",
+      "arxiv_id": "2609.03742",
+      "url": "https://arxiv.org/abs/2609.03742",
+      "title": "KnowVis: Knowledge-Centric Visual Summarization for Video Lectures",
+      "short_name": "KnowVis",
+      "date": "2026-09-03",
+      "venue": "EMNLP 2026",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)"
+      ],
+      "exclusion_category": "static_structured_artifacts_only",
+      "exclusion_reason": "Summarizes video lectures into static visual concept maps rather than generating code-driven videos."
+    },
+    {
+      "canonical_id": "arxiv:2601.10244",
+      "arxiv_id": "2601.10244",
+      "url": "https://arxiv.org/abs/2601.10244",
+      "title": "Attend to what I say: Highlighting relevant content on slides",
+      "short_name": "Attend to what I say",
+      "date": "2026-01-15",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)"
+      ],
+      "exclusion_category": "general_videoqa_no_code",
+      "exclusion_reason": "Highlights relevant regions on static slides synchronized with lecture audio, no video synthesis."
+    },
+    {
+      "canonical_id": "arxiv:2511.15253",
+      "arxiv_id": "2511.15253",
+      "url": "https://arxiv.org/abs/2511.15253",
+      "title": "PresentCoach: Dual-Agent Presentation Coaching through Exemplars and Interactive Feedback",
+      "short_name": "PresentCoach",
+      "date": "2025-11-19",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)"
+      ],
+      "exclusion_category": "general_videoqa_no_code",
+      "exclusion_reason": "Speech/presentation coaching feedback agent without code-driven video generation."
+    },
+    {
+      "canonical_id": "arxiv:2605.18747",
+      "arxiv_id": "2605.18747",
+      "url": "https://arxiv.org/abs/2605.18747",
+      "title": "Code as Agent Harness",
+      "short_name": "Code as Agent Harness",
+      "date": "2026-05-18",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Coding2Anything (OpenDCAI/Coding2Anything)",
+        "Survey CV-349 (2612.11844): Coding2Anything",
+        "awesome-agentic-videogen (agentic-videogen)"
+      ],
+      "exclusion_category": "non_visual_symbolic_gridworld",
+      "exclusion_reason": "General coding-agent harness survey spanning software/OS/enterprise without video-domain focus."
+    },
+    {
+      "canonical_id": "arxiv:2606.12191",
+      "arxiv_id": "2606.12191",
+      "url": "https://arxiv.org/abs/2606.12191",
+      "title": "Agentic Environment Engineering for Large Language Models: A Survey of Environment Modeling, Synthesis, Evaluation, and Application",
+      "short_name": "Agentic Environment Engineering",
+      "date": "2026-06-10",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code-World-Models (pinglmlcv)"
+      ],
+      "exclusion_category": "non_visual_symbolic_gridworld",
+      "exclusion_reason": "General LLM environment engineering survey not focused on visual/video generation."
+    },
+    {
+      "canonical_id": "arxiv:2611.33728",
+      "arxiv_id": "2611.33728",
+      "url": "https://arxiv.org/abs/2611.33728",
+      "title": "Asset4D-Bench: Benchmarking Coding Agents for Editable 3D and 4D Reconstruction",
+      "short_name": "Asset4D-Bench",
+      "date": "2026-11-25",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b",
+        "Awesome-Code-World-Models (pinglmlcv)",
+        "Awesome-Code2Video (jqtangust/Awesome-Code2Video)"
+      ],
+      "exclusion_category": "withdrawn_submission",
+      "exclusion_reason": "Author-withdrawn arXiv submission ('The submitting author requests withdrawal'). Excluded per verification rule."
+    },
+    {
+      "canonical_id": "slug:codevideobench-dataset-2026",
+      "arxiv_id": null,
+      "url": "https://huggingface.co/datasets/code-video-model/CodeVideoBench",
+      "title": "CodeVideoBench",
+      "short_name": "CodeVideoBench",
+      "date": "2026-10-01",
+      "venue": "Hugging Face Dataset",
+      "sources": [
+        "survey_crossref_route_b",
+        "GenRender-Hub (Awesome-Generative-Renderers)"
+      ],
+      "exclusion_category": "duplicate_companion_demo",
+      "exclusion_reason": "Companion Three.js benchmark dataset already covered as part of CV-215 (Code Video Model)."
+    },
+    {
+      "canonical_id": "slug:assisteditor-acmmm-2024",
+      "arxiv_id": null,
+      "url": "https://dblp.org/rec/conf/mm/GaoHBLS24",
+      "title": "AssistEditor: Multi-Agent Collaboration for GUI Workflow Automation in Video Creation",
+      "short_name": "AssistEditor",
+      "date": "2024-10-28",
+      "venue": "ACM MM 2024",
+      "sources": [
+        "survey_crossref_route_b",
+        "awesome-agentic-videogen (agentic-videogen)"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "GUI workflow automation for video creation (ACM MM 2024 short demo) without public code/DSL details beyond GUI macros."
+    },
+    {
+      "canonical_id": "arxiv:2412.20977",
+      "arxiv_id": "2412.20977",
+      "url": "https://arxiv.org/abs/2412.20977",
+      "title": "UnrealZoo: Enriching Photo-realistic Virtual Worlds for Embodied AI",
+      "short_name": "UnrealZoo",
+      "date": "2024-12-30",
+      "venue": "ICCV 2025 (Highlight)",
+      "sources": [
+        "survey_crossref_route_b"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "UnrealZoo provides 100 pre-built Unreal Engine virtual worlds and UnrealCV Gym APIs for embodied RL evaluation rather than synthesizing, executing, or inverting scene/video code."
+    },
+    {
+      "canonical_id": "arxiv:2609.09821",
+      "arxiv_id": "2609.09821",
+      "url": "https://arxiv.org/abs/2609.09821",
+      "title": "InstantMimic: A High Performance System for Learning Physics-based Skills in Seconds",
+      "short_name": "InstantMimic",
+      "date": "2026-09-09",
+      "venue": "SIGGRAPH Asia 2026",
+      "sources": [
+        "survey_crossref_route_b"
+      ],
+      "exclusion_category": "no_code_execution_tool_only",
+      "exclusion_reason": "InstantMimic is a GPU-native DeepMimic physics-based RL character skill trainer (mentioning LLMs only for hyperparameter search) rather than Code<->Video synthesis or programmatic world modeling."
+    },
+    {
+      "canonical_id": "arxiv:2602.04672",
+      "arxiv_id": "2602.04672",
+      "url": "https://arxiv.org/abs/2602.04672",
+      "title": "AGILE: Hand-Object Interaction Reconstruction from Video via Agentic Generation",
+      "short_name": "AGILE",
+      "date": "2026-02-04",
+      "venue": "SIGGRAPH 2026",
+      "sources": [
+        "survey_crossref_route_b"
+      ],
+      "exclusion_category": "neural_rig_no_code_or_dsl",
+      "exclusion_reason": "AGILE reconstructs hand-object interactions via VLM-guided 3D mesh generation, anchor-and-track pose propagation, and contact optimization without generating executable code, DSLs, or simulation scripts (previously rejected in Stage 4 audit)."
+    },
+    {
+      "canonical_id": "arxiv:2610.13947",
+      "arxiv_id": "2610.13947",
+      "url": "https://arxiv.org/abs/2610.13947",
+      "title": "Towards Physically Grounded Articulated 3D Assets: A Multi-Agent Pipeline and Benchmark",
+      "short_name": "Artisan",
+      "date": "2026-10-09",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b"
+      ],
+      "exclusion_category": "static_3d_asset_codegen",
+      "exclusion_reason": "Artisan generates single articulated 3D object assets from prompts/meshes and evaluates static stability/collisions without video input/output or dynamic 4D scene simulation."
+    },
+    {
+      "canonical_id": "arxiv:2609.23103",
+      "arxiv_id": "2609.23103",
+      "url": "https://arxiv.org/abs/2609.23103",
+      "title": "DiagGen: Agentic Generation of Deformable Assets with Sim-based Diagnostics for Robotic Simulation",
+      "short_name": "DiagGen",
+      "date": "2026-09-19",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b"
+      ],
+      "exclusion_category": "static_3d_asset_codegen",
+      "exclusion_reason": "DiagGen reconstructs single deformable 3D object assets from a single image rather than dynamic scenes, videos, or multi-object simulation programs."
+    },
+    {
+      "canonical_id": "arxiv:2512.01629",
+      "arxiv_id": "2512.01629",
+      "url": "https://arxiv.org/abs/2512.01629",
+      "title": "SPARK: Sim-ready Part-level Articulated Reconstruction with VLM Knowledge",
+      "short_name": "SPARK",
+      "date": "2025-12-01",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b"
+      ],
+      "exclusion_category": "static_3d_asset_codegen",
+      "exclusion_reason": "SPARK reconstructs single articulated 3D object meshes/URDFs from a single static RGB image via differentiable rendering without video input/output or dynamic scene simulation."
+    },
+    {
+      "canonical_id": "arxiv:2608.05948",
+      "arxiv_id": "2608.05948",
+      "url": "https://arxiv.org/abs/2608.05948",
+      "title": "GAUGE: A Measurement-Grounded Benchmark for Physical Fidelity in Simulation Engines and Video World Models",
+      "short_name": "GAUGE",
+      "date": "2026-08-06",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b"
+      ],
+      "exclusion_category": "pixel_i2v_benchmark_only",
+      "exclusion_reason": "GAUGE benchmarks physics simulation engines (Isaac Sim, Genesis, Newton) and pixel I2V models against real trajectories rather than Code<->Video generation or inverse Video->Code."
+    },
+    {
+      "canonical_id": "arxiv:2608.15555",
+      "arxiv_id": "2608.15555",
+      "url": "https://arxiv.org/abs/2608.15555",
+      "title": "RigidBench: Evaluating Rigid-Body Physics in Video Generation Models",
+      "short_name": "RigidBench",
+      "date": "2026-08-16",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b"
+      ],
+      "exclusion_category": "pixel_i2v_benchmark_only",
+      "exclusion_reason": "RigidBench uses simulator rollouts solely as ground-truth references to evaluate pixel video diffusion models (e.g., Wan 2.2 TI2V-5B) rather than Code<->Video generation or inverse Video->Code."
+    },
+    {
+      "canonical_id": "arxiv:2610.33894",
+      "arxiv_id": "2610.33894",
+      "url": "https://arxiv.org/abs/2610.33894",
+      "title": "WMEval: Evaluating Interactive World Models Grounded on Physical Simulations",
+      "short_name": "WMEval",
+      "date": "2026-10-24",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b"
+      ],
+      "exclusion_category": "pixel_i2v_benchmark_only",
+      "exclusion_reason": "WMEval uses Unity solely as an oracle to benchmark pixel interactive video world models rather than Code World Models or Code<->Video synthesis."
+    },
+    {
+      "canonical_id": "arxiv:2612.06538",
+      "arxiv_id": "2612.06538",
+      "url": "https://arxiv.org/abs/2612.06538",
+      "title": "TrajPhysBench: Simulation-Grounded, Trajectory-Level Evaluation of Physical Realism in Video Generation",
+      "short_name": "TrajPhysBench",
+      "date": "2026-12-03",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b"
+      ],
+      "exclusion_category": "pixel_i2v_benchmark_only",
+      "exclusion_reason": "TrajPhysBench renders physics-simulator test cases solely to benchmark trajectory-level physical realism of pixel T2V video generators without evaluating Code<->Video."
+    },
+    {
+      "canonical_id": "arxiv:2610.42002",
+      "arxiv_id": "2610.42002",
+      "url": "https://arxiv.org/abs/2610.42002",
+      "title": "GeoFlip Preview: Benchmarking Geometry-Sensitive Physics in Video Generation",
+      "short_name": "GeoFlip Preview",
+      "date": "2026-10-30",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b"
+      ],
+      "exclusion_category": "pixel_i2v_benchmark_only",
+      "exclusion_reason": "GeoFlip Preview uses procedural physics simulation solely to test whether 16 pixel image-to-video models respond to initial geometry changes without evaluating Code<->Video."
+    },
+    {
+      "canonical_id": "arxiv:2608.29711",
+      "arxiv_id": "2608.29711",
+      "url": "https://arxiv.org/abs/2608.29711",
+      "title": "DVBench: Benchmarking MLLMs for Understanding Dynamic Charts and Narratives in Data Videos",
+      "short_name": "DVBench",
+      "date": "2026-08-30",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b"
+      ],
+      "exclusion_category": "general_videoqa_no_code",
+      "exclusion_reason": "DVBench evaluates MLLMs on reading and reasoning over existing data videos (chart QA and narrative comprehension); it does not generate, execute, or invert code, DSLs, or animation programs (previously rejected in Stage 4 audit)."
+    },
+    {
+      "canonical_id": "arxiv:2610.11993",
+      "arxiv_id": "2610.11993",
+      "url": "https://arxiv.org/abs/2610.11993",
+      "title": "DataVista: Diagnosing Multimodal LLMs on Data Video Understanding",
+      "short_name": "DataVista",
+      "date": "2026-10-08",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b"
+      ],
+      "exclusion_category": "general_videoqa_no_code",
+      "exclusion_reason": "DataVista diagnoses MLLMs on understanding animated charts in existing data videos without generating or executing code, DSLs, or animation programs (previously rejected in Stage 4 audit)."
+    },
+    {
+      "canonical_id": "arxiv:2411.03292",
+      "arxiv_id": "2411.03292",
+      "url": "https://arxiv.org/abs/2411.03292",
+      "title": "Interaction2Code: Benchmarking MLLM-based Interactive Webpage Code Generation from Interactive Prototyping",
+      "short_name": "Interaction2Code",
+      "date": "2024-11-05",
+      "venue": "ASE 2025",
+      "sources": [
+        "survey_crossref_route_b"
+      ],
+      "exclusion_category": "static_ui_dashboard_no_video",
+      "exclusion_reason": "Interaction2Code benchmarks MLLM generation of interactive webpage DOM states (buttons, menus, forms) from UI mockups rather than dynamic video, animation, or 4D simulation."
+    },
+    {
+      "canonical_id": "arxiv:2606.01164",
+      "arxiv_id": "2606.01164",
+      "url": "https://arxiv.org/abs/2606.01164",
+      "title": "Towards Interactive Video World Modeling: Frontiers, Challenges, Benchmarks, and Future Trends",
+      "short_name": "Interactive Video World Modeling Survey",
+      "date": "2026-05-31",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b"
+      ],
+      "exclusion_category": "neural_world_model_no_code",
+      "exclusion_reason": "Towards Interactive Video World Modeling focuses primarily on action-conditioned pixel video/3D neural world models rather than Code<->Video or Code World Models."
+    },
+    {
+      "canonical_id": "arxiv:2509.07996",
+      "arxiv_id": "2509.07996",
+      "url": "https://arxiv.org/abs/2509.07996",
+      "title": "3D and 4D World Modeling: A Survey",
+      "short_name": "3D and 4D World Modeling Survey",
+      "date": "2025-09-04",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b"
+      ],
+      "exclusion_category": "neural_world_model_no_code",
+      "exclusion_reason": "3D and 4D World Modeling: A Survey reviews neural VideoGen, occupancy (OccGen), and LiDAR (LiDARGen) world models without covering Code<->Video or executable Code World Models."
+    },
+    {
+      "canonical_id": "arxiv:2503.21765",
+      "arxiv_id": "2503.21765",
+      "url": "https://arxiv.org/abs/2503.21765",
+      "title": "Exploring the Evolution of Physics Cognition in Video Generation: A Survey",
+      "short_name": "Physics Cognition in Video Gen Survey",
+      "date": "2025-03-27",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b"
+      ],
+      "exclusion_category": "neural_world_model_no_code",
+      "exclusion_reason": "Exploring the Evolution of Physics Cognition in Video Generation reviews pixel video diffusion physics priors without substantive coverage of executable code/DSL synthesis."
+    },
+    {
+      "canonical_id": "arxiv:2511.08585",
+      "arxiv_id": "2511.08585",
+      "url": "https://arxiv.org/abs/2511.08585",
+      "title": "Simulating the Visual World with Artificial Intelligence: A Roadmap",
+      "short_name": "Simulating the Visual World Roadmap",
+      "date": "2025-11-11",
+      "venue": "arXiv",
+      "sources": [
+        "survey_crossref_route_b"
+      ],
+      "exclusion_category": "neural_world_model_no_code",
+      "exclusion_reason": "Simulating the Visual World with Artificial Intelligence: A Roadmap surveys implicit neural video foundation models as world simulators rather than Code<->Video or Code World Models."
+    }
+  ]
+}

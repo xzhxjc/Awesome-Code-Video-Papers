@@ -1,0 +1,28 @@
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+ENV/
+
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.orig
+*.log
+.env
+.env.*
+
+# Local audit report outputs
+audit_report*.json
+snapshot_*/
