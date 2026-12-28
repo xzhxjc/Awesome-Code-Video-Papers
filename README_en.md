@@ -16,6 +16,7 @@
 
 ## Quick Entry
 
+- **Interactive GitHub Pages Observatory (EN/ZH toggle, Light/Dark mode, 610-paper search & 4-part deep-dive reader)**: [docs/index.html](./docs/index.html) | Builder: [scripts/build_site_data.py](./scripts/build_site_data.py) | Auto-Deploy: [.github/workflows/pages.yml](./.github/workflows/pages.yml)
 - **Chinese Overview**: [README.md](./README.md)
 - **Taxonomy Methodology, 10-Year Evolution & 3 Cross-Cutting Tables**: [00_taxonomy_and_evolution.md](./00_taxonomy_and_evolution.md)
 - **Structured Master Database & Audit Logs**: [papers_master.json](./data/papers_master.json) | [papers_master.csv](./data/papers_master.csv) | [taxonomy_proposal.json](./data/taxonomy_proposal.json) | [excluded_borderline.json](./data/excluded_borderline.json) | [gap_additions_v2.json](./data/gap_additions_v2.json) | [audit_report.md](./data/audit_report.md)
@@ -123,6 +124,8 @@ flowchart TD
 | [CONTRIBUTING.md](./CONTRIBUTING.md) | Contribution guide covering inclusion boundaries, JSON/CSV/Markdown formatting rules, and PR verification |
 | [LICENSE](./LICENSE) | Dual license: `CC-BY-4.0` for documentation/data and `MIT` for scripts/CI workflows |
 | [scripts/audit_repo.py](./scripts/audit_repo.py) | Self-contained repository audit CLI (offline CI checks + optional `--check-arxiv` and `--check-links`) |
+| [scripts/build_site_data.py](./scripts/build_site_data.py) | GitHub Pages data bundle builder compiling `docs/data/site_data.json` and downloadable exports from master data & 25 sub-files |
+| [docs/index.html](./docs/index.html) | Zero-dependency interactive GitHub Pages homepage (2026 surge charts, 7x25 taxonomy, 610-paper explorer, CSV/BibTeX export, and `#CV-xxx` reader) |
 | [data/papers_master.json](./data/papers_master.json) | Master structured metadata database for all 610 verified papers (with `cross_refs`, abstracts, and URLs) |
 | [data/papers_master.csv](./data/papers_master.csv) | UTF-8-SIG tabular export with 1-to-1 field parity for Excel, Notion, and Pandas |
 | [data/taxonomy_proposal.json](./data/taxonomy_proposal.json) | Machine-readable 7-folder, 25-subfile taxonomy schema and exact count contract |

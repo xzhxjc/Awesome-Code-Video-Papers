@@ -16,6 +16,7 @@
 
 ## 快速入口
 
+- **交互式 GitHub Pages 主页源码（支持中英双语、暗/亮主题、610 篇全文检索与四段式精读抽屉）**：[docs/index.html](./docs/index.html) ｜ 数据构建脚本：[scripts/build_site_data.py](./scripts/build_site_data.py) ｜ 自动部署流：[.github/workflows/pages.yml](./.github/workflows/pages.yml)
 - **英文总览镜像（English Mirror）**：[README_en.md](./README_en.md)
 - **全景分类逻辑、十年范式演进与三大跨轴全量索引表（English）**：[00_taxonomy_and_evolution.md](./00_taxonomy_and_evolution.md)
 - **结构化主数据库与审计日志**：[papers_master.json](./data/papers_master.json) ｜ [papers_master.csv](./data/papers_master.csv) ｜ [taxonomy_proposal.json](./data/taxonomy_proposal.json) ｜ [excluded_borderline.json](./data/excluded_borderline.json) ｜ [gap_additions_v2.json](./data/gap_additions_v2.json) ｜ [audit_report.md](./data/audit_report.md)
@@ -123,6 +124,8 @@ flowchart TD
 | [CONTRIBUTING.md](./CONTRIBUTING.md) | 开源贡献指南：收录边界、JSON/CSV/Markdown 格式规范与 PR 提交流程 |
 | [LICENSE](./LICENSE) | 双协议声明：文档与数据采用 `CC-BY-4.0`，脚本与 CI 工具采用 `MIT` |
 | [scripts/audit_repo.py](./scripts/audit_repo.py) | 自动化仓库一致性与存活校验 CLI（支持离线 CI 检查、`--check-arxiv`、`--check-links`） |
+| [scripts/build_site_data.py](./scripts/build_site_data.py) | GitHub Pages 静态主页数据构建器：从主库与 25 个子文件编译 `docs/data/site_data.json` 与下载包 |
+| [docs/index.html](./docs/index.html) | 零依赖交互式 GitHub Pages 主页（实时爆发曲线、7×25 分类探索、全文检索、BibTeX/CSV 导出与 `#CV-xxx` 精读抽屉） |
 | [data/papers_master.json](./data/papers_master.json) | 610 篇全量结构化元数据主库（含验证状态、摘要、代码链接、主归属与 `cross_refs`） |
 | [data/papers_master.csv](./data/papers_master.csv) | UTF-8-SIG 编码电子表格版本，便于 Excel / Notion / Pandas 直接筛选分析 |
 | [data/taxonomy_proposal.json](./data/taxonomy_proposal.json) | 7 目录 25 子文件涌现分类方案与精确计数契约 |
